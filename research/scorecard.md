@@ -1,13 +1,12 @@
-# Scorecard 2026-11-27
+# Scorecard 2026-11-30
 
 ## Bot vs S&P 500 ($75 since 2026-10-13 12:40 ET)
-**Bot $70.36 (-6.19%) vs S&P 500 $70.24 (-6.34%): the bot is ahead by $0.12.**
-Same money in the Nasdaq 100 (QQQ): $65.66 (-12.45%).
-Core rule on paper (TQQQ/SPY rule at official closes from the go-live day's close, no picks): $56.62 (-24.51%). The gap between this and the account is the picks plus execution slippage.
+**Bot $70.82 (-5.57%) vs S&P 500 $70.68 (-5.75%): the bot is ahead by $0.14.**
+Same money in the Nasdaq 100 (QQQ): $66.38 (-11.49%).
+Core rule on paper (TQQQ/SPY rule at official closes from the go-live day's close, no picks): $56.98 (-24.03%). The gap between this and the account is the picks plus execution slippage.
 
 | day | bot $ | $ in S&P 500 (SPY) | $ in QQQ | core rule $ |
 |---|---|---|---|---|
-| 2026-11-16 | 70.67 | 71.37 | 66.80 | 57.41 |
 | 2026-11-17 | 69.79 | 70.72 | 66.43 | 56.13 |
 | 2026-11-18 | 70.50 | 70.51 | 66.59 | 56.99 |
 | 2026-11-19 | 69.46 | 69.09 | 65.08 | 55.69 |
@@ -17,6 +16,7 @@ Core rule on paper (TQQQ/SPY rule at official closes from the go-live day's clos
 | 2026-11-25 | 69.37 | 69.12 | 63.96 | 55.71 |
 | 2026-11-26 | 69.68 | 69.12 | 63.96 | 55.71 |
 | 2026-11-27 | 70.36 | 70.24 | 65.66 | 56.62 |
+| 2026-11-30 | 70.82 | 70.68 | 66.38 | 56.98 |
 (Deposits or withdrawals would distort this; reset benchmark.since in config.json after one.)
 
 ## Scalper, last 5 sessions
@@ -59,13 +59,14 @@ Core rule on paper (TQQQ/SPY rule at official closes from the go-live day's clos
 | 2026-11-03 | 2026-10-26-1020-TSLA | 0.2 | 1.8% | max hold of 8 days |
 | 2026-11-20 | 2026-11-10-SANM | -1.07 | -15.6% | stop loss (-15.6%) |
 | 2026-11-25 | 2026-11-23-1020-NVDA | -1.0 | -17.1% | stop loss (-17.0%) |
+| 2026-11-30 | 2026-11-02-EL | 0.28 | 2.6% | max hold of 28 days |
+| 2026-11-30 | 2026-11-02-IDXX | 1.61 | 8.8% | max hold of 28 days |
 
-Picks: 19 closed, 8 winners, $-1.69 total.
+Picks: 21 closed, 10 winners, $0.20 total.
 
 ## Claude's direction calls (scalp_bias vs QQQ 9:35-15:15)
 | day | bias | QQQ move | right? |
 |---|---|---|---|
-| 2026-11-13 | neutral | -1.03% | - |
 | 2026-11-16 | neutral | -0.99% | - |
 | 2026-11-17 | neutral | -1.44% | - |
 | 2026-11-18 | neutral | -0.17% | - |
@@ -75,6 +76,7 @@ Picks: 19 closed, 8 winners, $-1.69 total.
 | 2026-11-24 | neutral | -0.36% | - |
 | 2026-11-25 | neutral | +3.26% | - |
 | 2026-11-27 | neutral | +1.57% | - |
+| 2026-11-30 | neutral | +0.28% | - |
 
 Bull/bear calls: 8 of 10 right.
 
