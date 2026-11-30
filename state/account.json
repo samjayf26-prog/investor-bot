@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30T15:24:05.299873+00:00",
+  "as_of": "2026-11-30T15:24:26.849425+00:00",
   "mode": "live",
   "equity": "70.19",
   "cash": "26.18",
@@ -36,17 +36,17 @@
       "symbol": "SMMT",
       "qty": "0.37198427",
       "avg_entry_price": "18.818",
-      "current_price": "18.89",
-      "unrealized_pl": "0.026783",
-      "unrealized_plpc": "0.00383"
+      "current_price": "18.9199",
+      "unrealized_pl": "0.037905",
+      "unrealized_plpc": "0.00542"
     },
     {
       "symbol": "SPY",
       "qty": "0.028074856",
       "avg_entry_price": "716.590499",
-      "current_price": "730.93",
-      "unrealized_pl": "0.402579",
-      "unrealized_plpc": "0.02001"
+      "current_price": "730.83",
+      "unrealized_pl": "0.399772",
+      "unrealized_plpc": "0.01987"
     }
   ]
 }
