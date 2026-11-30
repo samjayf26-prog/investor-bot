@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-11-27T17:51:46.420862+00:00",
+  "as_of": "2026-11-30T15:21:21.579016+00:00",
   "mode": "live",
-  "equity": "70.12",
-  "cash": "2.02",
+  "equity": "70.18",
+  "cash": "26.18",
   "core": {
     "symbol": "SPY",
-    "value": 20.38,
+    "value": 20.54,
     "leverage": true,
     "held": {
-      "SPY": 20.38,
+      "SPY": 20.54,
       "TQQQ": 0.0
     },
     "signals": {
@@ -25,36 +25,28 @@
   },
   "positions": [
     {
-      "symbol": "EL",
-      "qty": "0.10115527",
-      "avg_entry_price": "108.546",
-      "current_price": "111.82",
-      "unrealized_pl": "0.331182",
-      "unrealized_plpc": "0.03016"
-    },
-    {
-      "symbol": "IDXX",
-      "qty": "0.028072574",
-      "avg_entry_price": "652.238",
-      "current_price": "718.72",
-      "unrealized_pl": "1.86632",
-      "unrealized_plpc": "0.10193"
-    },
-    {
       "symbol": "RVTY",
       "qty": "0.107697218",
       "avg_entry_price": "169.178",
-      "current_price": "150.78",
-      "unrealized_pl": "-1.981413",
-      "unrealized_plpc": "-0.10875"
+      "current_price": "152.8",
+      "unrealized_pl": "-1.763865",
+      "unrealized_plpc": "-0.09681"
+    },
+    {
+      "symbol": "SMMT",
+      "qty": "0.37198427",
+      "avg_entry_price": "18.818",
+      "current_price": "18.817",
+      "unrealized_pl": "-0.000372",
+      "unrealized_plpc": "-0.00005"
     },
     {
       "symbol": "SPY",
       "qty": "0.028074856",
       "avg_entry_price": "716.590499",
-      "current_price": "725.77",
-      "unrealized_pl": "0.257713",
-      "unrealized_plpc": "0.01281"
+      "current_price": "731.61",
+      "unrealized_pl": "0.42167",
+      "unrealized_plpc": "0.02096"
     }
   ]
 }

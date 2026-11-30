@@ -96,3 +96,4 @@ New picks: none. There is room for one: 1 slot is free and $4.68 is left. That i
 2026-11-27T17:51:08.865072+00:00,scan,,,claude-opus-5-5,36859,0,0,1134,0.220116,"0 picks, 0 closes",,5,"12:51 ET scan, about 64 minutes after the 11:46 ET research run (15:46Z). No new pick and no close.
 
 Why no new pick: there is $4.88 of room and 1 free slot. A conviction-1 pick is 10% of $70.10, about $7.01, so less than half of one fits. The bot would trim it and make it wait, and I am not closing",req_011ChTrfsZUyuDxULRZs8JyT
+2026-11-30T15:21:21.881016+00:00,entry,2026-11-30-SMMT,SMMT,claude-opus-5-5,1675,0,0,145,0.009600,confirm,0.9,1,"The only headline (fiscal.ai, 12:31Z: 'Summit Therapeutics Announces Positive Topline Results from Phase III HARMONi-3 Trial') backs the thesis. Nothing reverses the news or shows a wrong-if condition, and at $18.80 the stock is well above the $14.00 close threshold and below the $20 max entry.",req_011ChZLg9AsLzk4av5SG8XEc

@@ -1,9 +1,9 @@
 {
-  "2026-11-23-1020-NVDA": {
-    "at": "2026-11-23T15:25:12.810167+00:00",
+  "2026-11-30-SMMT": {
+    "at": "2026-11-30T15:21:21.881016+00:00",
     "confidence": 0.9,
-    "date": "2026-11-23",
+    "date": "2026-11-30",
     "decision": "confirm",
-    "reason": "The 14:31Z headline 'NVIDIA Reinstates Jensen Huang as President and CEO' confirms the catalyst, and no wrong-if condition has occurred: the price is $170.65, well above $146, and Huang has not left again. The California AG and Congressional probes are pre-existing inquiries the thesis already accou"
+    "reason": "The only headline (fiscal.ai, 12:31Z: 'Summit Therapeutics Announces Positive Topline Results from Phase III HARMONi-3 Trial') backs the thesis. Nothing reverses the news or shows a wrong-if condition, and at $18.80 the stock is well above the $14.00 close threshold and below the $20 max entry."
   }
 }
