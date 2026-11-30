@@ -1,32 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T13:57:16Z",
+  "generated_at": "2026-11-30T15:23:47Z",
   "expires_at": "2026-11-30T20:30:00Z",
-  "picks": [
-    {
-      "id": "2026-11-30-SMMT",
-      "symbol": "SMMT",
-      "action": "buy",
-      "conviction": 1,
-      "max_entry_price": 20.0,
-      "stop_pct": 0.25,
-      "thesis": "Summit said on 2026-11-30 (07:00 ET release) that ivonescimab plus chemo beat Merck's Keytruda plus chemo in the squamous cohort (n=603) of its global Phase 3 HARMONi-3 lung cancer trial: progression-free survival hazard ratio 0.70, median 4.0 months longer, favorable interim survival trend. Shares gapped about 70% from $10.63 to about $18; Barclays said the data exceed expectations. A 12%+ gap on a concrete trial result is rule 2's top bucket; smallest size because the FDA rejected a PFS-only filing on 11-15 and survival data are not mature.",
-      "wrong_if": "closes below $14.00 (more than half of the gap from the $10.63 close given back), or Summit or the FDA says HARMONi-3 will not support a US filing, or the overall-survival analysis turns unfavorable, or the PFS result is restated",
-      "sources": [
-        "https://www.stocktitan.net/news/SMMT/ivonescimab-plus-chemo-demonstrates-statistically-significant-1pxoe3p26pf8.html",
-        "https://wtbx.com/2026/11/30/summits-lung-cancer-drug-cuts-risk-of-disease-progression-in-late-stage-trial/",
-        "https://www.marketscreener.com/news/summit-s-lung-cancer-drug-cuts-risk-of-disease-progression-in-late-stage-trial-ce7851dedc80f325"
-      ]
-    }
-  ],
+  "picks": [],
   "close": [],
   "watch": [
+    "SNDK",
     "MCHP",
     "TSLA",
     "MRVL",
     "NVDA",
     "VRTX",
-    "MRK",
     "ADI",
     "DLTR",
     "ANF",
