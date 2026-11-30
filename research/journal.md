@@ -2047,3 +2047,15 @@ Sources: state/account.json and state/market.json (10:21 ET) ; ledger/trades.csv
 - Market: Investrade (10:26 ET): Dow +0.27%, S&P 500 +0.44% at 7,329, Nasdaq +0.82%, Russell 2000 flat; 10-year 4.97%, 2-year 4.76%; WTI $84.03; Chicago PMI 57.4 against 55.0 expected. Eurasia Business News (12:45 ET): S&P +0.62% at 7,342.73, Nasdaq +1.02%. A 24/7 Wall St. card set shows the S&P +2% and the Nasdaq +3% at the open and at noon, which no other source and not the bot's own SPY and QQQ prices support; ignored.
 - Watch list unchanged: SNDK, MCHP, TSLA, MRVL, NVDA, VRTX, ADI, DLTR, ANF, DKS.
 Sources: state/account.json and state/market.json (14:20 ET) ; ledger/trades.csv ; https://www.investing.com/news/stock-market-news/summit-shares-soar-over-70-after-lung-cancer-drug-beats-keytruda-in-global-trial-5056344 ; https://premarketdaily.com/2026/11/30/can-summit-therapeutics-hold-a-70-gap-after-beating-keytruda-in-a-phase-iii-trial/ ; https://investrade.com/mid-morning-look-november-30-2026/ ; https://eurasiabusinessnews.com/2026/11/30/stock-market-today-november-30-2026-tech-stocks-keep-regaining-ground/ ; https://finance.yahoo.com/markets/stocks/articles/palo-alto-soars-10-ai-160219595.html ; https://stocktwits.com/news-articles/markets/equity/dks-stock-gets-a-sell-rating-ahead-of-q3-earnings-analyst-warns-fy-27-outlook-about-to-get-worse/cNbiWEAR90W
+
+### 14:51 ET hourly scan (Claude API, bot/scan.py)
+14:51 ET scan, covering the 27 minutes since the 14:24 ET research run. No new picks and no closes.
+
+New picks: none. The search tool hit its limit before I could check the afternoon movers. A CNBC movers page names Anthropic, CrowdStrike, Netlist and Bath & Body Works, but I could not read why those stocks moved, how much, or get a second outlet. Nothing gets picked without the 6% move, the estimate change and two sources. SEALSQ (+80%) and Arqit (+22%) are moving on the same AI-encryption fear behind this morning's PANW, NET and ZS move (TipRanks). That is a sector rumor, not an estimate change. SharonAI (SHAZ, +19% premarket) rose with no company news (GuruFocus). Nothing on the watch list reached 6% on news: SNDK +5.5% and below VWAP, MRVL +3.5%, ADI +2.2%, ANF +3.2%, TSLA +3.1%, MCHP +1.9%, and DKS -8.2% (no dated reason; not a mega-cap and not on today's earnings, so rule 9 does not apply). The bot still has three free slots and $29.12 of room.
+
+Open positions:
+- SMMT 19.76 (+85.5% today, above VWAP 19.22). Wrong-if is a close under $14.00, a statement that HARMONi-3 will not support a US filing, an unfavorable survival analysis or a restated PFS result. None has happened. The only FDA item found is the 11-15 rejection, already in the thesis. Keep.
+- RVTY 152.90 (+1.0%). It has no written wrong-if and no company news turned up (the newsroom search shows nothing recent). It reaches its 28-day limit tomorrow and is sold then, so no early close.
+
+Nothing new is carried int
+- No new picks, no closes.
