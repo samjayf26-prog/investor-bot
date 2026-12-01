@@ -2127,3 +2127,15 @@ New-pick candidates, none written:
 Open position:
 - SMMT, keep. It is at 21.98 (+7.7% today, above VWAP), well above the $14.00 close in its wrong-if. Today'
 - No new picks, no closes.
+
+### 11:51 ET hourly scan (Claude API, bot/scan.py)
+Hourly scan at 11:51 ET. The last research run was at 10:24 ET (15:24Z). No new picks and no closes. The search tool hit its usage limit after the second round of queries, so the checks below rest on CNBC, Benzinga and CoinDesk pages read before the cutoff.
+
+New-pick candidates, none written:
+- HUT (Hut 8) is up about 11-13% (around $62.70-$65.86) on an 18-year, $7.2B triple-net lease with an unnamed developer of frontier AI models. CNBC (with the price as of 10:20 ET), Benzinga and CoinDesk all describe it as a company announcement on Tuesday morning, which puts it before the 10:24 research run. The rulebook only allows stories that broke after that run, so it does not qualify here. A same-morning deal with American Bitcoin (ABTC) also muddies the read. If the next research run wants it: the contract is concrete and large, but the customer is unnamed.
+- CBRS (Cerebras) is up about 21% on a multiyear Nvidia inference agreement. It was already flagged at 10:51. A partnership is not an estimate change and the release time is still unconfirmed.
+- VICR (Vicor) is up 12.6% and appears only in Benzinga's price list. I found no catalyst and no second source, so it does not qualify.
+- Infleqtion is up 11% on a deal to put a quantum computer at Nvidia's research center. That is a partnership, not an estimate change, and the news was early morning.
+- FCEL and APLD are moving in sympathy with BE and Hut 8, with no company news of their own.
+- Crypto names (COIN, MSTR, MARA, GLXY) are bo
+- No new picks, no closes.
