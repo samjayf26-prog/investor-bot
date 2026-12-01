@@ -1,19 +1,35 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T19:24:51Z",
-  "expires_at": "2026-11-30T20:30:00Z",
-  "picks": [],
+  "generated_at": "2026-12-01T13:55:10Z",
+  "expires_at": "2026-12-01T20:30:00Z",
+  "picks": [
+    {
+      "id": "2026-12-01-BE",
+      "symbol": "BE",
+      "action": "buy",
+      "conviction": 1,
+      "max_entry_price": 218.0,
+      "stop_pct": 0.2,
+      "thesis": "Bloomberg reported on 2026-11-30, from an air permit application SpaceX filed with Texas regulators on 11-13, that SpaceX plans about 4.3 GW of Bloom fuel cells for a $24B AI data center at Starbase. That is more than two years of Bloom's factory output (2 GW a year by end-2026; 2026 revenue guide $4.4B-$4.6B). Shares rose 18% to $192.42 on Monday and gap about 10% more pre-market. A 6%+ gap on a documented customer plan; smallest size because neither company has confirmed an order and a permit is not a contract.",
+      "wrong_if": "closes below $180.00 (most of the move from the $163.02 pre-news close given back), or Bloom or SpaceX says there is no order or that the permit's fuel cells are not Bloom's, or the permit application is withdrawn or denied",
+      "sources": [
+        "https://stockanalysis.com/news/spacex-bloom-fuel-cells-starbase-data-center/",
+        "https://financefeeds.com/bloom-energy-stock-spacex-starbase-fuel-cells/",
+        "https://247wallst.com/investing/2026/12/01/a-spacex-permit-filing-sends-bloom-energy-stock-up-18/"
+      ]
+    }
+  ],
   "close": [],
   "watch": [
-    "SNDK",
-    "MCHP",
-    "TSLA",
-    "MRVL",
+    "HOOD",
     "NVDA",
-    "VRTX",
-    "ADI",
-    "DLTR",
-    "ANF",
-    "DKS"
+    "MRVL",
+    "CRWD",
+    "SNDK",
+    "TSLA",
+    "GOOGL",
+    "VSAT",
+    "RBRK",
+    "VRTX"
   ]
 }
