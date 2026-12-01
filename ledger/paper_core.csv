@@ -23,3 +23,4 @@ time,side,symbol,notional,price,reason,mode
 2026-11-23T20:40:52.819882+00:00,sell,SPY,3.58,,rebalance trend=0 vol=0.4875 w=0.00 dip=0,paper
 2026-11-25T20:41:35.059194+00:00,buy,SPY,1.04,714.34,rebalance trend=0 vol=0.4774 w=0.00 dip=0,paper
 2026-11-27T17:41:28.662107+00:00,sell,SPY,1.21,,rebalance trend=0 vol=0.4838 w=0.00 dip=0,paper
+2026-12-01T20:41:05.694118+00:00,sell,SPY,1.43,,rebalance trend=0 vol=0.4823 w=0.00 dip=0,paper
