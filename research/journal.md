@@ -2139,3 +2139,16 @@ New-pick candidates, none written:
 - FCEL and APLD are moving in sympathy with BE and Hut 8, with no company news of their own.
 - Crypto names (COIN, MSTR, MARA, GLXY) are bo
 - No new picks, no closes.
+
+### 12:51 ET hourly scan (Claude API, bot/scan.py)
+Hourly scan at 12:51 ET. The last research run was at 10:24 ET (15:24Z). No new picks and no closes. The search tool hit its usage limit after the first round of queries, so I could not get a second source for the one new story, and I could not confirm when it broke.
+
+New-pick candidate, not written:
+- AMD is up about 8% on a multiyear deal to supply embedded x86 processors for Waymo's self-driving computers. Investing.com posted it around 12:04 ET, so it may have broken after the research run. There is only one source, with no AMD or Waymo press release and no second outlet. I could not check whether the deal was announced before 10:24. A supply partnership this size probably does not change a company of AMD's scale's estimates for the year. It fails rule 7's two-source check and is doubtful under rule 2. The next run can look at it again if a primary release turns up and the gap holds above 6%.
+
+Other names, none qualify:
+- XYZ (Block) is up on a $2.87B debt and convertible offering, Monday's Fitch upgrade to BBB and an Evercore price-target raise. That is financing and ratings news, not an estimate change, and part of it is a day old.
+- SANA is up 9% after submitting a trial application, and MLTX is up 3% after the FDA accepted its filing. Both are filing steps, not decisions.
+- HUT, CBRS, Infleqtion, HOOD and COIN were all covered in earlier scans and nothing new has come out.
+- RBRK is down 15%. Rule 1 means no trade on a drop, and it is not a mega-cap for the experiment
+- No new picks, no closes.
