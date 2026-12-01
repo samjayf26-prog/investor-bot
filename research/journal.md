@@ -2152,3 +2152,19 @@ Other names, none qualify:
 - HUT, CBRS, Infleqtion, HOOD and COIN were all covered in earlier scans and nothing new has come out.
 - RBRK is down 15%. Rule 1 means no trade on a drop, and it is not a mega-cap for the experiment
 - No new picks, no closes.
+
+### 13:51 ET hourly scan (Claude API, bot/scan.py)
+13:51 ET hourly scan. The last research run was at 10:24 ET (15:24Z). No new picks and no closes. The search tool hit its usage limit after the third round of queries. There are 3 free slots and $38.19 of room, so limits did not stop any pick. Nothing new qualified.
+
+New-pick candidate, not written:
+- AMD (Waymo) is up about 7.6-8%, touching $462. A second outlet now confirms it: Motley Fool (fool.com/investing/2026/12/01/amd-s-waymo-deal-is-a-bigger-than-it-looks/) says AMD and Waymo jointly announced a multi-year deal for AMD's embedded x86 processors in Waymo's self-driving computer. That covers the two-source gap from the 12:51 scan. Two problems remain:
+  - I still could not confirm the release time. The search limit stopped me before I found the press release, so I cannot show it broke after 10:24.
+  - A chip supply partnership with Waymo, with no dollar value disclosed, does not plausibly change this year's estimates for a company AMD's size. Rule 2 asks for a concrete estimate change and a contract that changes the year. A multi-year design win does not meet that.
+  I am passing. The next research run can look again if AMD gives a revenue figure or an analyst raises estimates because of the deal.
+
+Other names:
+- MRVL (+5.5%) is below 6%.
+- HOOD (+8%) is still moving on the weekend-trading report the research run already passed on.
+- BE is already today's pick and SMMT is already held.
+- RBRK is down 15%. Rule 1 means no trade on a drop, and it is not a mega-cap for th
+- No new picks, no closes.
