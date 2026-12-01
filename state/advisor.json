@@ -1,9 +1,16 @@
 {
-  "2026-11-30-SMMT": {
-    "at": "2026-11-30T15:21:21.881016+00:00",
-    "confidence": 0.9,
-    "date": "2026-11-30",
+  "2026-12-01-1420-AMD": {
+    "at": "2026-12-01T19:30:07.351828+00:00",
+    "confidence": 0.93,
+    "date": "2026-12-01",
     "decision": "confirm",
-    "reason": "The only headline (fiscal.ai, 12:31Z: 'Summit Therapeutics Announces Positive Topline Results from Phase III HARMONi-3 Trial') backs the thesis. Nothing reverses the news or shows a wrong-if condition, and at $18.80 the stock is well above the $14.00 close threshold and below the $20 max entry."
+    "reason": "The newest headline, 'Waymo Selects AMD Chips to Power Autonomous Ride-Hailing Fleet' (fiscal.ai/Dow Jones, 19:01Z), backs the deal the thesis rests on; nothing reverses or narrows it, there is no guidance cut or halt, and the stock at $463.89 is well above the $427.00 wrong-if level."
+  },
+  "2026-12-01-1420-HUT": {
+    "at": "2026-12-01T19:30:03.518985+00:00",
+    "confidence": 0.88,
+    "date": "2026-12-01",
+    "decision": "confirm",
+    "reason": "The newest headline, 'Hut 8 Signs $7.2 Billion Data Center Lease Agreement' (fiscal.ai, 12:32Z), confirms the 18-year, 200 MW lease behind the thesis; the companion 8-K on the American Bitcoin buyout of colocation facilities does not reverse it, and no wrong-if condition has occurred, since the pric"
   }
 }
