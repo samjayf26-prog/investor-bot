@@ -25,3 +25,4 @@ time,side,symbol,notional,price,reason,mode
 2026-11-23T15:25:18.277417+00:00,sell,SPY,4.05,,fund pick,live
 2026-11-25T20:41:38.057974+00:00,buy,SPY,3.02,714.34,rebalance trend=0 vol=0.4774 w=0.00 dip=0,live
 2026-11-30T20:41:14.242465+00:00,buy,SPY,24.17,734.18,rebalance trend=0 vol=0.4798 w=0.00 dip=0,live
+2026-12-01T20:41:00.968657+00:00,buy,SPY,1.97,739.85,rebalance trend=0 vol=0.4824 w=0.00 dip=0,live
