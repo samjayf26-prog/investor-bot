@@ -345,7 +345,10 @@ def run(api, cfg, today, root=ROOT):
     if not cfg.get("learning", True):
         lines.append("Learning is off in config.json; nothing changed.")
     elif already:
-        lines.append("Already tuned today; this run only refreshed the scorecard.")
+        changed = [r for r in read_csv(root / "research" / "tuning_log.csv") if r.get("date") == today.isoformat()]
+        lines.append((f"Tuned earlier today: {len(changed)} setting(s) changed, listed in research/tuning_log.csv."
+                      if changed else "Tuned earlier today: nothing changed.")
+                     + " This run only refreshed the scorecard.")
     else:
         start_et = datetime.strptime(sc["start_et"], "%H:%M").time()
         sessions = load_sessions(api, sc["symbols"], start_et, today)

@@ -140,7 +140,7 @@ def test_a_later_run_refreshes_the_scorecard_but_tunes_only_once(tmp_path):
     rows = list(csv.DictReader(open(tmp_path / "research" / "benchmark.csv")))
     assert [(r["date"], r["bot"]) for r in rows] == [(TODAY.isoformat(), "81.25")]
     card = (tmp_path / "research" / "scorecard.md").read_text()
-    assert "Bot $81.25" in card and "only refreshed the scorecard" in card
+    assert "Bot $81.25" in card and "setting(s) changed" in card and "only refreshed the scorecard" in card
     assert (tmp_path / "tuning.json").read_text() == tuning_before
     assert (tmp_path / "research" / "tuning_log.csv").read_text() == log_before
 
