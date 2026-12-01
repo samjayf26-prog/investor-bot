@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-01T16:21:31.742367+00:00",
+  "as_of": "2026-12-01T16:52:58.501636+00:00",
   "mode": "live",
-  "equity": "71.75",
+  "equity": "71.72",
   "cash": "18.39",
   "core": {
     "symbol": "SPY",
-    "value": 44.99,
+    "value": 45.05,
     "leverage": true,
     "held": {
-      "SPY": 44.99,
+      "SPY": 45.05,
       "TQQQ": 0.0
     },
     "signals": {
@@ -28,17 +28,17 @@
       "symbol": "SMMT",
       "qty": "0.37198427",
       "avg_entry_price": "18.818",
-      "current_price": "22.51",
-      "unrealized_pl": "1.373366",
-      "unrealized_plpc": "0.1962"
+      "current_price": "22.26",
+      "unrealized_pl": "1.28037",
+      "unrealized_plpc": "0.18291"
     },
     {
       "symbol": "SPY",
       "qty": "0.060981062",
       "avg_entry_price": "726.097141",
-      "current_price": "737.79",
-      "unrealized_pl": "0.713043",
-      "unrealized_plpc": "0.0161"
+      "current_price": "738.77",
+      "unrealized_pl": "0.772804",
+      "unrealized_plpc": "0.01745"
     }
   ]
 }
