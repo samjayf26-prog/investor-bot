@@ -2111,3 +2111,19 @@ Sources: state/account.json ; research/scorecard.md ; https://unusualwhales.com/
 - References for the names seen a day late, at Monday's closes: GOOGL about $294.89, VSAT about $73.82 (compare around 12-14).
 - Watch list unchanged: HOOD, NVDA, MRVL, CRWD, SNDK, TSLA, GOOGL, VSAT, RBRK, VRTX.
 Sources: state/account.json and state/market.json (10:20 ET) ; ledger/trades.csv ; https://www.financial-news.co.uk/bloom-energy-soars-18-as-spacex-bloom-energy-deal-claim-unravels/ ; https://247wallst.com/investing/2026/12/01/bloom-energy-climbs-7-as-elon-musks-spacex-taps-it-for-4-3-gigawatts-at-texas-ai-campus-fuelcell-energy-rallies-7-plug-power-gains-3/ ; https://api.finexus.net/api/news/earnings/130930/html ; https://www.zacks.com/stock/news/3037813/robinhood-expands-trading-access-can-it-gain-an-edge-over-peers ; https://en.bloomingbit.io/feed/news/125637
+
+### 10:51 ET hourly scan (Claude API, bot/scan.py)
+Hourly scan at 10:51 ET. The last research run was at 10:24 ET. No new picks and no closes. The search tool hit its usage limit after the first round of queries, so I could not get a second source for any new story or confirm when any of them broke.
+
+New-pick candidates, none written:
+- Cerebras is up on an Nvidia tie-up for AI agents (Investing.com/Reuters). There is only one source, I can't tell whether it broke after 10:24, and a partnership headline is not an estimate change.
+- Coherus is up about 26% after the FDA approved US manufacturing (MyAllies). There is only one source, the outlet is low-tier and the release time is unknown. A manufacturing-site approval is not clearly a change to this year's estimates.
+- Gossamer Bio is up after the FDA accepted its seralutinib application (Investing.com). Acceptance is a filing step, not a decision, the size of the gap is unknown and there is no second source.
+- Marathon Petroleum is up on a $5B buyback expansion (Finexus). That is capital return, not an estimate change, there is one source and the move size is unknown.
+- Sol-Gel's Phase 3 result is a day old.
+- DBVT is down 12% after the FDA gave its application a standard review. Rule 1 means no trade on a drop.
+- HOOD is at +7.15%, still on the weekend-trading timing report. The research run already passed on it under rule 2 and nothing new has come out.
+
+Open position:
+- SMMT, keep. It is at 21.98 (+7.7% today, above VWAP), well above the $14.00 close in its wrong-if. Today'
+- No new picks, no closes.
