@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T19:26:08Z",
+  "generated_at": "2026-12-01T19:29:09Z",
   "expires_at": "2026-12-01T20:30:00Z",
   "picks": [
     {
@@ -17,19 +17,55 @@
         "https://financefeeds.com/bloom-energy-stock-spacex-starbase-fuel-cells/",
         "https://247wallst.com/investing/2026/12/01/a-spacex-permit-filing-sends-bloom-energy-stock-up-18/"
       ]
+    },
+    {
+      "id": "2026-12-01-1420-HUT",
+      "symbol": "HUT",
+      "action": "buy",
+      "conviction": 1,
+      "max_entry_price": 67.5,
+      "stop_pct": 0.2,
+      "max_hold_days": 28,
+      "earliest_et": "10:00",
+      "confirm_vwap": false,
+      "thesis": "Hut 8 announced on 2026-12-01 (6:30 ET release) an 18-year, $7.2B triple-net lease of about 200 MW to an unnamed developer of frontier AI models: expected average NOI $400M a year, lifting contracted average NOI about 22% to $2.2B; build-out due Q2 2027, funded at project level with no equity issue expected. Shares gapped from $56.35 to about $66 (+17%). A 12%+ gap on a signed contract that changes estimates (rule 2's top bucket). Smallest size: tenant unnamed, no stated guarantor, and part of the move is bitcoin's 4% rise.",
+      "wrong_if": "closes below $56.35 (the whole gap given back), or the lease is terminated or cut back, or Hut 8 sells shares to fund this build-out after saying it would not, or the Q2 2027 build-out target slips by more than two quarters",
+      "sources": [
+        "https://www.stocktitan.net/news/HUT/hut-8-signs-18-year-7-2-billion-lease-with-a-developer-of-frontier-7wh2x1dauee0.html",
+        "https://finance.yahoo.com/technology/ai/articles/hut-8-signs-7-2-133954810.html",
+        "https://khanlist.com/story/stocks-making-the-biggest-moves-midday-bloom-energy-marvell-73061c14"
+      ]
+    },
+    {
+      "id": "2026-12-01-1420-AMD",
+      "symbol": "AMD",
+      "action": "buy",
+      "conviction": 1,
+      "max_entry_price": 470.0,
+      "stop_pct": 0.15,
+      "max_hold_days": 28,
+      "earliest_et": "10:00",
+      "confirm_vwap": false,
+      "thesis": "AMD and Alphabet's Waymo announced on 2026-12-01 a multi-year deal: Waymo picked AMD's embedded x86 processors for perception, planning and vehicle control in its self-driving computer, as it grows its fleet toward a reported 20,000 vehicles by end-2027. No dollar value was given and no analyst has changed estimates. Shares rose from about $427.70 to about $464 (+8.6%; about half is the chip rally, SMH +4.3%). Rule 2's big-name clause: a mega-cap on fresh company news, 6%+ net of SPY. Smallest size because this is a design win, not a guidance change.",
+      "wrong_if": "closes below $427.00 (all of today's move given back), or AMD or Waymo says the deal is cancelled or narrowed, or AMD cuts its guidance",
+      "sources": [
+        "https://www.fool.com/investing/2026/12/01/why-amd-stock-is-up-today/",
+        "https://stocktwits.com/news-articles/markets/equity/amd-stock-soars-after-waymo-chooses-advanced-micro-s-processors-to-power-robotaxi-fleet/cNP6kK4R9Y2",
+        "https://www.tipranks.com/news/amd-stock-surges-as-waymo-picks-its-chips-to-power-robotaxi-expansion"
+      ]
     }
   ],
   "close": [],
   "watch": [
-    "HUT",
-    "AMD",
-    "CBRS",
     "MRVL",
     "CRWD",
+    "OKTA",
+    "MDB",
+    "CRDO",
+    "NTAP",
+    "CBRS",
     "NVDA",
     "HOOD",
-    "GOOGL",
-    "VSAT",
     "VRTX"
   ]
 }
