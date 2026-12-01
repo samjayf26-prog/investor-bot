@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-11-30T20:41:14.242465+00:00",
+  "as_of": "2026-12-01T15:20:56.937279+00:00",
   "mode": "live",
-  "equity": "70.91",
-  "cash": "2.02",
+  "equity": "71.22",
+  "cash": "18.39",
   "core": {
     "symbol": "SPY",
-    "value": 44.77,
+    "value": 44.8,
     "leverage": true,
     "held": {
-      "SPY": 44.77,
+      "SPY": 44.8,
       "TQQQ": 0.0
     },
     "signals": {
@@ -25,28 +25,20 @@
   },
   "positions": [
     {
-      "symbol": "RVTY",
-      "qty": "0.107697218",
-      "avg_entry_price": "169.178",
-      "current_price": "154.33",
-      "unrealized_pl": "-1.599088",
-      "unrealized_plpc": "-0.08777"
-    },
-    {
       "symbol": "SMMT",
       "qty": "0.37198427",
       "avg_entry_price": "18.818",
-      "current_price": "20.165",
-      "unrealized_pl": "0.501063",
-      "unrealized_plpc": "0.07158"
+      "current_price": "21.58",
+      "unrealized_pl": "1.027421",
+      "unrealized_plpc": "0.14677"
     },
     {
       "symbol": "SPY",
       "qty": "0.060981062",
       "avg_entry_price": "726.097141",
-      "current_price": "734.21",
-      "unrealized_pl": "0.494731",
-      "unrealized_plpc": "0.01117"
+      "current_price": "734.68",
+      "unrealized_pl": "0.523392",
+      "unrealized_plpc": "0.01182"
     }
   ]
 }

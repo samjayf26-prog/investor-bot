@@ -1,14 +1,4 @@
 {
-  "2026-11-03-RVTY": {
-    "action": "buy",
-    "broker_symbol": "RVTY",
-    "entry_date": "2026-11-03",
-    "expiry": null,
-    "id": "2026-11-03-RVTY",
-    "max_hold_days": 28,
-    "stop_pct": 0.15,
-    "target_pct": null
-  },
   "2026-11-30-SMMT": {
     "action": "buy",
     "broker_symbol": "SMMT",

@@ -20,3 +20,4 @@ closed,id,symbol,action,opened,cost,pnl_approx,pnl_pct,reason,mode
 2026-11-25,2026-11-23-1020-NVDA,NVDA,buy,2026-11-23,5.89,-1.0,-0.1705,stop loss (-17.0%),live
 2026-11-30,2026-11-02-EL,EL,buy,2026-11-02,10.98,0.28,0.0256,max hold of 28 days,live
 2026-11-30,2026-11-02-IDXX,IDXX,buy,2026-11-02,18.31,1.61,0.0882,max hold of 28 days,live
+2026-12-01,2026-11-03-RVTY,RVTY,buy,2026-11-03,18.22,-1.81,-0.0991,max hold of 28 days,live
