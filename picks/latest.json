@@ -1,29 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T13:58:53Z",
+  "generated_at": "2026-12-02T15:24:12Z",
   "expires_at": "2026-12-02T20:30:00Z",
-  "picks": [
-    {
-      "id": "2026-12-02-GTLB",
-      "symbol": "GTLB",
-      "action": "buy",
-      "conviction": 2,
-      "max_entry_price": 64.5,
-      "stop_pct": 0.15,
-      "max_hold_days": 28,
-      "earliest_et": "10:00",
-      "confirm_vwap": false,
-      "thesis": "GitLab reported fiscal Q3 2027 after the close on 2026-12-01: revenue $293.6M (+20.2%) vs about $282M expected, adjusted EPS $0.24 vs $0.20, net new ARR growth 56% (42% the quarter before). It raised FY2027 revenue guidance to $1.156B-$1.158B from $1.129B-$1.133B and EPS to $0.90-$0.91 (consensus $0.87); Q4 revenue guide $312M-$314M vs $299M expected. About +27% pre-market ($60.21 at 7:00 ET vs a $47.57 close): a 12%+ gap on a guidance raise (rule 2). Six brokers raised targets to $63-$75. Risks: gross margin fell 4 points on AI costs; Q4 EPS guided to $0.19-$0.20.",
-      "wrong_if": "closes below $53.50 (more than half of the gap from the $47.57 close given back), or GitLab lowers the FY2027 revenue or EPS guidance it raised on 2026-12-01, or it restates the quarter",
-      "sources": [
-        "https://api.finexus.net/api/news/earnings/131316/html",
-        "https://www.gurufocus.com/news/9234747/gitlab-gtlb-stock-jumps-266-premarket-raised-fy2027-outlook",
-        "https://startupfortune.com/gitlab-stock-jumps-more-than-20-after-net-arr-growth-hits-56/",
-        "https://dev.to/dicaria_data/gitlabs-28-night-the-arr-curve-jumped-the-pl-didnt-88p",
-        "https://seekingalpha.com/news/4678525-biggest-stock-movers-wednesday-gtlb-crdo-mrvl-and-more"
-      ]
-    }
-  ],
+  "picks": [],
   "close": [],
   "watch": [
     "MRVL",
