@@ -34,17 +34,5 @@
     "target_pct": null,
     "thesis": "Hut 8 announced on 2026-12-01 (6:30 ET release) an 18-year, $7.2B triple-net lease of about 200 MW to an unnamed developer of frontier AI models: expected average NOI $400M a year, lifting contracted average NOI about 22% to $2.2B; build-out due Q2 2027, funded at project level with no equity issue expected. Shares gapped from $56.35 to about $66 (+17%). A 12%+ gap on a signed contract that changes estimates (rule 2's top bucket). Smallest size: tenant unnamed, no stated guarantor, and part of the move is bitcoin's 4% rise.",
     "wrong_if": "closes below $56.35 (the whole gap given back), or the lease is terminated or cut back, or Hut 8 sells shares to fund this build-out after saying it would not, or the Q2 2027 build-out target slips by more than two quarters"
-  },
-  "2026-12-02-GTLB": {
-    "action": "buy",
-    "broker_symbol": "GTLB",
-    "entry_date": "2026-12-02",
-    "expiry": null,
-    "id": "2026-12-02-GTLB",
-    "max_hold_days": 28,
-    "stop_pct": 0.15,
-    "target_pct": null,
-    "thesis": "GitLab reported fiscal Q3 2027 after the close on 2026-12-01: revenue $293.6M (+20.2%) vs about $282M expected, adjusted EPS $0.24 vs $0.20, net new ARR growth 56% (42% the quarter before). It raised FY2027 revenue guidance to $1.156B-$1.158B from $1.129B-$1.133B and EPS to $0.90-$0.91 (consensus $0.87); Q4 revenue guide $312M-$314M vs $299M expected. About +27% pre-market ($60.21 at 7:00 ET vs a $47.57 close): a 12%+ gap on a guidance raise (rule 2). Six brokers raised targets to $63-$75. Risks: gross margin fell 4 points on AI costs; Q4 EPS guided to $0.19-$0.20.",
-    "wrong_if": "closes below $53.50 (more than half of the gap from the $47.57 close given back), or GitLab lowers the FY2027 revenue or EPS guidance it raised on 2026-12-01, or it restates the quarter"
   }
 }
