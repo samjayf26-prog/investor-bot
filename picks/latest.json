@@ -1,13 +1,30 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T19:23:27Z",
+  "generated_at": "2026-12-02T19:25:13Z",
   "expires_at": "2026-12-02T20:30:00Z",
-  "picks": [],
-  "close": [
-    "2026-12-02-GTLB"
+  "picks": [
+    {
+      "id": "2026-12-02-1420-ARGX",
+      "symbol": "ARGX",
+      "action": "buy",
+      "conviction": 1,
+      "max_entry_price": 1185.0,
+      "stop_pct": 0.15,
+      "max_hold_days": 28,
+      "earliest_et": "10:00",
+      "confirm_vwap": false,
+      "thesis": "argenx reported on 2026-12-02 positive topline results from the 154-patient Phase 3 EMPASSION study: empasiprubart was non-inferior to IVIg (the standard of care) on 24-week grip strength in multifocal motor neuropathy and beat it on all key secondary endpoints; a BLA filing is next. Analysts call it a best-case result and model $1B+ a year from this use alone, a second franchise beside Vyvgart. ADRs +17% to a record (about $1,160 vs about $988), above the open and VWAP at 14:24 ET: a 12%+ gap on a concrete trial result (rule 2). Smallest size: no primary document read, dose undisclosed, approval still ahead.",
+      "wrong_if": "closes below $1,073.00 (half of the gap from the $987.89 close given back), or argenx or a regulator says EMPASSION will not support a filing in multifocal motor neuropathy, or the result is restated, or a serious safety problem with empasiprubart is reported",
+      "sources": [
+        "https://www.biopharmadive.com/news/argenx-empasiprubart-multifocal-motor-neuropathy-study-results/876123/",
+        "https://www.gurufocus.com/news/9234860/argenx-argx-shares-jump-as-experimental-nerve-therapy-matches-ivig-in-phase-3-trial",
+        "https://longbridge.com/en/news/307517325"
+      ]
+    }
   ],
+  "close": [],
   "watch": [
-    "ARGX",
+    "GTLB",
     "TGTX",
     "LLY",
     "ILMN",
