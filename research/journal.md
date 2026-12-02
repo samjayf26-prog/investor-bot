@@ -2259,3 +2259,20 @@ Sources: state/market.json ; state/account.json ; ledger/claude_calls.csv ; trad
 ### 11:51 ET hourly scan (Claude API, bot/scan.py)
 11:51 ET scan: no new picks and no closes. The search tool hit its usage limit after five queries, so this scan read fewer pages than usual and could not open or cross-check any article. One slot and $19.60 are free. New stories looked at: (1) CNBC's Wednesday movers list names Asana and Astera Labs. Their news came out before the open, which is before the 10:24 ET research run, and I could not read the moves or a second source, so neither is written. (2) TheStreet and Yahoo both report Cerebras jumping on a partnership with Nvidia, but Yahoo's story is dated a day ago. I could not confirm that the news is new today, check today's price, or check a primary source, so it is not written. (3) Two FDA items (Illumina's diagnostic approval, Gossamer's NDA acceptance) and an ARGX record high came up with no 6%+ move today shown, so none qualifies. Nothing found broke after 10:24 ET with a 6%+ gap on a concrete estimate change confirmed by two outlets. On the live board, nothing outside our holdings is up 6% or more. MDB (-15.8%), M (-13.9%) and CRDO (-7.6%) are drops, so rule 1 rules them out, and none is over $100B for the rule 9 experiment lane. Open positions against their wrong-ifs: SMMT 26.26 (+11.9% today) is far above its $14.00 line, and no news reversing HARMONi-3 turned up. Keep. AMD 458.70 is above its $427.00 line. It is down with chips (SMH -2.5%), which is a sector move and no reason to close, and nothing says the Waymo deal was cancelled or narrowed. Keep. HUT 67.33
 - No new picks, no closes.
+
+### 12:51 ET hourly scan (Claude API, bot/scan.py)
+12:51 ET scan: no new picks and no closes. The search tool hit its usage limit after three queries, so I couldn't open any article or cross-check one with a second source. One slot and $19.60 are free.
+
+New stories looked at:
+(1) Coherus BioSciences up 26% after an FDA approval of US manufacturing. The story is dated a day ago, before the 10:24 ET research run, and I couldn't check today's price or find a second source. Not written.
+(2) A Finexus item says TG Therapeutics hit a 52-week high on a $1B revenue milestone and a guidance raise. I couldn't find when the news broke, how much the stock is up today, or a second outlet. Rule 7 needs two sources, so it is not written.
+(3) The Summit 'beats Keytruda' story is the 11-30 news behind our open SMMT position, not a new catalyst.
+
+On the live board, nothing outside our holdings is up 6% or more. MDB (-17.5%) and M (-15.0%) are drops, so rule 1 rules them out, and neither is a mega-cap for the rule 9 lane. NVDA (-3.4%) has no earnings or guidance miss.
+
+Open positions, each checked against its wrong-if:
+- SMMT 26.99 (+15.1% today) is far above its $14.00 line, and no news reversing HARMONi-3 turned up. Keep.
+- AMD 458.22 is above its $427.00 line. It is down with chips (SMH -2.2%), which is a sector move, and nothing says the Waymo deal was cancelled or narrowed. Keep.
+- HUT 67.33 is above its $56.35 line, and the lease was not changed. Keep.
+- GTLB 51.705 (+8.7% today, -9.3% from the open) is under its $53.50 line right now. Th
+- No new picks, no closes.
