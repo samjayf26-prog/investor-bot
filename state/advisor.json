@@ -1,16 +1,9 @@
 {
-  "2026-12-01-1420-AMD": {
-    "at": "2026-12-01T19:30:07.351828+00:00",
-    "confidence": 0.93,
-    "date": "2026-12-01",
+  "2026-12-02-GTLB": {
+    "at": "2026-12-02T15:21:06.563505+00:00",
+    "confidence": 0.8,
+    "date": "2026-12-02",
     "decision": "confirm",
-    "reason": "The newest headline, 'Waymo Selects AMD Chips to Power Autonomous Ride-Hailing Fleet' (fiscal.ai/Dow Jones, 19:01Z), backs the deal the thesis rests on; nothing reverses or narrows it, there is no guidance cut or halt, and the stock at $463.89 is well above the $427.00 wrong-if level."
-  },
-  "2026-12-01-1420-HUT": {
-    "at": "2026-12-01T19:30:03.518985+00:00",
-    "confidence": 0.88,
-    "date": "2026-12-01",
-    "decision": "confirm",
-    "reason": "The newest headline, 'Hut 8 Signs $7.2 Billion Data Center Lease Agreement' (fiscal.ai, 12:32Z), confirms the 18-year, 200 MW lease behind the thesis; the companion 8-K on the American Bitcoin buyout of colocation facilities does not reverse it, and no wrong-if condition has occurred, since the pric"
+    "reason": "The 2026-12-01 'GitLab Inc. Reports Q3 2026 Financial Results and Raises Full-Year Outlook' headline still backs the thesis, and the newer 'RBC Raises Price Target on GitLab to $67 From $60' adds to it; the stock has faded to $49.72, below the $53.50 wrong-if level, but that condition is about the c"
   }
 }
