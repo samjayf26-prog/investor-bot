@@ -1,71 +1,40 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T19:29:09Z",
-  "expires_at": "2026-12-01T20:30:00Z",
+  "generated_at": "2026-12-02T13:58:53Z",
+  "expires_at": "2026-12-02T20:30:00Z",
   "picks": [
     {
-      "id": "2026-12-01-BE",
-      "symbol": "BE",
+      "id": "2026-12-02-GTLB",
+      "symbol": "GTLB",
       "action": "buy",
-      "conviction": 1,
-      "max_entry_price": 218.0,
-      "stop_pct": 0.2,
-      "thesis": "Bloomberg reported on 2026-11-30, from an air permit application SpaceX filed with Texas regulators on 11-13, that SpaceX plans about 4.3 GW of Bloom fuel cells for a $24B AI data center at Starbase. That is more than two years of Bloom's factory output (2 GW a year by end-2026; 2026 revenue guide $4.4B-$4.6B). Shares rose 18% to $192.42 on Monday and gap about 10% more pre-market. A 6%+ gap on a documented customer plan; smallest size because neither company has confirmed an order and a permit is not a contract.",
-      "wrong_if": "closes below $180.00 (most of the move from the $163.02 pre-news close given back), or Bloom or SpaceX says there is no order or that the permit's fuel cells are not Bloom's, or the permit application is withdrawn or denied",
-      "sources": [
-        "https://stockanalysis.com/news/spacex-bloom-fuel-cells-starbase-data-center/",
-        "https://financefeeds.com/bloom-energy-stock-spacex-starbase-fuel-cells/",
-        "https://247wallst.com/investing/2026/12/01/a-spacex-permit-filing-sends-bloom-energy-stock-up-18/"
-      ]
-    },
-    {
-      "id": "2026-12-01-1420-HUT",
-      "symbol": "HUT",
-      "action": "buy",
-      "conviction": 1,
-      "max_entry_price": 67.5,
-      "stop_pct": 0.2,
-      "max_hold_days": 28,
-      "earliest_et": "10:00",
-      "confirm_vwap": false,
-      "thesis": "Hut 8 announced on 2026-12-01 (6:30 ET release) an 18-year, $7.2B triple-net lease of about 200 MW to an unnamed developer of frontier AI models: expected average NOI $400M a year, lifting contracted average NOI about 22% to $2.2B; build-out due Q2 2027, funded at project level with no equity issue expected. Shares gapped from $56.35 to about $66 (+17%). A 12%+ gap on a signed contract that changes estimates (rule 2's top bucket). Smallest size: tenant unnamed, no stated guarantor, and part of the move is bitcoin's 4% rise.",
-      "wrong_if": "closes below $56.35 (the whole gap given back), or the lease is terminated or cut back, or Hut 8 sells shares to fund this build-out after saying it would not, or the Q2 2027 build-out target slips by more than two quarters",
-      "sources": [
-        "https://www.stocktitan.net/news/HUT/hut-8-signs-18-year-7-2-billion-lease-with-a-developer-of-frontier-7wh2x1dauee0.html",
-        "https://finance.yahoo.com/technology/ai/articles/hut-8-signs-7-2-133954810.html",
-        "https://khanlist.com/story/stocks-making-the-biggest-moves-midday-bloom-energy-marvell-73061c14"
-      ]
-    },
-    {
-      "id": "2026-12-01-1420-AMD",
-      "symbol": "AMD",
-      "action": "buy",
-      "conviction": 1,
-      "max_entry_price": 470.0,
+      "conviction": 2,
+      "max_entry_price": 64.5,
       "stop_pct": 0.15,
       "max_hold_days": 28,
       "earliest_et": "10:00",
       "confirm_vwap": false,
-      "thesis": "AMD and Alphabet's Waymo announced on 2026-12-01 a multi-year deal: Waymo picked AMD's embedded x86 processors for perception, planning and vehicle control in its self-driving computer, as it grows its fleet toward a reported 20,000 vehicles by end-2027. No dollar value was given and no analyst has changed estimates. Shares rose from about $427.70 to about $464 (+8.6%; about half is the chip rally, SMH +4.3%). Rule 2's big-name clause: a mega-cap on fresh company news, 6%+ net of SPY. Smallest size because this is a design win, not a guidance change.",
-      "wrong_if": "closes below $427.00 (all of today's move given back), or AMD or Waymo says the deal is cancelled or narrowed, or AMD cuts its guidance",
+      "thesis": "GitLab reported fiscal Q3 2027 after the close on 2026-12-01: revenue $293.6M (+20.2%) vs about $282M expected, adjusted EPS $0.24 vs $0.20, net new ARR growth 56% (42% the quarter before). It raised FY2027 revenue guidance to $1.156B-$1.158B from $1.129B-$1.133B and EPS to $0.90-$0.91 (consensus $0.87); Q4 revenue guide $312M-$314M vs $299M expected. About +27% pre-market ($60.21 at 7:00 ET vs a $47.57 close): a 12%+ gap on a guidance raise (rule 2). Six brokers raised targets to $63-$75. Risks: gross margin fell 4 points on AI costs; Q4 EPS guided to $0.19-$0.20.",
+      "wrong_if": "closes below $53.50 (more than half of the gap from the $47.57 close given back), or GitLab lowers the FY2027 revenue or EPS guidance it raised on 2026-12-01, or it restates the quarter",
       "sources": [
-        "https://www.fool.com/investing/2026/12/01/why-amd-stock-is-up-today/",
-        "https://stocktwits.com/news-articles/markets/equity/amd-stock-soars-after-waymo-chooses-advanced-micro-s-processors-to-power-robotaxi-fleet/cNP6kK4R9Y2",
-        "https://www.tipranks.com/news/amd-stock-surges-as-waymo-picks-its-chips-to-power-robotaxi-expansion"
+        "https://api.finexus.net/api/news/earnings/131316/html",
+        "https://www.gurufocus.com/news/9234747/gitlab-gtlb-stock-jumps-266-premarket-raised-fy2027-outlook",
+        "https://startupfortune.com/gitlab-stock-jumps-more-than-20-after-net-arr-growth-hits-56/",
+        "https://dev.to/dicaria_data/gitlabs-28-night-the-arr-curve-jumped-the-pl-didnt-88p",
+        "https://seekingalpha.com/news/4678525-biggest-stock-movers-wednesday-gtlb-crdo-mrvl-and-more"
       ]
     }
   ],
   "close": [],
   "watch": [
     "MRVL",
-    "CRWD",
-    "OKTA",
     "MDB",
     "CRDO",
-    "NTAP",
-    "CBRS",
+    "OKTA",
     "NVDA",
-    "HOOD",
-    "VRTX"
+    "M",
+    "SIG",
+    "BE",
+    "CRM",
+    "SNOW"
   ]
 }
