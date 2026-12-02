@@ -2276,3 +2276,21 @@ Open positions, each checked against its wrong-if:
 - HUT 67.33 is above its $56.35 line, and the lease was not changed. Keep.
 - GTLB 51.705 (+8.7% today, -9.3% from the open) is under its $53.50 line right now. Th
 - No new picks, no closes.
+
+### 13:51 ET hourly scan (Claude API, bot/scan.py)
+13:51 ET scan: no new picks and no closes. The search tool hit its usage limit after six queries, so I couldn't cross-check any new story. One slot and $19.58 are free.
+
+New stories looked at:
+(1) An Investing.com list of big movers shows Illumina (ILMN) up 80.18%. A move that size in a large-cap is unlikely, and the 11:51 scan found no 6%+ move after Illumina's diagnostic approval. ILMN isn't on our live board, and I couldn't get a second outlet or a primary source. Not written.
+(2) argenx rose 15%+ in premarket trading on its Phase 3 empasiprubart data. That news came out before the 10:24 ET research run, so it isn't new to this scan.
+(3) Snowflake raised its forecast, but the Crypto Briefing story describes an after-hours jump after a second quarter, which looks like old news. SNOW is -0.61% on the board today. Not written.
+(4) Cerebras and Nvidia: the move happened on 12-01, before the research run.
+(5) Benzinga's lists of intraday gainers (AIXI, NCTY, TGEN, STEM) are all stocks under $3 with no concrete estimate change. Not written.
+
+On the live board, nothing outside our holdings is up 6% or more. MDB (-17.4%) and M (-13.9%) are drops, so rule 1 rules them out, and neither is a mega-cap for the rule 9 lane.
+
+Open positions, each checked against its wrong-if:
+- SMMT 27.21 (+16.0% today) is far above its $14.00 line, and no news reversing HARMONi-3 turned up. Keep.
+- AMD 465.18 is above its $427.00 line. Nothing says the Waymo deal was cancelled or narrowed. Keep.
+- HUT 6
+- No new picks, no closes.
