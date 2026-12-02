@@ -34,5 +34,17 @@
     "target_pct": null,
     "thesis": "Hut 8 announced on 2026-12-01 (6:30 ET release) an 18-year, $7.2B triple-net lease of about 200 MW to an unnamed developer of frontier AI models: expected average NOI $400M a year, lifting contracted average NOI about 22% to $2.2B; build-out due Q2 2027, funded at project level with no equity issue expected. Shares gapped from $56.35 to about $66 (+17%). A 12%+ gap on a signed contract that changes estimates (rule 2's top bucket). Smallest size: tenant unnamed, no stated guarantor, and part of the move is bitcoin's 4% rise.",
     "wrong_if": "closes below $56.35 (the whole gap given back), or the lease is terminated or cut back, or Hut 8 sells shares to fund this build-out after saying it would not, or the Q2 2027 build-out target slips by more than two quarters"
+  },
+  "2026-12-02-1420-ARGX": {
+    "action": "buy",
+    "broker_symbol": "ARGX",
+    "entry_date": "2026-12-02",
+    "expiry": null,
+    "id": "2026-12-02-1420-ARGX",
+    "max_hold_days": 28,
+    "stop_pct": 0.15,
+    "target_pct": null,
+    "thesis": "argenx reported on 2026-12-02 positive topline results from the 154-patient Phase 3 EMPASSION study: empasiprubart was non-inferior to IVIg (the standard of care) on 24-week grip strength in multifocal motor neuropathy and beat it on all key secondary endpoints; a BLA filing is next. Analysts call it a best-case result and model $1B+ a year from this use alone, a second franchise beside Vyvgart. ADRs +17% to a record (about $1,160 vs about $988), above the open and VWAP at 14:24 ET: a 12%+ gap on a concrete trial result (rule 2). Smallest size: no primary document read, dose undisclosed, approval still ahead.",
+    "wrong_if": "closes below $1,073.00 (half of the gap from the $987.89 close given back), or argenx or a regulator says EMPASSION will not support a filing in multifocal motor neuropathy, or the result is restated, or a serious safety problem with empasiprubart is reported"
   }
 }
