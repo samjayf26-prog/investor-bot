@@ -1,33 +1,33 @@
 {
-  "as_of": "2026-12-02T19:23:48.277320+00:00",
-  "as_of_et": "2026-12-02 14:23 ET",
+  "as_of": "2026-12-02T19:24:07.895503+00:00",
+  "as_of_et": "2026-12-02 14:24 ET",
   "note": "IEX feed. pct vs previous close and vs today's open; vwap_side = last vs today's VWAP.",
   "symbols": {
     "SPY": {
-      "last": 740.32,
+      "last": 740.325,
       "pct_vs_prev_close": 0.16,
       "pct_vs_open": 0.32,
-      "vwap": 739.297519,
+      "vwap": 739.29995,
       "vwap_side": "above"
     },
     "QQQ": {
-      "last": 668.035,
-      "pct_vs_prev_close": -0.32,
-      "pct_vs_open": 0.37,
-      "vwap": 666.075494,
+      "last": 668.145,
+      "pct_vs_prev_close": -0.3,
+      "pct_vs_open": 0.39,
+      "vwap": 666.08122,
       "vwap_side": "above"
     },
     "IWM": {
-      "last": 277.19,
+      "last": 277.195,
       "pct_vs_prev_close": 0.6,
       "pct_vs_open": 0.65,
-      "vwap": 276.396875,
+      "vwap": 276.397918,
       "vwap_side": "above"
     },
     "SMH": {
-      "last": 459.3,
-      "pct_vs_prev_close": -1.67,
-      "pct_vs_open": 0.27,
+      "last": 459.17,
+      "pct_vs_prev_close": -1.69,
+      "pct_vs_open": 0.24,
       "vwap": 457.384239,
       "vwap_side": "above"
     },
@@ -35,7 +35,7 @@
       "last": 79.875,
       "pct_vs_prev_close": -0.04,
       "pct_vs_open": 0.16,
-      "vwap": 79.851147,
+      "vwap": 79.851196,
       "vwap_side": "above"
     },
     "VIXY": {
@@ -49,28 +49,28 @@
       "last": 27.32,
       "pct_vs_prev_close": 16.45,
       "pct_vs_open": 13.13,
-      "vwap": 26.478692,
+      "vwap": 26.479113,
       "vwap_side": "above"
     },
     "AMD": {
       "last": 463.915,
       "pct_vs_prev_close": 0.04,
       "pct_vs_open": 2.29,
-      "vwap": 461.061889,
+      "vwap": 461.063635,
       "vwap_side": "above"
     },
     "HUT": {
-      "last": 68.49,
-      "pct_vs_prev_close": 5.55,
-      "pct_vs_open": 6.38,
-      "vwap": 66.855867,
+      "last": 68.44,
+      "pct_vs_prev_close": 5.47,
+      "pct_vs_open": 6.31,
+      "vwap": 66.858677,
       "vwap_side": "above"
     },
     "ARGX": {
-      "last": 1160.35,
-      "pct_vs_prev_close": 17.46,
-      "pct_vs_open": 3.41,
-      "vwap": 1156.511176,
+      "last": 1159.59,
+      "pct_vs_prev_close": 17.38,
+      "pct_vs_open": 3.34,
+      "vwap": 1156.513082,
       "vwap_side": "above"
     },
     "TGTX": {
@@ -84,7 +84,7 @@
       "last": 1410.1,
       "pct_vs_prev_close": 2.36,
       "pct_vs_open": 1.38,
-      "vwap": 1413.331217,
+      "vwap": 1413.329073,
       "vwap_side": "below"
     },
     "ILMN": {
@@ -95,45 +95,45 @@
       "vwap_side": "above"
     },
     "MRVL": {
-      "last": 152.95,
-      "pct_vs_prev_close": -0.52,
-      "pct_vs_open": 6.03,
-      "vwap": 151.381125,
+      "last": 153.085,
+      "pct_vs_prev_close": -0.43,
+      "pct_vs_open": 6.12,
+      "vwap": 151.382473,
       "vwap_side": "above"
     },
     "NVDA": {
-      "last": 152.89,
-      "pct_vs_prev_close": -2.46,
-      "pct_vs_open": -0.13,
-      "vwap": 151.546543,
+      "last": 153.0,
+      "pct_vs_prev_close": -2.39,
+      "pct_vs_open": -0.06,
+      "vwap": 151.549685,
       "vwap_side": "above"
     },
     "BE": {
       "last": 227.79,
       "pct_vs_prev_close": 0.26,
       "pct_vs_open": 4.08,
-      "vwap": 223.616074,
+      "vwap": 223.62587,
       "vwap_side": "above"
     },
     "MDB": {
-      "last": 278.84,
+      "last": 278.86,
       "pct_vs_prev_close": -17.19,
       "pct_vs_open": -6.03,
-      "vwap": 282.219371,
+      "vwap": 282.21239,
       "vwap_side": "below"
     },
     "CRM": {
       "last": 192.735,
       "pct_vs_prev_close": -0.92,
       "pct_vs_open": -0.63,
-      "vwap": 193.313581,
+      "vwap": 193.311861,
       "vwap_side": "below"
     },
     "SNOW": {
-      "last": 292.29,
-      "pct_vs_prev_close": -2.57,
-      "pct_vs_open": -1.69,
-      "vwap": 296.724706,
+      "last": 292.38,
+      "pct_vs_prev_close": -2.54,
+      "pct_vs_open": -1.66,
+      "vwap": 296.706524,
       "vwap_side": "below"
     }
   }
