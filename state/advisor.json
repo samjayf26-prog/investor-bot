@@ -1,16 +1,9 @@
 {
-  "2026-12-02-1420-ARGX": {
-    "at": "2026-12-02T19:26:12.856586+00:00",
-    "confidence": 0.93,
-    "date": "2026-12-02",
+  "2026-12-03-FIVE": {
+    "at": "2026-12-03T15:47:58.540163+00:00",
+    "confidence": 0.9,
+    "date": "2026-12-03",
     "decision": "confirm",
-    "reason": "The 2026-12-02 fiscal.ai/MarketScreener headline 'Argenx's Multifocal Motor Neuropathy Therapy Meets Primary Endpoint in Late-Stage Trial' supports the EMPASSION thesis, nothing reverses it or reports a safety problem, and at $1,158.56 the stock is well above the $1,073 wrong-if level (the Lumanity "
-  },
-  "2026-12-02-GTLB": {
-    "at": "2026-12-02T15:21:06.563505+00:00",
-    "confidence": 0.8,
-    "date": "2026-12-02",
-    "decision": "confirm",
-    "reason": "The 2026-12-01 'GitLab Inc. Reports Q3 2026 Financial Results and Raises Full-Year Outlook' headline still backs the thesis, and the newer 'RBC Raises Price Target on GitLab to $67 From $60' adds to it; the stock has faded to $49.72, below the $53.50 wrong-if level, but that condition is about the c"
+    "reason": "The 2026-12-02 GlobeNewswire release 'Five Below Reports Fiscal Third Quarter 2026 Financial Results' still supports the beat-and-raise thesis, and Truist's price-target cut to $284 (Buy kept) is not a reversal; no wrong-if condition has occurred, with the stock at $226.50, well above $207.26 and un"
   }
 }
