@@ -1,56 +1,19 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T13:56:32Z",
-  "expires_at": "2026-12-03T20:30:00Z",
-  "picks": [
-    {
-      "id": "2026-12-03-FIVE",
-      "symbol": "FIVE",
-      "action": "buy",
-      "conviction": 2,
-      "max_entry_price": 232.0,
-      "stop_pct": 0.15,
-      "max_hold_days": 28,
-      "earliest_et": "10:30",
-      "confirm_vwap": false,
-      "thesis": "Five Below reported fiscal Q3 after the 2026-12-02 close: net sales $1.30B (+25.4%), comparable sales +15.9%, EPS $1.55 against a consensus of $1.08 to $1.16. It raised its full-year guide: sales $5.76B to $5.80B (from $5.63B to $5.71B), comps +12.6% to +13.3% (from +10% to +12%), adjusted EPS $10.57 to $10.81 (from $9.83 to $10.31; consensus about $10.34). Shares +7% to +9% before the open (about $221.50 against a $207.26 close): a 6%+ gap on a beat with raised guidance (rule 2). Cautions: Q4 comps guided to +4% to +6% and inventory is up.",
-      "wrong_if": "closes below $207.26 (the whole gap given back), or Five Below cuts the full-year guidance it raised on 2026-12-02, or the Q3 results are restated",
-      "sources": [
-        "https://thecompanychronicle.com/story/five-below-q3-sales-up-25-percent-1-3-billion-raises-outlook-holiday-comps-4-6-percent-december-3-2026",
-        "https://www.gurufocus.com/news/9237380/five-below-five-stock-jumps-69-premarket-q3-beat-raised-guidance",
-        "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-snowflake-five-below-131033861.html"
-      ]
-    },
-    {
-      "id": "2026-12-03-NTSK",
-      "symbol": "NTSK",
-      "action": "buy",
-      "conviction": 1,
-      "max_entry_price": 34.0,
-      "stop_pct": 0.2,
-      "max_hold_days": 28,
-      "earliest_et": "10:30",
-      "confirm_vwap": false,
-      "thesis": "Netskope reported fiscal Q3 after the 2026-12-02 close: revenue $233.3M (+27%) against its $227M to $229M guide and a $228.2M consensus, ARR $960M, record net new ARR $61M (+30%), loss per share $0.01 against $0.03 expected. It raised its full-year revenue guide to $899M to $901M from $888M to $892M, by more than the beat, and narrowed its loss guide. Shares +10% after hours ($31.25 against a $28.32 close) and +16% to +18% before the open, helped by a security-sector rally on the NSA's post-quantum warning: a 12%+ gap on a beat and raise (rule 2). Smallest size: new CFO the same day; part of the gap is sector sentiment.",
-      "wrong_if": "closes below $28.32 (the whole gap given back), or Netskope cuts the full-year guidance it raised on 2026-12-02, or the Q3 results are restated",
-      "sources": [
-        "https://www.gurufocus.com/news/9236406/netskope-inc-ntsk-q3-2027-earnings-call-highlights-record-net-new-arr-raised-guidance-and-surging-ai-security-demand",
-        "https://finance.yahoo.com/markets/stocks/articles/netskope-ntsk-said-q3-earnings-021258494.html",
-        "https://www.panabee.com/news/netskope-earnings-q3-2027"
-      ]
-    }
-  ],
+  "generated_at": "2026-12-04T13:56:27Z",
+  "expires_at": "2026-12-04T20:30:00Z",
+  "picks": [],
   "close": [],
   "watch": [
-    "SNOW",
+    "S",
+    "DOCU",
+    "PD",
+    "NTSK",
     "CRM",
-    "PANW",
-    "CRWD",
-    "NET",
+    "SNOW",
     "IBIT",
     "NVDA",
     "GTLB",
-    "DG",
-    "IBM"
+    "CRWV"
   ]
 }
