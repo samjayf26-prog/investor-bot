@@ -1,153 +1,153 @@
 {
-  "as_of": "2026-12-04T15:51:56.275263+00:00",
-  "as_of_et": "2026-12-04 10:51 ET",
+  "as_of": "2026-12-04T16:20:58.174402+00:00",
+  "as_of_et": "2026-12-04 11:20 ET",
   "note": "IEX feed. pct vs previous close and vs today's open; vwap_side = last vs today's VWAP.",
   "symbols": {
     "SPY": {
-      "last": 730.83,
-      "pct_vs_prev_close": -1.11,
-      "pct_vs_open": -0.46,
-      "vwap": 732.015269,
+      "last": 731.02,
+      "pct_vs_prev_close": -1.08,
+      "pct_vs_open": -0.43,
+      "vwap": 731.780642,
       "vwap_side": "below"
     },
     "QQQ": {
-      "last": 656.08,
-      "pct_vs_prev_close": -2.38,
-      "pct_vs_open": -0.71,
-      "vwap": 657.743685,
-      "vwap_side": "below"
+      "last": 657.585,
+      "pct_vs_prev_close": -2.16,
+      "pct_vs_open": -0.48,
+      "vwap": 657.533277,
+      "vwap_side": "above"
     },
     "IWM": {
-      "last": 277.045,
-      "pct_vs_prev_close": 0.14,
-      "pct_vs_open": -0.01,
-      "vwap": 277.207585,
+      "last": 276.91,
+      "pct_vs_prev_close": 0.09,
+      "pct_vs_open": -0.06,
+      "vwap": 277.187509,
       "vwap_side": "below"
     },
     "SMH": {
-      "last": 439.965,
-      "pct_vs_prev_close": -6.26,
-      "pct_vs_open": -1.45,
-      "vwap": 442.126555,
-      "vwap_side": "below"
+      "last": 442.47,
+      "pct_vs_prev_close": -5.73,
+      "pct_vs_open": -0.89,
+      "vwap": 441.735935,
+      "vwap_side": "above"
     },
     "TLT": {
-      "last": 80.725,
-      "pct_vs_prev_close": 1.06,
-      "pct_vs_open": 0.57,
-      "vwap": 80.604871,
+      "last": 80.64,
+      "pct_vs_prev_close": 0.96,
+      "pct_vs_open": 0.47,
+      "vwap": 80.613687,
       "vwap_side": "above"
     },
     "VIXY": {
-      "last": 19.33,
-      "pct_vs_prev_close": 5.74,
-      "pct_vs_open": 3.07,
-      "vwap": 19.065119,
+      "last": 19.12,
+      "pct_vs_prev_close": 4.6,
+      "pct_vs_open": 1.95,
+      "vwap": 19.07461,
       "vwap_side": "above"
     },
     "SMMT": {
       "last": 27.87,
       "pct_vs_prev_close": -1.62,
       "pct_vs_open": -1.41,
-      "vwap": 28.227585,
+      "vwap": 28.209949,
       "vwap_side": "below"
     },
     "AMD": {
-      "last": 444.39,
-      "pct_vs_prev_close": -9.41,
-      "pct_vs_open": -4.47,
-      "vwap": 450.014901,
+      "last": 449.26,
+      "pct_vs_prev_close": -8.42,
+      "pct_vs_open": -3.43,
+      "vwap": 449.309936,
       "vwap_side": "below"
     },
     "HUT": {
-      "last": 58.715,
-      "pct_vs_prev_close": -8.6,
-      "pct_vs_open": -4.77,
-      "vwap": 59.858467,
-      "vwap_side": "below"
+      "last": 59.78,
+      "pct_vs_prev_close": -6.94,
+      "pct_vs_open": -3.04,
+      "vwap": 59.719042,
+      "vwap_side": "above"
     },
     "ARGX": {
-      "last": 1203.62,
-      "pct_vs_prev_close": 0.74,
-      "pct_vs_open": 0.51,
-      "vwap": 1204.52581,
-      "vwap_side": "below"
+      "last": 1204.15,
+      "pct_vs_prev_close": 0.78,
+      "pct_vs_open": 0.55,
+      "vwap": 1203.687852,
+      "vwap_side": "above"
     },
     "FIVE": {
-      "last": 208.965,
-      "pct_vs_prev_close": -2.24,
-      "pct_vs_open": -1.92,
-      "vwap": 207.634526,
+      "last": 209.05,
+      "pct_vs_prev_close": -2.2,
+      "pct_vs_open": -1.88,
+      "vwap": 207.711085,
       "vwap_side": "above"
     },
     "ULTA": {
-      "last": 673.5,
-      "pct_vs_prev_close": 5.82,
-      "pct_vs_open": 3.33,
-      "vwap": 670.847405,
+      "last": 676.115,
+      "pct_vs_prev_close": 6.23,
+      "pct_vs_open": 3.73,
+      "vwap": 671.466268,
       "vwap_side": "above"
     },
     "IOT": {
-      "last": 40.945,
-      "pct_vs_prev_close": -2.02,
-      "pct_vs_open": -0.86,
-      "vwap": 40.581966,
+      "last": 41.68,
+      "pct_vs_prev_close": -0.26,
+      "pct_vs_open": 0.92,
+      "vwap": 40.722213,
       "vwap_side": "above"
     },
     "DOCU": {
-      "last": 90.28,
-      "pct_vs_prev_close": 17.8,
-      "pct_vs_open": 3.82,
-      "vwap": 90.455982,
+      "last": 90.21,
+      "pct_vs_prev_close": 17.71,
+      "pct_vs_open": 3.74,
+      "vwap": 90.426844,
       "vwap_side": "below"
     },
     "S": {
-      "last": 30.41,
-      "pct_vs_prev_close": 14.5,
-      "pct_vs_open": 2.08,
-      "vwap": 30.58485,
-      "vwap_side": "below"
+      "last": 30.68,
+      "pct_vs_prev_close": 15.51,
+      "pct_vs_open": 2.99,
+      "vwap": 30.55835,
+      "vwap_side": "above"
     },
     "PD": {
-      "last": 16.84,
-      "pct_vs_prev_close": 14.6,
-      "pct_vs_open": 1.26,
-      "vwap": 16.972213,
-      "vwap_side": "below"
+      "last": 17.08,
+      "pct_vs_prev_close": 16.23,
+      "pct_vs_open": 2.71,
+      "vwap": 16.983721,
+      "vwap_side": "above"
     },
     "AGX": {
-      "last": 312.48,
-      "pct_vs_prev_close": -1.17,
-      "pct_vs_open": -0.53,
-      "vwap": 312.685064,
+      "last": 310.9,
+      "pct_vs_prev_close": -1.67,
+      "pct_vs_open": -1.03,
+      "vwap": 312.452999,
       "vwap_side": "below"
     },
     "TTD": {
-      "last": 15.67,
-      "pct_vs_prev_close": 6.09,
-      "pct_vs_open": -3.48,
-      "vwap": 15.935239,
+      "last": 15.765,
+      "pct_vs_prev_close": 6.74,
+      "pct_vs_open": -2.89,
+      "vwap": 15.910669,
       "vwap_side": "below"
     },
     "NTSK": {
-      "last": 35.84,
-      "pct_vs_prev_close": -3.24,
-      "pct_vs_open": -2.34,
-      "vwap": 36.307908,
+      "last": 35.98,
+      "pct_vs_prev_close": -2.86,
+      "pct_vs_open": -1.96,
+      "vwap": 36.202347,
       "vwap_side": "below"
     },
     "CRM": {
-      "last": 186.35,
-      "pct_vs_prev_close": 1.91,
-      "pct_vs_open": 1.91,
-      "vwap": 187.879882,
+      "last": 186.63,
+      "pct_vs_prev_close": 2.06,
+      "pct_vs_open": 2.06,
+      "vwap": 187.690241,
       "vwap_side": "below"
     },
     "IBIT": {
-      "last": 28.975,
-      "pct_vs_prev_close": -2.38,
-      "pct_vs_open": -0.97,
-      "vwap": 28.995753,
+      "last": 28.93,
+      "pct_vs_prev_close": -2.53,
+      "pct_vs_open": -1.13,
+      "vwap": 28.992715,
       "vwap_side": "below"
     }
   }
