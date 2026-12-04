@@ -3,7 +3,7 @@ name: learn
 on:
   schedule:
     # 20:15 and 21:15 UTC cover 4:15pm ET in both daylight-saving seasons; the
-    # second run sees today's update and stops.
+    # tuner runs once a day and every later run only refreshes the scorecard.
     - cron: "15 20,21 * * 1-5"
   workflow_dispatch:
 
