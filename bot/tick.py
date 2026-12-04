@@ -5,11 +5,21 @@ GitHub fires this repository's cron about once a day and hours late, so trade.ym
 window. This module is one long, cheap job that sleeps to each quarter-hour tick and asks
 GitHub to start trade.yml (command=cycle) on main. It holds no keys and never trades: the
 trade workflow decides everything, including "market is closed" on a holiday or after an
-early close. Before GitHub's six-hour job limit it starts a fresh run of itself and exits.
+early close.
 
-Every time rule is a pure function below (ticks_for, next_tick, plan) and is tested in
-tests/test_tick.py; run() only sleeps and shells out to `gh`.
+Two things it is careful about:
+- trade.yml and scan.yml share one concurrency group that keeps a single waiting run, so a
+  new start would cancel a run already waiting there (a `flatten`, a scan). A tick is
+  skipped when a trade or scan run is already waiting its turn.
+- GitHub ends a job after six hours and the day's ticks span 6 h 15 min, so a morning run
+  hands over to a fresh run in the early afternoon. It leaves only when GitHub shows the
+  next run waiting behind it, keeps ticking and retries after every tick when that fails,
+  and ends red (exit 1) if it reaches its own time limit with no successor.
+
+Every time rule is a pure function below (ticks_for, next_tick, plan, handover_due) and is
+tested in tests/test_tick.py; the rest sleeps and shells out to `gh`.
 """
+import json
 import os
 import subprocess
 import sys
@@ -26,12 +36,28 @@ FIRST_TICK = dtime(9, 38)
 LAST_TICK = dtime(15, 53)
 # A start before this exits at once instead of holding a runner until the open.
 EARLIEST_START = dtime(8, 0)
-# After this long a run hands over to a fresh one (the job itself is capped in tick.yml).
-MAX_RUN = timedelta(minutes=300)
+# A run that cannot reach the day's last tick starts trying to hand over this long after it
+# started, right after a tick, so the next run has a quarter of an hour to come up.
+HANDOVER_AFTER = timedelta(minutes=240)
+# No tick is waited for beyond this (tick.yml caps the job at 340 minutes).
+HARD_LIMIT = timedelta(minutes=330)
 
 TRADE_WORKFLOW = "trade.yml"
 TICK_WORKFLOW = "tick.yml"
+# The workflows in trade.yml's concurrency group ("trading").
+TRADING_GROUP = ("trade.yml", "scan.yml")
 
+# Kept short so the 15:53 tick's cycle is always started inside the core's window:
+# two tries of (list 10 s + start 20 s) and one 5 s pause is about a minute at worst.
+GH_TIMEOUT = 20
+LIST_TIMEOUT = 10
+TRIES = 2
+RETRY_WAIT = 5
+CONFIRM_CHECKS = 4
+CONFIRM_WAIT = 5
+
+
+# ---- time rules (pure) ----
 
 def ticks_for(day):
     """Every tick of one calendar day as New York datetimes; none at the weekend."""
@@ -58,41 +84,152 @@ def next_tick(now):
     return None
 
 
+def no_tick_reason(now):
+    """Why next_tick(now) is None, in words for the run log."""
+    now = now.astimezone(ET)
+    if now.weekday() >= 5:
+        return "it is the weekend"
+    if now.time() < EARLIEST_START:
+        return (f"it is before {EARLIEST_START.strftime('%H:%M')} ET, too early to wait for the "
+                "open; start the ticker again after that")
+    return "the day's last tick has passed"
+
+
+def needs_handover(started):
+    """True when a run started at `started` cannot reach the day's last tick in its limit."""
+    started = started.astimezone(ET)
+    ticks = ticks_for(started.date())
+    return bool(ticks) and ticks[-1] > started + HARD_LIMIT
+
+
 def plan(now, started):
-    """What a run does next: ("stop", None) when no tick is left today, ("handoff", tick)
-    when the next tick falls after this run's time limit, else ("wait", tick)."""
+    """What a run does next: ("stop", None) when no tick is left today, ("limit", tick) when
+    the next tick falls after this run's time limit, else ("wait", tick)."""
     tick = next_tick(now)
     if tick is None:
         return "stop", None
-    if tick > started.astimezone(ET) + MAX_RUN:
-        return "handoff", tick
+    if tick > started.astimezone(ET) + HARD_LIMIT:
+        return "limit", tick
     return "wait", tick
 
 
-def start_workflow(workflow, fields=(), tries=3):
+def handover_due(now, started):
+    """After a tick: True when a tick is still left today, this run cannot reach the last
+    one, and it has run long enough to hand over."""
+    if next_tick(now) is None or not needs_handover(started):
+        return False
+    return now.astimezone(ET) - started.astimezone(ET) >= HANDOVER_AFTER
+
+
+# ---- GitHub (through the gh CLI) ----
+
+def _dry_run():
+    return bool(os.environ.get("TICK_DRY_RUN"))
+
+
+def _gh(args, timeout=GH_TIMEOUT):
+    """Run one gh command. (True, its output) or (False, a short reason)."""
+    try:
+        done = subprocess.run(["gh", *args], capture_output=True, text=True, timeout=timeout)
+    except (OSError, subprocess.SubprocessError) as exc:
+        return False, str(exc)[:200]
+    if done.returncode == 0:
+        return True, done.stdout
+    return False, (done.stderr or done.stdout).strip()[:200]
+
+
+def dispatch(workflow, fields=(), gh=_gh):
     """Ask GitHub to start a workflow on main. True when GitHub accepted the request."""
     repo = os.environ.get("GITHUB_REPOSITORY", "")
-    cmd = ["gh", "workflow", "run", workflow, "--ref", "main"]
+    cmd = ["workflow", "run", workflow, "--ref", "main"]
     if repo:
         cmd += ["-R", repo]
     for field in fields:
         cmd += ["-f", field]
-    if os.environ.get("TICK_DRY_RUN"):
-        log(f"dry run: {' '.join(cmd)}")
+    if _dry_run():
+        log(f"dry run: gh {' '.join(cmd)}")
         return True
-    for attempt in range(tries):
-        try:
-            done = subprocess.run(cmd, capture_output=True, text=True, timeout=60)
-            if done.returncode == 0:
-                return True
-            problem = (done.stderr or done.stdout).strip()[:200]
-        except (OSError, subprocess.SubprocessError) as exc:
-            problem = str(exc)[:200]
-        log(f"could not start {workflow} (try {attempt + 1} of {tries}): {problem}")
-        if attempt + 1 < tries:
-            time.sleep(10 * (attempt + 1))
+    ok, out = gh(cmd)
+    if not ok:
+        log(f"could not start {workflow}: {out}")
+    return ok
+
+
+def list_runs(workflow=None, gh=_gh):
+    """Recent runs as (workflow file, status, run id), or None when GitHub could not be
+    asked. With `workflow`, that workflow's last 10 runs; without, the repository's last 40."""
+    base = "repos/" + (os.environ.get("GITHUB_REPOSITORY") or "{owner}/{repo}")
+    path = (f"{base}/actions/workflows/{workflow}/runs?per_page=10" if workflow
+            else f"{base}/actions/runs?per_page=40")
+    ok, out = gh(["api", path], timeout=LIST_TIMEOUT)
+    if not ok:
+        return None
+    try:
+        return [(str(r.get("path") or "").rsplit("/", 1)[-1], str(r.get("status") or ""), str(r.get("id") or ""))
+                for r in json.loads(out)["workflow_runs"]]
+    except (ValueError, KeyError, TypeError, AttributeError):
+        return None
+
+
+def trading_run_waiting(gh=_gh):
+    """The trade or scan run that is already waiting to start, as "trade.yml run 123
+    (pending)", or None. Starting another would cancel it (the group keeps one waiting run),
+    and a waiting run will do this tick's work anyway. When GitHub cannot be asked the answer
+    is None: the stop check matters more than the rare clash."""
+    if _dry_run():
+        return None
+    for wf, status, run_id in list_runs(gh=gh) or ():
+        if wf in TRADING_GROUP and status not in ("completed", "in_progress"):
+            return f"{wf} run {run_id} ({status})"
+    return None
+
+
+def successor_waiting(gh=_gh):
+    """True when GitHub shows another ticker run that has not finished: it is waiting behind
+    this one (tick.yml allows one ticker at a time) and starts when this run ends."""
+    if _dry_run():
+        return True
+    runs = list_runs(TICK_WORKFLOW, gh=gh)
+    if runs is None:
+        return False
+    me = os.environ.get("GITHUB_RUN_ID", "")
+    return any(status != "completed" and run_id != me for _, status, run_id in runs)
+
+
+def start_cycle(sleep_fn=time.sleep, gh=_gh):
+    """One tick: start a trade cycle unless a trade or scan run is already waiting.
+    Returns "started", "skipped" or "failed". The waiting check is repeated before the
+    retry, so a start that GitHub accepted but answered too slowly is not sent twice."""
+    for attempt in range(TRIES):
+        waiting = trading_run_waiting(gh)
+        if waiting:
+            log(f"Not starting a cycle: {waiting} is already waiting to start.")
+            return "skipped"
+        if dispatch(TRADE_WORKFLOW, ("command=cycle",), gh):
+            return "started"
+        if attempt + 1 < TRIES:
+            sleep_fn(RETRY_WAIT)
+    return "failed"
+
+
+def hand_over(sleep_fn=time.sleep, gh=_gh):
+    """Put the next ticker run in the queue behind this one. True only when GitHub shows it
+    there; "the request was accepted" is not enough to stop ticking."""
+    if successor_waiting(gh):
+        return True
+    for attempt in range(TRIES):
+        if dispatch(TICK_WORKFLOW, (), gh):
+            for _ in range(CONFIRM_CHECKS):
+                sleep_fn(CONFIRM_WAIT)
+                if successor_waiting(gh):
+                    return True
+            log("GitHub accepted the next ticker run but does not show it waiting.")
+        if attempt + 1 < TRIES:
+            sleep_fn(RETRY_WAIT)
     return False
 
+
+# ---- the run ----
 
 def _sleep_until(when, now_fn, sleep_fn):
     while True:
@@ -102,32 +239,49 @@ def _sleep_until(when, now_fn, sleep_fn):
         sleep_fn(min(left, 30))
 
 
-def run(now_fn=None, sleep_fn=time.sleep, start_fn=start_workflow):
-    """Tick until the day's last tick or until this run hands over. Returns an exit code."""
+def run(now_fn=None, sleep_fn=time.sleep, cycle_fn=None, handover_fn=None):
+    """Tick until the day's last tick or until this run hands over. Returns an exit code:
+    0 normally, 1 when the run reached its time limit and no next run could be queued."""
     now_fn = now_fn or (lambda: datetime.now(ET))
+    cycle_fn = cycle_fn or (lambda: start_cycle(sleep_fn))
+    handover_fn = handover_fn or (lambda: hand_over(sleep_fn))
     started = now_fn()
     now = started
-    cycles = 0
+    ticks = cycles = 0
     while True:
         action, tick = plan(now, started)
         if action == "stop":
-            log(f"No tick left today; this run started {cycles} trade cycle(s).")
+            if ticks:
+                log(f"The day's last tick is done; this run started {cycles} trade cycle(s).")
+            else:
+                log(f"Nothing to do: {no_tick_reason(now)}.")
             return 0
-        if action == "handoff":
-            if start_fn(TICK_WORKFLOW):
-                log(f"Handing over to a fresh run after {cycles} trade cycle(s).")
+        if action == "limit":
+            if handover_fn():
+                log(f"Handed over to the next ticker run after {cycles} trade cycle(s).")
                 return 0
-            # The next run could not be started: keep ticking here. tick.yml's job timeout
-            # is the hard stop, and a later tick tries the handover again.
-            log("Could not start the next ticker run; carrying on in this one.")
+            log("This run is at its time limit and the next ticker run could not be queued: "
+                "NO TICKER IS RUNNING. Start one with `gh workflow run tick.yml --ref main`.")
+            return 1
         log(f"Next trade cycle at {tick.strftime('%H:%M')} ET.")
         _sleep_until(tick, now_fn, sleep_fn)
-        if start_fn(TRADE_WORKFLOW, ("command=cycle",)):
+        ticks += 1
+        result = cycle_fn()
+        label = tick.strftime("%H:%M")
+        if result == "started":
             cycles += 1
-            log(f"Started trade cycle {cycles} ({tick.strftime('%H:%M')} ET tick).")
+            log(f"Started trade cycle {cycles} ({label} ET tick).")
+        elif result == "skipped":
+            log(f"{label} ET tick skipped.")
         else:
-            log(f"The {tick.strftime('%H:%M')} ET trade cycle was not started; the next tick tries again.")
+            log(f"The {label} ET trade cycle could not be started; the next tick tries again.")
         now = max(now_fn(), tick + timedelta(seconds=1))
+        if handover_due(now, started):
+            if handover_fn():
+                log(f"Handed over to the next ticker run after {cycles} trade cycle(s).")
+                return 0
+            log("The next ticker run is not queued yet; carrying on here and trying again "
+                "after the next tick.")
 
 
 def main(argv):

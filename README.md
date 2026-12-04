@@ -16,10 +16,16 @@ Feasibility Study" project, reworked so Claude picks trades.
   the research runs read instead of headline numbers.
 - GitHub fires this repository's cron about once a day and hours late, so the 15-minute
   rhythm comes from tick.yml (bot/tick.py): one long job that starts a trade cycle at :08,
-  :23, :38 and :53 from 9:38 to 15:53 ET and hands over to a fresh run before GitHub's
-  six-hour limit. It is given no trading keys; it can only start workflows. It is started
-  each morning by the research run (or by hand: `gh workflow run tick.yml --ref main`); a
-  second start waits behind the running one and a start outside the day exits at once.
+  :23, :38 and :53 from 9:38 to 15:53 ET. It is given no trading keys; it can only start
+  workflows. It skips a tick when a trade or scan run is already waiting to start, so it
+  never pushes a waiting `flatten` or scan out of the queue. A morning run hands over to a
+  fresh run in the early afternoon (GitHub ends a job after six hours): it leaves only once
+  the next run is in the queue, retries after every tick, and ends red if it runs out of
+  time with no successor. Every research run starts the ticker when none is going
+  (research/PROMPT.md), or start it by hand: `gh workflow run tick.yml --ref main`. A
+  second start waits behind the running one; a start before 08:00 ET, after the last tick
+  or at the weekend exits at once. A red or missing tick run in market hours means no
+  15-minute checks: start it again.
 - Right before each buy, Claude (via the API, bot/advisor.py) reads the pick's thesis, the live
   quote and the headlines since the pick was written and confirms or vetoes the entry. Only a
   clear veto on the news (reversed story, wrong-if already met, halt or regulatory action)

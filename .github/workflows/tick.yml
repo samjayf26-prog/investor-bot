@@ -8,10 +8,11 @@ name: tick
 
 on:
   schedule:
-    # A weak starter only (GitHub may fire it late or not at all). Normally the morning
-    # research run starts the ticker by hand. A start before 08:00 ET, after the day's last
-    # tick or at the weekend exits at once.
-    - cron: "45 13 * * 1-5"
+    # Weak starters only (GitHub may fire them late or not at all): 8:45, 10:45, 12:45 and
+    # 14:45 ET in winter, an hour later in summer. The research runs start the ticker when
+    # none is going (research/PROMPT.md). A start while a ticker is running waits behind it;
+    # a start before 08:00 ET, after the day's last tick or at the weekend exits at once.
+    - cron: "45 13-19/2 * * 1-5"
   workflow_dispatch:
 
 concurrency:
@@ -21,7 +22,7 @@ concurrency:
   cancel-in-progress: false
 
 permissions:
-  actions: write   # start trade.yml and the next tick run
+  actions: write   # start trade.yml and the next tick run; read the run list
   contents: read
 
 jobs:
@@ -32,10 +33,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
+      # The runner's own Python: bot/tick.py uses the standard library only, and one step
+      # fewer is one thing fewer that can fail when a run takes over from the last.
       - name: Start a trade cycle every 15 minutes until the close
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python -m bot.tick
+        run: python3 -m bot.tick
