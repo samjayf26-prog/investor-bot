@@ -1,0 +1,41 @@
+name: tick
+
+# Starts a trade cycle (trade.yml, command=cycle) every 15 minutes in market hours.
+# GitHub fires this repository's cron about once a day and hours late, so the 15-minute
+# schedule in trade.yml cannot be relied on for stop checks or for the core's window. One run
+# of this workflow sleeps from tick to tick (bot/tick.py) and hands over to a fresh run before
+# GitHub's six-hour job limit. It is given no trading keys: it can only start workflows.
+
+on:
+  schedule:
+    # A weak starter only (GitHub may fire it late or not at all). Normally the morning
+    # research run starts the ticker by hand. A start before 08:00 ET, after the day's last
+    # tick or at the weekend exits at once.
+    - cron: "45 13 * * 1-5"
+  workflow_dispatch:
+
+concurrency:
+  # One ticker at a time. A second start waits for the running one to finish; that is how a
+  # run hands over to its successor, and why a duplicate start is harmless.
+  group: tick
+  cancel-in-progress: false
+
+permissions:
+  actions: write   # start trade.yml and the next tick run
+  contents: read
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Start a trade cycle every 15 minutes until the close
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -m bot.tick

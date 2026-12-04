@@ -14,6 +14,12 @@ Feasibility Study" project, reworked so Claude picks trades.
   with "confirm_vwap": true waits (no order) until the price is above today's VWAP (below
   it for a put). Each run also writes state/market.json, live index and pick prices that
   the research runs read instead of headline numbers.
+- GitHub fires this repository's cron about once a day and hours late, so the 15-minute
+  rhythm comes from tick.yml (bot/tick.py): one long job that starts a trade cycle at :08,
+  :23, :38 and :53 from 9:38 to 15:53 ET and hands over to a fresh run before GitHub's
+  six-hour limit. It is given no trading keys; it can only start workflows. It is started
+  each morning by the research run (or by hand: `gh workflow run tick.yml --ref main`); a
+  second start waits behind the running one and a start outside the day exits at once.
 - Right before each buy, Claude (via the API, bot/advisor.py) reads the pick's thesis, the live
   quote and the headlines since the pick was written and confirms or vetoes the entry. Only a
   clear veto on the news (reversed story, wrong-if already met, halt or regulatory action)
