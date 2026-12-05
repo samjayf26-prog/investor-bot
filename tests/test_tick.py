@@ -4,7 +4,7 @@ import subprocess
 from datetime import date, datetime, time as dtime, timedelta, timezone
 
 from bot import tick
-from bot.common import ET
+from bot.common import ET, ROOT
 
 MON = date(2026, 12, 7)      # a Monday, winter time
 SAT = date(2026, 12, 5)
@@ -67,14 +67,14 @@ def test_no_tick_reason_tells_the_three_cases_apart():
 def test_needs_handover_only_when_the_last_tick_is_out_of_reach():
     assert tick.needs_handover(at(MON, 8, 0))
     assert tick.needs_handover(at(MON, 8, 50))
-    assert tick.needs_handover(at(MON, 10, 22))         # limit 15:52, one minute short
-    assert not tick.needs_handover(at(MON, 10, 23))     # limit 15:53: reaches the last tick
+    assert tick.needs_handover(at(MON, 10, 32))         # limit 15:52, one minute short
+    assert not tick.needs_handover(at(MON, 10, 33))     # limit 15:53: reaches the last tick
     assert not tick.needs_handover(at(MON, 12, 54))     # an afternoon successor
     assert not tick.needs_handover(at(SAT, 9, 0))
 
 
 def test_plan_wait_limit_stop():
-    started = at(MON, 8, 50)                            # time limit 14:20
+    started = at(MON, 8, 50)                            # time limit 14:10
     assert tick.plan(at(MON, 8, 50), started) == ("wait", at(MON, 9, 38))
     assert tick.plan(at(MON, 14, 0), started) == ("wait", at(MON, 14, 8))
     assert tick.plan(at(MON, 14, 8, 1), started) == ("limit", at(MON, 14, 23))
@@ -88,6 +88,9 @@ def test_handover_due():
     assert tick.handover_due(at(MON, 14, 8, 1), started)
     assert not tick.handover_due(at(MON, 15, 53, 1), started)                 # no tick left
     assert not tick.handover_due(at(MON, 15, 8, 1), at(MON, 11, 0))           # reaches the close itself
+    # Exactly four hours in is due; a second earlier is not.
+    assert not tick.handover_due(at(MON, 12, 52, 59), at(MON, 8, 53))
+    assert tick.handover_due(at(MON, 12, 53), at(MON, 8, 53))
 
 
 # ---- the run loop ----
@@ -162,7 +165,7 @@ def test_two_runs_cover_every_tick_exactly_once():
 
 
 def test_a_late_morning_run_finishes_the_day_by_itself():
-    code, cycles, handovers, _ = run_with(at(MON, 10, 23))
+    code, cycles, handovers, _ = run_with(at(MON, 10, 33))
     assert code == 0 and handovers == []
     assert cycles[-1].time() == dtime(15, 53)
 
@@ -188,11 +191,22 @@ def test_the_time_limit_try_can_still_hand_over():
     assert code == 0 and len(handovers) == 7
 
 
-def test_a_failed_or_skipped_tick_does_not_stop_the_ticker():
-    results = {1: "failed", 2: "skipped"}
-    code, cycles, _, _ = run_with(at(MON, 15, 0), cycle_result=lambda n: results.get(n, "started"))
+def test_a_skipped_tick_does_not_stop_the_ticker_or_turn_it_red():
+    code, cycles, _, _ = run_with(at(MON, 15, 0), cycle_result=lambda n: "skipped" if n == 1 else "started")
     assert code == 0
-    assert [c.time() for c in cycles] == [dtime(15, 38), dtime(15, 53)]     # 15:08 and 15:23 were not started
+    assert [c.time() for c in cycles] == [dtime(15, 23), dtime(15, 38), dtime(15, 53)]
+
+
+def test_a_tick_that_could_not_start_its_cycle_turns_the_run_red_but_does_not_stop_it():
+    code, cycles, _, _ = run_with(at(MON, 15, 0), cycle_result=lambda n: "failed" if n == 1 else "started")
+    assert code == 1                                              # green means no tick was lost
+    assert [c.time() for c in cycles] == [dtime(15, 23), dtime(15, 38), dtime(15, 53)]
+
+
+def test_a_run_with_a_lost_tick_still_hands_over_and_ends_red():
+    code, cycles, handovers, _ = run_with(at(MON, 8, 50), cycle_result=lambda n: "failed" if n == 2 else "started")
+    assert code == 1 and len(handovers) == 1
+    assert cycles[-1].time() == dtime(12, 53) and len(cycles) == 13
 
 
 # ---- gh calls ----
@@ -200,7 +214,7 @@ def test_a_failed_or_skipped_tick_does_not_stop_the_ticker():
 class FakeGh:
     """Stands in for tick._gh: answers run listings from `runs` and records starts."""
     def __init__(self, runs=(), start_ok=True, list_ok=True, appear_after=None):
-        self.runs = list(runs)
+        self.runs = runs if callable(runs) else list(runs)
         self.start_ok = start_ok          # True, False or a list of results, one per start
         self.list_ok = list_ok
         self.appear_after = appear_after  # (listing number, run) that shows up from that listing on
@@ -211,7 +225,7 @@ class FakeGh:
             self.lists += 1
             if not self.list_ok:
                 return False, "HTTP 502"
-            runs = list(self.runs)
+            runs = list(self.runs(self.lists) if callable(self.runs) else self.runs)
             if self.appear_after and self.starts and self.lists >= self.appear_after[0]:
                 runs.append(self.appear_after[1])
             wanted = args[1].split("/actions/workflows/")[1].split("/")[0] if "/actions/workflows/" in args[1] else None
@@ -255,10 +269,29 @@ def test_running_finished_and_other_workflows_are_not_waiting_trading_runs():
     assert tick.trading_run_waiting(FakeGh(list_ok=False)) is None  # cannot tell: start the cycle
 
 
-def test_a_tick_is_skipped_when_a_run_is_already_waiting():
+def test_list_runs_reads_a_path_with_a_ref_after_it():
+    gh = FakeGh([{"path": ".github/workflows/scan.yml@main", "status": "pending", "id": 3}])
+    assert tick.list_runs(gh=gh) == [("scan.yml", "pending", "3")]
+    assert tick.trading_run_waiting(gh) == "scan.yml run 3 (pending)"
+
+
+def test_a_tick_never_starts_on_top_of_a_waiting_run():
+    pauses = []
     gh = FakeGh([a_run("trade.yml", "in_progress"), a_run("trade.yml", "pending", 2)])   # e.g. a flatten
-    assert tick.start_cycle(no_sleep, gh) == "skipped"
+    assert tick.start_cycle(pauses.append, gh) == "skipped"
     assert gh.starts == []                                          # nothing sent that could cancel it
+    assert pauses == [tick.WAIT_STEP] * tick.WAIT_CHECKS            # it stood back for two minutes first
+
+
+def test_a_held_back_cycle_is_started_once_the_waiting_run_is_under_way():
+    # A scan (which may not trade at all) waits at the first two looks, then runs.
+    def runs(listing):
+        return [a_run("scan.yml", "pending" if listing <= 2 else "in_progress", 4)]
+
+    pauses = []
+    gh = FakeGh(runs)
+    assert tick.start_cycle(pauses.append, gh) == "started"
+    assert len(gh.starts) == 1 and pauses == [tick.WAIT_STEP, tick.WAIT_STEP]
 
 
 def test_a_tick_starts_one_cycle_on_main(monkeypatch):
@@ -269,21 +302,21 @@ def test_a_tick_starts_one_cycle_on_main(monkeypatch):
                           "-f", "command=cycle"]]
 
 
-def test_a_failed_start_is_retried_once_after_a_pause():
+def test_a_failed_start_is_retried_after_a_pause():
     pauses = []
     gh = FakeGh(start_ok=[False, True])
     assert tick.start_cycle(pauses.append, gh) == "started"
     assert len(gh.starts) == 2 and pauses == [tick.RETRY_WAIT]
 
 
-def test_two_failed_starts_give_up_until_the_next_tick():
+def test_repeated_failed_starts_give_up_until_the_next_tick():
     pauses = []
     gh = FakeGh(start_ok=False)
     assert tick.start_cycle(pauses.append, gh) == "failed"
-    assert len(gh.starts) == tick.TRIES and pauses == [tick.RETRY_WAIT]
+    assert len(gh.starts) == tick.TRIES and pauses == [tick.RETRY_WAIT] * (tick.TRIES - 1)
 
 
-def test_a_start_that_went_through_after_all_is_not_sent_twice():
+def test_a_start_that_is_seen_in_the_queue_after_all_is_not_sent_twice():
     # gh reported a failure (a timeout), but the run is in the queue at the retry's check.
     gh = FakeGh(start_ok=False, appear_after=(2, a_run("trade.yml", "queued", 9)))
     assert tick.start_cycle(no_sleep, gh) == "skipped"
@@ -342,3 +375,53 @@ def test_dry_run_calls_no_gh(monkeypatch):
     monkeypatch.setattr(tick.subprocess, "run", lambda *a, **k: (_ for _ in ()).throw(AssertionError("gh called")))
     assert tick.start_cycle(no_sleep) == "started"
     assert tick.hand_over(no_sleep) is True
+
+
+# ---- the worst case against GitHub's clock ----
+
+def worst_case_run(start):
+    """Run the real tick and handover code with every gh call hanging to its timeout:
+    each tick first stands back for a waiting run as long as it may, then has every start
+    refused; the next ticker run is accepted but never shows up. Returns (exit code,
+    clock, times a trade start was attempted)."""
+    clock = Clock(start)
+    plain_lists, attempts = [0], []
+
+    def gh(args, timeout=None):
+        if args[0] != "api" and args[2] == "trade.yml":
+            attempts.append(clock.now)
+        clock.sleep(timeout or tick.GH_TIMEOUT)
+        if args[0] != "api":
+            return (False, "HTTP 500") if args[2] == "trade.yml" else (True, "")
+        if "/actions/workflows/" in args[1]:
+            return True, json.dumps({"workflow_runs": []})
+        n = plain_lists[0]
+        plain_lists[0] += 1
+        waiting = n % (tick.WAIT_CHECKS + tick.TRIES) < tick.WAIT_CHECKS
+        return True, json.dumps({"workflow_runs": [a_run("trade.yml", "pending", 2)] if waiting else []})
+
+    code = tick.run(now_fn=clock, sleep_fn=clock.sleep,
+                    cycle_fn=lambda: tick.start_cycle(clock.sleep, gh),
+                    handover_fn=lambda: tick.hand_over(clock.sleep, gh))
+    return code, clock, attempts
+
+
+def test_no_start_time_can_overrun_the_job_cap_even_when_every_gh_call_hangs():
+    setup = timedelta(minutes=2)                                    # checkout before the script starts
+    start = at(MON, 8, 0)
+    while start <= at(MON, 15, 53):
+        code, clock, _ = worst_case_run(start)
+        assert code == 1
+        assert clock.now - start <= tick.JOB_CAP - setup, start
+        start += timedelta(minutes=1)
+
+
+def test_the_last_ticks_cycle_is_always_tried_inside_the_core_window():
+    _, _, attempts = worst_case_run(at(MON, 15, 50))
+    assert len(attempts) == tick.TRIES
+    assert all(at(MON, 15, 53) <= a < at(MON, 15, 58) for a in attempts)
+
+
+def test_tick_yml_caps_the_job_where_the_code_expects():
+    text = (ROOT / ".github" / "workflows" / "tick.yml").read_text()
+    assert f"timeout-minutes: {int(tick.JOB_CAP.total_seconds() // 60)}" in text

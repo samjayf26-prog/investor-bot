@@ -12,7 +12,7 @@ on:
     # 14:45 ET in winter, an hour later in summer. The research runs start the ticker when
     # none is going (research/PROMPT.md). A start while a ticker is running waits behind it;
     # a start before 08:00 ET, after the day's last tick or at the weekend exits at once.
-    - cron: "45 13-19/2 * * 1-5"
+    - cron: "45 13,15,17,19 * * 1-5"
   workflow_dispatch:
 
 concurrency:
