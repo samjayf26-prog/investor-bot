@@ -2537,3 +2537,14 @@ Watch list if FIVE is closed at 14:20: RBLX (+5.9% now, below VWAP and slipping 
 - Picks record after FIVE: 24 closed, 11 winners, -$2.83 (live only: 18 closed, 8 winners, -$4.18).
 - Picks file: no picks; the close list is empty again now that FIVE is sold. Watch list: RBLX, S, DOCU, ULTA, PD, NVDA, CRWV, IBIT, MOD, FIVE.
 Sources: trade runs 47901108186 (cycle), 47900129462 (stuck) ; https://api.finexus.net/api/news/earnings/133745/html ; https://www.gurufocus.com/news/9242517/five-below-five-stock-is-down-57-today-without-company-news ; https://news.jkn.co.kr/editions/english/post/1150205 ; https://www.gurufocus.com/news/9242346/roblox-rblx-jumps-as-bofa-upgrades-to-buy-raises-price-target-to-80 ; https://tradingview.com/news/gurufocus:ae50029a9094b:0-amd-stocks-fall-6-01-as-overbought-warning-meets-ai-spending-doubts
+
+### 14:50 ET hourly scan (Claude API, bot/scan.py)
+14:50 ET scan. This run started 14 minutes after the last research run (14:36 ET). No new pick and no close. One slot is free, with about $21.92 of room.
+
+New picks: I found nothing that broke after 14:36 ET and meets the rules: up 6% or more on a concrete estimate change, confirmed by two outlets. MOD (+35%) rests only on the Bloomberg report of a Samsung takeover at about $15B, which CNBC and the Motley Fool repeat. No deal has been signed. SHOP (+5-7%) is up on holiday shopping optimism with no estimate change, and it was not in our watch list's news. COIN (+6.7%) has no company catalyst and moves with crypto. RBLX is +5.4% and below its VWAP, and its catalyst is an analyst upgrade. PD is a day-1 move.
+
+Open positions:
+- AMD: 426.685, which is $0.32 under its $427.00 line, but this is an intraday price. The 14:20 price (428.63) was above the line, and the rule is judged on a close, so it is not a close yet. Investing.com and Benzinga both say today's fall comes from the sector: Nvidia's late 10-Q and control weaknesses, Micron's downgrade, and the WSJ report from last week on OpenAI revenue. Neither reports anything on the Waymo deal or AMD guidance. A close under $427.00 today means close it at tomorrow's 8:50 run.
+- HUT: 56.41, $0.06 above its $56.35 line. The only new item is a Simply Wall St valuation piece; nothing on the lease, a share sale or the build-out timetable. A close under $56.35 means close it tomorrow.
+- SMMT: 27.71, far above $14. Nothing new from Summit
+- No new picks, no closes.
