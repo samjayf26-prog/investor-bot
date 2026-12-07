@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "dip_state": 0,
   "halted": false,
-  "index_close": 672.16,
+  "index_close": 654.41,
   "lev_target": 0.0,
   "ordered": false,
-  "rest_target": 30.14,
+  "rest_target": 29.8,
   "trend": 0,
-  "vol": 0.4814,
+  "vol": 0.4303,
   "weight": 0.0
 }
