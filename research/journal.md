@@ -2503,3 +2503,16 @@ Sources: trade runs 47852879407 (cycle) ; https://kfgo.com/2026/12/07/nasdaq-fal
 ### 10:51 ET hourly scan (Claude API, bot/scan.py)
 10:51 ET scan. Proposing no new picks and no closes. All 5 slots are full and only about $12.51 of room is left, so a new pick can only be bought if an open pick is closed. None qualifies for closing yet. The search tool hit its limit after one round of queries, so this scan is incomplete: I saw only headlines and the opening lines of a few pages, and I could not get a second source for any story. FIVE is at 199.02 (-5.66%), below its $207.26 wrong-if line. Under rule 6 that line is judged on the close or the 14:20 price, not on an intraday price. If it is still below at 14:20, the 14:20 run should close it. The 15% disaster stop near $192.71 may trigger first. I found no FIVE news cutting the raised guidance or restating Q3. AMD is at 429.26, above its $427.00 line. The search did turn up a Benzinga piece from 10:2x ET asking why AMD is falling Monday. I could only read the headline, and it looks like the chip selloff (SMH -3.56%, NVDA -5.8%), not news about the Waymo deal or AMD's guidance. Sector moves are not a reason to close. HUT is at 57.79, above $56.35, with nothing new on the lease and no share sale. SMMT is at 27.04 against a $14.00 line; nothing new from Summit or the FDA. ARGX is at 1,185.1 against a $1,073 line; nothing new. Watch list for when a slot opens: RBLX at 63.57 (+6.4%, below VWAP; D.A. Davidson upgraded it to Buy and Morgan Stanley raised its target to $68). It is at the edge of rule 2's 6% line and stays first in line if FIVE is closed at 14:20 and R
 - No new picks, no closes.
+
+### 11:51 ET hourly scan (Claude API, bot/scan.py)
+11:51 ET scan: no new picks and no closes. All 5 slots are full (free 0) and only $12.45 of room is left. No open pick qualifies for closing, so no slot can be freed for a new pick.
+
+Open positions:
+- FIVE is at 200.77 (-4.8%), below its $207.26 wrong-if line. Under rule 6 that line is judged on the close or the 14:20 price, not an intraday price. GuruFocus says FIVE is down about 5.7% at 10:30 ET 'without company-specific news'. I found nothing cutting the raised full-year guidance or restating Q3. If FIVE is still below $207.26 at 14:20, that run should close it. The 15% disaster stop is near $192.7.
+- AMD is at 427.50, just above its $427.00 line. The drop is sector-wide. Investing.com blames the WSJ report on OpenAI's revenue shortfall, and Benzinga blames NVIDIA's delayed filing and control weaknesses, which set off an AI chip selloff (SMH -4.1%). Neither story touches the Waymo deal or AMD's guidance, and sector moves are not a reason to close. One JKN page shows a Dec 7 close of $421.66 even though the session is still open. That is a bad auto-generated page, so I ignored it. AMD will need checking against $427 at 14:20.
+- HUT is at 57.63, above $56.35. Nothing new on the lease and no share sale. KBW raised its target to $96 last week.
+- SMMT is at 26.71, far above its $14 line. Nothing new from Summit or the FDA on HARMONi-3.
+- ARGX is at 1,189, above $1,073. Nothing new.
+
+Watch list if FIVE is closed at 14:20: RBLX (+5.9% now, below VWAP and slipping under the 6% lin
+- No new picks, no closes.
