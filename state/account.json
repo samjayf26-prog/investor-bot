@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-07T18:20:55.247734+00:00",
+  "as_of": "2026-12-07T18:51:53.581423+00:00",
   "mode": "live",
-  "equity": "70.47",
+  "equity": "70.39",
   "cash": "0.32",
   "core": {
     "symbol": "SPY",
-    "value": 29.7,
+    "value": 29.68,
     "leverage": true,
     "held": {
-      "SPY": 29.7,
+      "SPY": 29.68,
       "TQQQ": 0.0
     },
     "signals": {
@@ -28,49 +28,49 @@
       "symbol": "AMD",
       "qty": "0.015540467",
       "avg_entry_price": "463.95",
-      "current_price": "427.02",
-      "unrealized_pl": "-0.57391",
-      "unrealized_plpc": "-0.0796"
+      "current_price": "427.74",
+      "unrealized_pl": "-0.562721",
+      "unrealized_plpc": "-0.07805"
     },
     {
       "symbol": "ARGX",
       "qty": "0.006404667",
       "avg_entry_price": "1158.53",
-      "current_price": "1191.52",
-      "unrealized_pl": "0.21129",
-      "unrealized_plpc": "0.02848"
+      "current_price": "1190.335",
+      "unrealized_pl": "0.2037",
+      "unrealized_plpc": "0.02745"
     },
     {
       "symbol": "FIVE",
       "qty": "0.049356033",
       "avg_entry_price": "226.72",
-      "current_price": "195.45",
-      "unrealized_pl": "-1.543363",
-      "unrealized_plpc": "-0.13792"
+      "current_price": "194.435",
+      "unrealized_pl": "-1.59346",
+      "unrealized_plpc": "-0.1424"
     },
     {
       "symbol": "HUT",
       "qty": "0.108882781",
       "avg_entry_price": "66.218",
-      "current_price": "57.11",
-      "unrealized_pl": "-0.991704",
-      "unrealized_plpc": "-0.13755"
+      "current_price": "57.2",
+      "unrealized_pl": "-0.981905",
+      "unrealized_plpc": "-0.13619"
     },
     {
       "symbol": "SMMT",
       "qty": "0.37198427",
       "avg_entry_price": "18.818",
-      "current_price": "27.72",
-      "unrealized_pl": "3.311404",
-      "unrealized_plpc": "0.47306"
+      "current_price": "27.67",
+      "unrealized_pl": "3.292805",
+      "unrealized_plpc": "0.4704"
     },
     {
       "symbol": "SPY",
       "qty": "0.041213611",
       "avg_entry_price": "733.740459",
-      "current_price": "720.72",
-      "unrealized_pl": "-0.53662",
-      "unrealized_plpc": "-0.01775"
+      "current_price": "720.14",
+      "unrealized_pl": "-0.560524",
+      "unrealized_plpc": "-0.01854"
     }
   ]
 }
