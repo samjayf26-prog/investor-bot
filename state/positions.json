@@ -11,18 +11,6 @@
     "thesis": "Summit said on 2026-11-30 (07:00 ET release) that ivonescimab plus chemo beat Merck's Keytruda plus chemo in the squamous cohort (n=603) of its global Phase 3 HARMONi-3 lung cancer trial: progression-free survival hazard ratio 0.70, median 4.0 months longer, favorable interim survival trend. Shares gapped about 70% from $10.63 to about $18; Barclays said the data exceed expectations. A 12%+ gap on a concrete trial result is rule 2's top bucket; smallest size because the FDA rejected a PFS-only filing on 11-15 and survival data are not mature.",
     "wrong_if": "closes below $14.00 (more than half of the gap from the $10.63 close given back), or Summit or the FDA says HARMONi-3 will not support a US filing, or the overall-survival analysis turns unfavorable, or the PFS result is restated"
   },
-  "2026-12-01-1420-AMD": {
-    "action": "buy",
-    "broker_symbol": "AMD",
-    "entry_date": "2026-12-01",
-    "expiry": null,
-    "id": "2026-12-01-1420-AMD",
-    "max_hold_days": 28,
-    "stop_pct": 0.15,
-    "target_pct": null,
-    "thesis": "AMD and Alphabet's Waymo announced on 2026-12-01 a multi-year deal: Waymo picked AMD's embedded x86 processors for perception, planning and vehicle control in its self-driving computer, as it grows its fleet toward a reported 20,000 vehicles by end-2027. No dollar value was given and no analyst has changed estimates. Shares rose from about $427.70 to about $464 (+8.6%; about half is the chip rally, SMH +4.3%). Rule 2's big-name clause: a mega-cap on fresh company news, 6%+ net of SPY. Smallest size because this is a design win, not a guidance change.",
-    "wrong_if": "closes below $427.00 (all of today's move given back), or AMD or Waymo says the deal is cancelled or narrowed, or AMD cuts its guidance"
-  },
   "2026-12-01-1420-HUT": {
     "action": "buy",
     "broker_symbol": "HUT",
