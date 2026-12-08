@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-08T19:25:33.502870+00:00",
+  "as_of": "2026-12-08T19:25:51.140668+00:00",
   "mode": "live",
-  "equity": "69.71",
+  "equity": "69.7",
   "cash": "6.74",
   "core": {
     "symbol": "SPY",
@@ -36,9 +36,9 @@
       "symbol": "HUT",
       "qty": "0.108882781",
       "avg_entry_price": "66.218",
-      "current_price": "57.72",
-      "unrealized_pl": "-0.925286",
-      "unrealized_plpc": "-0.12833"
+      "current_price": "57.68",
+      "unrealized_pl": "-0.929641",
+      "unrealized_plpc": "-0.12894"
     },
     {
       "symbol": "SAIL",
@@ -60,9 +60,9 @@
       "symbol": "SPY",
       "qty": "0.044927533",
       "avg_entry_price": "731.02486",
-      "current_price": "724.59",
-      "unrealized_pl": "-0.289103",
-      "unrealized_plpc": "-0.0088"
+      "current_price": "724.5",
+      "unrealized_pl": "-0.293146",
+      "unrealized_plpc": "-0.00893"
     }
   ]
 }
