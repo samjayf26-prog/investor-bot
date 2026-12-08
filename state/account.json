@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-08T15:26:23.250537+00:00",
+  "as_of": "2026-12-08T15:26:51.368208+00:00",
   "mode": "live",
-  "equity": "69.63",
+  "equity": "69.65",
   "cash": "0.19",
   "core": {
     "symbol": "SPY",
@@ -28,9 +28,9 @@
       "symbol": "AMD",
       "qty": "0.015540467",
       "avg_entry_price": "463.95",
-      "current_price": "418.13",
-      "unrealized_pl": "-0.712065",
-      "unrealized_plpc": "-0.09876"
+      "current_price": "417.99",
+      "unrealized_pl": "-0.71424",
+      "unrealized_plpc": "-0.09906"
     },
     {
       "symbol": "ARGX",
@@ -44,9 +44,9 @@
       "symbol": "HUT",
       "qty": "0.108882781",
       "avg_entry_price": "66.218",
-      "current_price": "56.125",
-      "unrealized_pl": "-1.098954",
-      "unrealized_plpc": "-0.15242"
+      "current_price": "55.99",
+      "unrealized_pl": "-1.113653",
+      "unrealized_plpc": "-0.15446"
     },
     {
       "symbol": "SAIL",
@@ -60,17 +60,17 @@
       "symbol": "SMMT",
       "qty": "0.37198427",
       "avg_entry_price": "18.818",
-      "current_price": "26.135",
-      "unrealized_pl": "2.721809",
-      "unrealized_plpc": "0.38883"
+      "current_price": "26.26",
+      "unrealized_pl": "2.768307",
+      "unrealized_plpc": "0.39547"
     },
     {
       "symbol": "SPY",
       "qty": "0.044927533",
       "avg_entry_price": "731.02486",
-      "current_price": "723.05",
-      "unrealized_pl": "-0.358291",
-      "unrealized_plpc": "-0.01091"
+      "current_price": "723.01",
+      "unrealized_pl": "-0.360088",
+      "unrealized_plpc": "-0.01096"
     }
   ]
 }
