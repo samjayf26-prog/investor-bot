@@ -1,19 +1,39 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T13:55:48Z",
+  "generated_at": "2026-12-08T15:26:05Z",
   "expires_at": "2026-12-08T20:30:00Z",
-  "picks": [],
+  "picks": [
+    {
+      "id": "2026-12-08-1020-SAIL",
+      "symbol": "SAIL",
+      "action": "buy",
+      "conviction": 1,
+      "max_entry_price": 26.6,
+      "stop_pct": 0.15,
+      "max_hold_days": 28,
+      "earliest_et": "10:00",
+      "confirm_vwap": false,
+      "thesis": "SailPoint reported fiscal Q3 2027 on 2026-12-08 before the open: adjusted EPS $0.08 against $0.06 expected, ARR $1.30B (+25%), SaaS ARR +37% (faster than last quarter) and AI-driven ARR above $120M against a $100M year-end target. It raised the full-year guide: ARR to $1,385-1,395M (midpoint up $10M), adjusted operating income to $245-246M (up about $4M) and adjusted EPS to $0.32-0.33; the revenue guide was kept. Baird raised its target to $30 from $25 (Outperform) and Mizuho to $24 from $20 (Neutral). Shares were up 9.4% to $25.78 at 10:20 ET from a $23.58 close, above VWAP and above the open: a 6-12% gap on a beat with a raised guide (rule 2), in a $14B company. Smallest size because the raise is modest, revenue was a hair under one consensus figure and GAAP losses widened.",
+      "wrong_if": "closes below $23.58 (the whole gap given back), or SailPoint cuts the fiscal 2027 guidance it gave on 2026-12-08, or the Q3 results are restated",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/2030781/000162828026077803/sailpointinc-20261031x991x.htm",
+        "https://www.investing.com/news/stock-market-news/why-is-sailpoint-stock-surging-today-93CH-5073573",
+        "https://www.gurufocus.com/news/9244734/sailpoint-sail-q3-fy2027-ai-arr-tops-120m-as-shares-rise-premarket",
+        "https://www.panabee.com/news/sailpoint-earnings-q3-2027"
+      ]
+    }
+  ],
   "close": [],
   "watch": [
-    "OLLI",
-    "TKO",
-    "RL",
     "UNFI",
-    "SAIL",
-    "AZO",
     "RBLX",
     "FIVE",
     "NVDA",
-    "IBIT"
+    "IBIT",
+    "OLLI",
+    "AVGO",
+    "LULU",
+    "SNPS",
+    "CASY"
   ]
 }
