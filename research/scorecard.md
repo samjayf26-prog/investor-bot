@@ -1,13 +1,12 @@
-# Scorecard 2026-12-07
+# Scorecard 2026-12-08
 
 ## Bot vs S&P 500 ($75 since 2026-10-13 12:40 ET)
-**Bot $70.54 (-5.95%) vs S&P 500 $69.54 (-7.27%): the bot is ahead by $1.00.**
-Same money in the Nasdaq 100 (QQQ): $64.93 (-13.43%).
+**Bot $71.24 (-5.01%) vs S&P 500 $69.54 (-7.27%): the bot is ahead by $1.70.**
+Same money in the Nasdaq 100 (QQQ): $64.97 (-13.37%).
 Core rule on paper (TQQQ/SPY rule at official closes from the go-live day's close, no picks): $56.06 (-25.26%). The gap between this and the account is the picks plus execution slippage.
 
 | day | bot $ | $ in S&P 500 (SPY) | $ in QQQ | core rule $ |
 |---|---|---|---|---|
-| 2026-11-24 | 69.99 | 69.21 | 64.33 | 55.78 |
 | 2026-11-25 | 69.37 | 69.12 | 63.96 | 55.71 |
 | 2026-11-26 | 69.68 | 69.12 | 63.96 | 55.71 |
 | 2026-11-27 | 70.36 | 70.24 | 65.66 | 56.62 |
@@ -17,6 +16,7 @@ Core rule on paper (TQQQ/SPY rule at official closes from the go-live day's clos
 | 2026-12-03 | 74.21 | 71.24 | 67.82 | 57.42 |
 | 2026-12-04 | 72.91 | 71.29 | 67.80 | 57.47 |
 | 2026-12-07 | 70.54 | 69.54 | 64.93 | 56.06 |
+| 2026-12-08 | 71.24 | 69.54 | 64.97 | 56.06 |
 (Deposits or withdrawals would distort this; reset benchmark.since in config.json after one.)
 
 ## Scalper, last 5 sessions
