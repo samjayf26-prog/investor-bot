@@ -1,13 +1,12 @@
-# Scorecard 2026-12-08
+# Scorecard 2026-12-09
 
 ## Bot vs S&P 500 ($75 since 2026-10-13 12:40 ET)
-**Bot $71.24 (-5.01%) vs S&P 500 $69.54 (-7.27%): the bot is ahead by $1.70.**
-Same money in the Nasdaq 100 (QQQ): $64.97 (-13.37%).
-Core rule on paper (TQQQ/SPY rule at official closes from the go-live day's close, no picks): $56.06 (-25.26%). The gap between this and the account is the picks plus execution slippage.
+**Bot $70.04 (-6.61%) vs S&P 500 $70.05 (-6.60%): the bot is behind by $0.01.**
+Same money in the Nasdaq 100 (QQQ): $65.94 (-12.08%).
+Core rule on paper (TQQQ/SPY rule at official closes from the go-live day's close, no picks): $56.47 (-24.71%). The gap between this and the account is the picks plus execution slippage.
 
 | day | bot $ | $ in S&P 500 (SPY) | $ in QQQ | core rule $ |
 |---|---|---|---|---|
-| 2026-11-25 | 69.37 | 69.12 | 63.96 | 55.71 |
 | 2026-11-26 | 69.68 | 69.12 | 63.96 | 55.71 |
 | 2026-11-27 | 70.36 | 70.24 | 65.66 | 56.62 |
 | 2026-11-30 | 70.82 | 70.68 | 66.38 | 56.98 |
@@ -17,6 +16,7 @@ Core rule on paper (TQQQ/SPY rule at official closes from the go-live day's clos
 | 2026-12-04 | 72.91 | 71.29 | 67.80 | 57.47 |
 | 2026-12-07 | 70.54 | 69.54 | 64.93 | 56.06 |
 | 2026-12-08 | 71.24 | 69.54 | 64.97 | 56.06 |
+| 2026-12-09 | 70.04 | 70.05 | 65.94 | 56.47 |
 (Deposits or withdrawals would distort this; reset benchmark.since in config.json after one.)
 
 ## Scalper, last 5 sessions
@@ -64,13 +64,13 @@ Core rule on paper (TQQQ/SPY rule at official closes from the go-live day's clos
 | 2026-12-01 | 2026-11-03-RVTY | -1.81 | -9.9% | max hold of 28 days |
 | 2026-12-02 | 2026-12-02-GTLB | 0.45 | 4.2% | Claude asked to close |
 | 2026-12-07 | 2026-12-03-FIVE | -1.67 | -14.9% | Claude asked to close |
+| 2026-12-08 | 2026-12-01-1420-AMD | -0.66 | -9.2% | Claude asked to close |
 
-Picks: 24 closed, 11 winners, $-2.83 total.
+Picks: 25 closed, 11 winners, $-3.49 total.
 
 ## Claude's direction calls (scalp_bias vs QQQ 9:35-15:15)
 | day | bias | QQQ move | right? |
 |---|---|---|---|
-| 2026-11-19 | neutral | -4.29% | - |
 | 2026-11-20 | neutral | -3.44% | - |
 | 2026-11-23 | neutral | +0.53% | - |
 | 2026-11-24 | neutral | -0.36% | - |
@@ -80,6 +80,7 @@ Picks: 24 closed, 11 winners, $-2.83 total.
 | 2026-12-02 | neutral | +0.13% | - |
 | 2026-12-03 | neutral | +1.04% | - |
 | 2026-12-07 | neutral | -0.18% | - |
+| 2026-12-09 | neutral | -0.47% | - |
 
 Bull/bear calls: 8 of 10 right.
 
