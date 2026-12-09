@@ -1,9 +1,9 @@
 {
-  "2026-12-08-1020-SAIL": {
-    "at": "2026-12-08T15:26:24.545079+00:00",
-    "confidence": 0.9,
-    "date": "2026-12-08",
+  "2026-12-09-AVAV": {
+    "at": "2026-12-09T15:23:55.089807+00:00",
+    "confidence": 0.93,
+    "date": "2026-12-09",
     "decision": "confirm",
-    "reason": "The 12:33Z headline 'SailPoint Issues Fiscal 2027 Financial Guidance and Reports Fiscal Q3 Results' backs the beat-and-raise thesis, and nothing in the feed reverses it. Its summary's fiscal-2026 wording looks like a labelling slip, not a contradiction. The prior-day insider sales are routine filing"
+    "reason": "The newest headline, 'AeroVironment Reports Q2 Fiscal 2027 Results and Updates Guidance' (fiscal.ai, 2026-12-08), backs the beat-and-raise thesis; nothing reverses it, no wrong-if condition has triggered (price $134.41 is well above $104.64), and there is no halt or regulatory event (the RBC target "
   }
 }

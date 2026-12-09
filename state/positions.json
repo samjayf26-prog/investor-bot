@@ -46,5 +46,17 @@
     "target_pct": null,
     "thesis": "SailPoint reported fiscal Q3 2027 on 2026-12-08 before the open: adjusted EPS $0.08 against $0.06 expected, ARR $1.30B (+25%), SaaS ARR +37% (faster than last quarter) and AI-driven ARR above $120M against a $100M year-end target. It raised the full-year guide: ARR to $1,385-1,395M (midpoint up $10M), adjusted operating income to $245-246M (up about $4M) and adjusted EPS to $0.32-0.33; the revenue guide was kept. Baird raised its target to $30 from $25 (Outperform) and Mizuho to $24 from $20 (Neutral). Shares were up 9.4% to $25.78 at 10:20 ET from a $23.58 close, above VWAP and above the open: a 6-12% gap on a beat with a raised guide (rule 2), in a $14B company. Smallest size because the raise is modest, revenue was a hair under one consensus figure and GAAP losses widened.",
     "wrong_if": "closes below $23.58 (the whole gap given back), or SailPoint cuts the fiscal 2027 guidance it gave on 2026-12-08, or the Q3 results are restated"
+  },
+  "2026-12-09-AVAV": {
+    "action": "buy",
+    "broker_symbol": "AVAV",
+    "entry_date": "2026-12-09",
+    "expiry": null,
+    "id": "2026-12-09-AVAV",
+    "max_hold_days": 28,
+    "stop_pct": 0.2,
+    "target_pct": null,
+    "thesis": "AeroVironment reported fiscal Q2 2027 on 2026-12-08 after the close: revenue $549.5M (+16%) against about $510M expected, adjusted EPS $0.89 against $0.39-0.42, bookings $1.2B (book-to-bill 2.2), funded backlog a record $2.0B (+80%), gross margin 27% from 22%. It raised full-year fiscal 2027 guidance on every line (revenue $2.175-2.275B, adjusted EPS $3.50-3.82, adjusted EBITDA $315-335M) and the CFO said backlog covers 100% of the revenue midpoint. Shares closed at $104.64, opened near $123.80 and were $135.08 at 10:20 ET (+29%, above VWAP): a 12%+ gap on a beat with raised guidance, the rulebook's best bucket, held and extended. BTIG, Needham and Citizens kept Buy-equivalent ratings after the report. Size cut to conviction 1 because the entry is now 22% above the wrong-if line. Caveats: ",
+    "wrong_if": "closes below $104.64 (the whole gap given back), or AeroVironment cuts the fiscal 2027 guidance it raised on 2026-12-08, or the Q2 results are restated"
   }
 }
