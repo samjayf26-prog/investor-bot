@@ -1,38 +1,19 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T19:23:15Z",
-  "expires_at": "2026-12-09T20:30:00Z",
-  "picks": [
-    {
-      "id": "2026-12-09-NAVN",
-      "symbol": "NAVN",
-      "action": "buy",
-      "conviction": 1,
-      "max_entry_price": 35.75,
-      "stop_pct": 0.15,
-      "max_hold_days": 28,
-      "earliest_et": "10:00",
-      "confirm_vwap": false,
-      "thesis": "Navan reported fiscal Q3 2027 on 2026-12-08 after the close: revenue $273M (+40%) against $254.4M expected, its first GAAP operating profit ($2M), adjusted operating income $52M. It raised full-year revenue guidance to $963-965M, guided Q4 revenue to $237-239M against $223.6M expected, and gave a first fiscal 2028 outlook of mid-30s% growth. Shares closed at $28.75 on 12-08 and were $34.66 at 10:20 ET and $33.58 at 14:20 ET (+16.6%, a little under VWAP), through the old 52-week high of $30.88, on a day the S&P 500 fell about 0.9% after the Fed raised rates. All five slots are full (AVAV took the last one at 10:23 ET), so this is bought only if a slot opens before 15:30 ET.",
-      "wrong_if": "closes below $28.75 (the whole gap given back), or Navan cuts the fiscal 2027 guidance it raised on 2026-12-08, or the Q3 results are restated",
-      "sources": [
-        "https://www.investing.com/news/earnings/navan-stock-climbs-12-on-revenue-beat-and-raised-outlook-5074728",
-        "https://longbridge.com/en/news/308139738",
-        "https://tickeron.com/earnings/NAVN/"
-      ]
-    }
-  ],
+  "generated_at": "2026-12-10T13:54:08Z",
+  "expires_at": "2026-12-10T20:30:00Z",
+  "picks": [],
   "close": [],
   "watch": [
-    "SNPS",
-    "NVDA",
-    "AMD",
-    "IBIT",
-    "UNFI",
-    "RBLX",
     "AVGO",
     "ADBE",
+    "CIEN",
+    "NVDA",
+    "NAVN",
     "CHWY",
-    "MU"
+    "SNPS",
+    "MU",
+    "IBIT",
+    "AMD"
   ]
 }
