@@ -1,47 +1,47 @@
 {
-  "as_of": "2026-12-10T15:24:10.215708+00:00",
+  "as_of": "2026-12-10T15:24:27.618687+00:00",
   "as_of_et": "2026-12-10 10:24 ET",
   "note": "IEX feed. pct vs previous close and vs today's open; vwap_side = last vs today's VWAP.",
   "symbols": {
     "SPY": {
-      "last": 715.33,
-      "pct_vs_prev_close": -1.28,
-      "pct_vs_open": -0.38,
+      "last": 715.06,
+      "pct_vs_prev_close": -1.32,
+      "pct_vs_open": -0.42,
       "vwap": 721.277881,
       "vwap_side": "below"
     },
     "QQQ": {
-      "last": 645.29,
-      "pct_vs_prev_close": -1.27,
-      "pct_vs_open": -0.25,
+      "last": 644.99,
+      "pct_vs_prev_close": -1.32,
+      "pct_vs_open": -0.29,
       "vwap": 651.635696,
       "vwap_side": "below"
     },
     "IWM": {
-      "last": 267.485,
-      "pct_vs_prev_close": -1.83,
-      "pct_vs_open": -0.84,
+      "last": 267.4,
+      "pct_vs_prev_close": -1.86,
+      "pct_vs_open": -0.87,
       "vwap": 269.153819,
       "vwap_side": "below"
     },
     "SMH": {
-      "last": 425.14,
-      "pct_vs_prev_close": -2.41,
-      "pct_vs_open": -0.75,
+      "last": 425.02,
+      "pct_vs_prev_close": -2.44,
+      "pct_vs_open": -0.78,
       "vwap": 433.816931,
       "vwap_side": "below"
     },
     "TLT": {
-      "last": 81.25,
-      "pct_vs_prev_close": 0.22,
-      "pct_vs_open": 0.15,
+      "last": 81.27,
+      "pct_vs_prev_close": 0.25,
+      "pct_vs_open": 0.18,
       "vwap": 81.020556,
       "vwap_side": "above"
     },
     "VIXY": {
-      "last": 19.9,
-      "pct_vs_prev_close": 3.27,
-      "pct_vs_open": 3.16,
+      "last": 20.1,
+      "pct_vs_prev_close": 4.31,
+      "pct_vs_open": 4.2,
       "vwap": 19.499462,
       "vwap_side": "above"
     },
@@ -81,44 +81,44 @@
       "vwap_side": "below"
     },
     "AVGO": {
-      "last": 329.0,
-      "pct_vs_prev_close": 3.98,
-      "pct_vs_open": 1.69,
+      "last": 329.73,
+      "pct_vs_prev_close": 4.21,
+      "pct_vs_open": 1.92,
       "vwap": 337.476431,
       "vwap_side": "below"
     },
     "ADBE": {
-      "last": 202.45,
-      "pct_vs_prev_close": -2.76,
-      "pct_vs_open": 2.37,
+      "last": 202.555,
+      "pct_vs_prev_close": -2.71,
+      "pct_vs_open": 2.42,
       "vwap": 202.730876,
       "vwap_side": "below"
     },
     "CIEN": {
-      "last": 234.96,
-      "pct_vs_prev_close": -11.11,
-      "pct_vs_open": -6.31,
+      "last": 234.76,
+      "pct_vs_prev_close": -11.19,
+      "pct_vs_open": -6.39,
       "vwap": 240.389668,
       "vwap_side": "below"
     },
     "NVDA": {
-      "last": 128.24,
-      "pct_vs_prev_close": -3.5,
-      "pct_vs_open": -1.86,
+      "last": 128.14,
+      "pct_vs_prev_close": -3.57,
+      "pct_vs_open": -1.94,
       "vwap": 130.673148,
       "vwap_side": "below"
     },
     "NAVN": {
-      "last": 32.605,
-      "pct_vs_prev_close": -3.65,
-      "pct_vs_open": -0.08,
+      "last": 32.625,
+      "pct_vs_prev_close": -3.59,
+      "pct_vs_open": -0.02,
       "vwap": 32.441043,
       "vwap_side": "above"
     },
     "CHWY": {
-      "last": 26.455,
-      "pct_vs_prev_close": 0.34,
-      "pct_vs_open": -0.75,
+      "last": 26.43,
+      "pct_vs_prev_close": 0.25,
+      "pct_vs_open": -0.84,
       "vwap": 26.363228,
       "vwap_side": "above"
     },
@@ -130,23 +130,23 @@
       "vwap_side": "below"
     },
     "MU": {
-      "last": 746.0,
-      "pct_vs_prev_close": 0.98,
-      "pct_vs_open": 2.66,
+      "last": 745.275,
+      "pct_vs_prev_close": 0.88,
+      "pct_vs_open": 2.56,
       "vwap": 759.309364,
       "vwap_side": "below"
     },
     "IBIT": {
-      "last": 26.915,
-      "pct_vs_prev_close": -5.13,
-      "pct_vs_open": -1.61,
+      "last": 26.92,
+      "pct_vs_prev_close": -5.11,
+      "pct_vs_open": -1.59,
       "vwap": 27.126385,
       "vwap_side": "below"
     },
     "COST": {
-      "last": 1070.15,
-      "pct_vs_prev_close": -1.06,
-      "pct_vs_open": -0.26,
+      "last": 1070.515,
+      "pct_vs_prev_close": -1.03,
+      "pct_vs_open": -0.23,
       "vwap": 1073.647844,
       "vwap_side": "below"
     }
