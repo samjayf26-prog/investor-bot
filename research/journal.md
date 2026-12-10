@@ -2784,3 +2784,14 @@ Open positions, none closed:
 (4) SMMT 25.16 vs its $14.00 line. I found no new FDA or HARMONi-3 news since the 11-30 release and STAT report.
 (5) ARGX 1,166.42 vs its $1,073.00
 - No new picks, no closes.
+
+### 13:53 ET hourly scan (Claude API, bot/scan.py)
+13:53 ET scan: no new picks and no closes. All 5 slots are full (slots.free 0) and room_for_new_picks_usd is only $14.42. No close is justified, so no slot opens and the rulebook allows no new pick. In this hour's searches I found no new 6%+ gap on a concrete estimate change since the 15:23Z research run. Broadcom (AVGO) is up 2.7% and below VWAP, still under the 6% minimum. Adobe (-4.0%) and Ciena (-12.6%) are down on their reports, so they are not buys. The market is broadly lower: SPY -2.4%, QQQ -2.6%, SMH -3.9%, IBIT -5.0%, VIXY +14%.
+
+Open positions, none closed:
+(1) SAIL is at 23.80, $0.22 above its $23.58 line, the closest of the five. The only news since entry is target raises (Truist $32, Baird, Scotiabank; investing.com). There is no guidance cut and no restatement. Per rule 6, the 14:20 price or the close decides the line: if SAIL is below $23.58 at either, close it on the next run.
+(2) HUT is at 59.85 vs its $56.35 line. Lease coverage (The Block, GuruFocus) is unchanged. I found nothing on a termination, a cutback or an equity issue. The dip tracks bitcoin and IBIT.
+(3) AVAV is at 138.59 vs its $104.64 line. Since entry: KeyBanc reiterated its rating, and Stifel cut its target to $182, which is still well above the price. That is not a guidance cut or a restatement.
+(4) SMMT is at 25.08 vs its $14.00 line. I found no new FDA or HARMONi-3 news since the 11-30 release and the STAT report.
+(5) ARGX is at 1,159.96 vs its $1,073.00 line. I found no new company news.
+- No new picks, no closes.
