@@ -24,3 +24,4 @@ closed,id,symbol,action,opened,cost,pnl_approx,pnl_pct,reason,mode
 2026-12-02,2026-12-02-GTLB,GTLB,buy,2026-12-02,10.93,0.45,0.0415,Claude asked to close,live
 2026-12-07,2026-12-03-FIVE,FIVE,buy,2026-12-03,11.19,-1.67,-0.1491,Claude asked to close,live
 2026-12-08,2026-12-01-1420-AMD,AMD,buy,2026-12-01,7.21,-0.66,-0.0917,Claude asked to close,live
+2026-12-11,2026-12-08-1020-SAIL,SAIL,buy,2026-12-08,6.95,-0.5,-0.072,Claude asked to close,live

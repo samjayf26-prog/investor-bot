@@ -35,18 +35,6 @@
     "thesis": "argenx reported on 2026-12-02 positive topline results from the 154-patient Phase 3 EMPASSION study: empasiprubart was non-inferior to IVIg (the standard of care) on 24-week grip strength in multifocal motor neuropathy and beat it on all key secondary endpoints; a BLA filing is next. Analysts call it a best-case result and model $1B+ a year from this use alone, a second franchise beside Vyvgart. ADRs +17% to a record (about $1,160 vs about $988), above the open and VWAP at 14:24 ET: a 12%+ gap on a concrete trial result (rule 2). Smallest size: no primary document read, dose undisclosed, approval still ahead.",
     "wrong_if": "closes below $1,073.00 (half of the gap from the $987.89 close given back), or argenx or a regulator says EMPASSION will not support a filing in multifocal motor neuropathy, or the result is restated, or a serious safety problem with empasiprubart is reported"
   },
-  "2026-12-08-1020-SAIL": {
-    "action": "buy",
-    "broker_symbol": "SAIL",
-    "entry_date": "2026-12-08",
-    "expiry": null,
-    "id": "2026-12-08-1020-SAIL",
-    "max_hold_days": 28,
-    "stop_pct": 0.15,
-    "target_pct": null,
-    "thesis": "SailPoint reported fiscal Q3 2027 on 2026-12-08 before the open: adjusted EPS $0.08 against $0.06 expected, ARR $1.30B (+25%), SaaS ARR +37% (faster than last quarter) and AI-driven ARR above $120M against a $100M year-end target. It raised the full-year guide: ARR to $1,385-1,395M (midpoint up $10M), adjusted operating income to $245-246M (up about $4M) and adjusted EPS to $0.32-0.33; the revenue guide was kept. Baird raised its target to $30 from $25 (Outperform) and Mizuho to $24 from $20 (Neutral). Shares were up 9.4% to $25.78 at 10:20 ET from a $23.58 close, above VWAP and above the open: a 6-12% gap on a beat with a raised guide (rule 2), in a $14B company. Smallest size because the raise is modest, revenue was a hair under one consensus figure and GAAP losses widened.",
-    "wrong_if": "closes below $23.58 (the whole gap given back), or SailPoint cuts the fiscal 2027 guidance it gave on 2026-12-08, or the Q3 results are restated"
-  },
   "2026-12-09-AVAV": {
     "action": "buy",
     "broker_symbol": "AVAV",
