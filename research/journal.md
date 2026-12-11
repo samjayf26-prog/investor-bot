@@ -2870,3 +2870,19 @@ Open positions:
 
 Sources: https://www.investing.com/news/company-news/fda-extends-corcept-relacorilant-review-deadline-to-march-2027-93CH-5081981 ; https://www.gurufocus.com/news/9252494/corcept-cort-shares-jump-as-fda-pushes-relacorilant-decision-to-march-2027 ; https://www.benzinga.com/trading-ideas/movers/26/12/64075496/corcept-stock-surges-as-fda-extends-pdufa-date
 - No new picks, no closes.
+
+### 11:50 ET hourly scan (Claude API, bot/scan.py)
+11:50 ET scan, 85 minutes after the 10:25 ET research run: no new picks and no closes. One slot is free, with about $21.05 of room. I hit the search-tool limit partway through, so this scan was thinner than usual.
+
+New-pick candidates (none qualified):
+- Broadcom (AVGO) is 344.48 (+6.8%, above VWAP) after a Q4 earnings beat and a raised AI outlook (Investing.com and GuruFocus, both today). It is now over the 6% line. But the report came out yesterday after the close, before the 10:25 research run, so it is not news that broke since then. The research run already looked at it.
+- Micron (MU) is 759.09 (+6.9%). Today's headlines are analyst notes (Citi kept Buy while other firms cut targets) plus a product announcement. Neither is a company estimate change, so it does not qualify.
+- RBLX (+6.1%) and DUOL (+6.3%, below VWAP) are moves on analyst upgrades, not company estimate changes. APP (+2.7%) is under 6%.
+- SFIX (+42.8%) still has no new facts behind it, so the 10:20 pass stands.
+- CORT's FDA delay came out before the research run and is not a decision.
+- The searches I did run found no other company news since 10:25 ET with a 6%+ gap on a concrete estimate change.
+
+Open positions:
+- HUT 57.02 (-3.7%, below VWAP) is still above its $56.35 line. Searches found no company news today; the only recent HUT headlines are about bitcoin's price. It stays open, and the 14:20 price decides: under $56.35 then means close it.
+- SMMT 24.41 (line $14.00), ARGX 1,168.28 (line $1,073) and AV
+- No new picks, no closes.
