@@ -2886,3 +2886,18 @@ Open positions:
 - HUT 57.02 (-3.7%, below VWAP) is still above its $56.35 line. Searches found no company news today; the only recent HUT headlines are about bitcoin's price. It stays open, and the 14:20 price decides: under $56.35 then means close it.
 - SMMT 24.41 (line $14.00), ARGX 1,168.28 (line $1,073) and AV
 - No new picks, no closes.
+
+### 12:51 ET hourly scan (Claude API, bot/scan.py)
+12:51 ET scan, about 2.5 hours after the 10:25 ET research run: no new picks and no closes. One slot is free, with $21.06 of room. I hit the search-tool limit after one round of searches, so this scan was thinner than usual.
+
+New-pick candidates (none qualified):
+- SFIX (+47%, above VWAP): the Q1 FY2027 beat and the above-consensus Q2 revenue guidance of $340-345M came out on Dec 10 after the close (Seeking Alpha, Benzinga, Investing.com). That is before the research run, so it is not new news.
+- CORT: the FDA moved its relacorilant review deadline back 90 days. That came out before the research run and is not a decision.
+- AVGO (+7.2%): the earnings came out yesterday after the close, before the research run.
+- MU (+6.7%), DUOL (+7.5%) and RBLX (+4%): the news behind these moves is analyst notes, not company estimate changes.
+- Midday market wraps (TheStreet, Investrade, Business Upturn) show a broad rebound led by airlines. Their named movers were losers on bad news: GME (-12%, an ATM share offering of up to 600M shares) and RH (-12%, a Q3 loss and revenue below the guidance midpoint). I found no new 6%+ gainer on a concrete estimate change since 10:25.
+
+Open positions:
+- HUT 57.28 (-3.2%, below VWAP) is still above its $56.35 line. Searches found no company news today, only older coverage of the lease. It stays open, and the 14:20 price decides: under $56.35 then means close it.
+- SMMT 24.36 (line $14.00), ARGX 1,162.77 (line $1,073) and AVAV 137.81 (line $104.64) are far
+- No new picks, no closes.
