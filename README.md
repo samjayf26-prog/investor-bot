@@ -14,6 +14,20 @@ Feasibility Study" project, reworked so Claude picks trades.
   with "confirm_vwap": true waits (no order) until the price is above today's VWAP (below
   it for a put). Each run also writes state/market.json, live index and pick prices that
   the research runs read instead of headline numbers.
+- GitHub fires this repository's cron about once a day and hours late, so the 15-minute
+  rhythm comes from tick.yml (bot/tick.py): one long job that starts a trade cycle at :08,
+  :23, :38 and :53 from 9:38 to 15:53 ET. It is given no trading keys; it can only start
+  workflows. While it can see a trade or scan run waiting to start it holds its cycle back
+  (a new start would push a waiting `flatten` or scan out of the queue) and starts it once
+  that run is under way. A morning run hands over to a fresh run in the early afternoon
+  (GitHub ends a job after six hours): it leaves only once the next run is in the queue and
+  retries after every tick. It ends red if it runs out of time with no successor or if any
+  tick's cycle could not be started. Every research run starts the ticker when none is going
+  (research/PROMPT.md), or start it by hand: `gh workflow run tick.yml --ref main`. A
+  second start waits behind the running one; a start before 08:00 ET, after the last tick
+  or at the weekend exits at once. A red tick run means a tick was lost or no next run
+  could be queued; with no tick run queued or in progress in market hours there are no
+  15-minute checks, so start it again.
 - Right before each buy, Claude (via the API, bot/advisor.py) reads the pick's thesis, the live
   quote and the headlines since the pick was written and confirms or vetoes the entry. Only a
   clear veto on the news (reversed story, wrong-if already met, halt or regulatory action)

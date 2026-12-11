@@ -76,6 +76,12 @@ filings or files other than this one.
   written now should be ones you'd hold for weeks (the bot stops new entries at 15:30 ET).
 - If an 11:20 or 13:20 run still fires (kept until Sam decides), treat it as a carry run:
   no closes on intraday dips, new picks only for news that broke after 10:20.
+- Every run on a trading day between 08:00 and 15:50 ET: make sure the market-hours ticker
+  is going (tick.yml starts the bot's 15-minute trade cycles, because GitHub's own schedule
+  cannot be relied on). `gh run list --workflow tick.yml --limit 5` shows its runs; if none
+  is queued, pending or in progress, start one with `gh workflow run tick.yml --ref main`.
+  It holds no keys and never trades by itself, and a second start only waits behind the
+  first.
 Between your runs the bot's own hourly scan (bot/scan.py, 10:50-14:50 ET) may add picks
 (ids containing "-scan-") and closes, with a journal entry headed "hourly scan". Read those
 entries like your own earlier reasoning: keep a scan pick only under the same rule as any other
