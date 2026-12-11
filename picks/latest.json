@@ -1,18 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T13:54:48Z",
+  "generated_at": "2026-12-11T15:25:04Z",
   "expires_at": "2026-12-11T20:30:00Z",
   "picks": [],
-  "close": [
-    "2026-12-08-1020-SAIL"
-  ],
+  "close": [],
   "watch": [
     "SFIX",
     "AVGO",
     "NVDA",
     "RBLX",
     "DUOL",
-    "COST",
+    "APP",
     "NAVN",
     "CHWY",
     "MU",
