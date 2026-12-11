@@ -2854,3 +2854,19 @@ Sources: https://tradestie.com/stocks/SAIL/buy-or-sell-now/ ; https://ca.investi
 - Core: all SPY ($31.17); the $6.62 of cash above the $2 reserve goes into SPY at the 15:41 window unless a pick uses it first. QQQ +0.4% so far: a higher close would reset the dip count.
 - Picks file: no picks, close list empty (SAIL is sold). Watch list: SFIX, AVGO, NVDA, RBLX, DUOL, APP, NAVN, CHWY, MU, IBIT.
 Sources: trade run 48812464963 ; https://aroundprague.cz/en/news/us/stock-market-today-dow-and-s-p-500-flat-nasdaq-edges-up-after-thursday-s-rout ; https://www.iux24.com/news/wall-street-opens-muted-as-chip-recovery-faces-ai-and-rate-hike-pressures-20261211/ ; https://www.investing.com/news/stock-market-news/why-is-stitch-fix-stock-surging-today-93CH-5082306 ; https://www.investing.com/news/analyst-ratings/mizuho-reiterates-neutral-on-stitch-fix-stock-after-q1-beat-93CH-5081928 ; https://tickeron.com/blogs/why-is-hut-8-corp-hut-stock-down-5-65-today-53686/ ; https://www.gurufocus.com/news/9252468/app-upgraded-by-jp-morgan-to-overweight-price-target-raised-to-525 (headline only)
+
+### 10:50 ET hourly scan (Claude API, bot/scan.py)
+10:50 ET scan, 25 minutes after the 10:25 ET research run: no new pick and no closes. One slot is free, with about $20.91 of room.
+
+New-pick candidates:
+- Corcept (CORT) is up more than 25% after the FDA moved its relacorilant review deadline back to March 17, 2027 (Investing.com 08:04 ET, GuruFocus, Benzinga). This fails two tests. The news came out before the research run. And a 90-day delay while the label is negotiated is not a decision and does not change estimates.
+- Searches found no other company news since 10:25 ET with a 6%+ gap on a concrete estimate change.
+- SFIX (+39.7%) still has no new facts behind it, so the 10:20 pass stands.
+- DUOL, RBLX, AVGO, MU and APP are analyst-note or follow-through moves. DUOL is +6.3% but fading below its VWAP, and the note is not a company estimate change.
+
+Open positions:
+- HUT 57.185 (-3.4% today) is back above its $56.35 line. Searches found no company news today, so it stays open. The 14:20 price decides: under $56.35 then means close it.
+- SMMT 24.24, ARGX 1,165.06 and AVAV 138.45 are far from their lines, with no news reversing their stories.
+
+Sources: https://www.investing.com/news/company-news/fda-extends-corcept-relacorilant-review-deadline-to-march-2027-93CH-5081981 ; https://www.gurufocus.com/news/9252494/corcept-cort-shares-jump-as-fda-pushes-relacorilant-decision-to-march-2027 ; https://www.benzinga.com/trading-ideas/movers/26/12/64075496/corcept-stock-surges-as-fda-extends-pdufa-date
+- No new picks, no closes.
