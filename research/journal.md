@@ -2901,3 +2901,18 @@ Open positions:
 - HUT 57.28 (-3.2%, below VWAP) is still above its $56.35 line. Searches found no company news today, only older coverage of the lease. It stays open, and the 14:20 price decides: under $56.35 then means close it.
 - SMMT 24.36 (line $14.00), ARGX 1,162.77 (line $1,073) and AVAV 137.81 (line $104.64) are far
 - No new picks, no closes.
+
+### 13:51 ET hourly scan (Claude API, bot/scan.py)
+13:51 ET scan, about 3.5 hours after the 10:25 ET research run: no new picks and no closes. One slot is free, with $21.11 of room.
+
+New-pick candidates (none qualified):
+- I found no new 6%+ gainer on a concrete estimate change since 10:25 ET. Today's midday wraps (TheStreet, Motley Fool, Yahoo Finance and Investrade) name Micron (+7%) as the leader. Their other named movers are losers: Planet Labs fell on weak guidance, GameStop on share-sale dilution, and Dell on a report about how Nvidia supplies AI systems.
+- AVGO (+8.7%): the Q4 beat and raised fiscal 2027 guidance came out on Dec 10 after the close. That is before the research run, so it is not new news.
+- SFIX (+50%): the Q1 beat and the higher guidance also came out on Dec 10 after the close, before the research run.
+- MU (+6.9%), DUOL (+7.3%) and RBLX (+4.1%): the news behind these moves is analyst notes, not company estimate changes. The Jefferies upgrade of Cloudflare is also an analyst note.
+- CORT: the FDA pushed its review deadline back. That came out before the research run and is not a decision.
+
+Open positions:
+- HUT is 56.76 (-4.1%, below VWAP), still just above its $56.35 line. Today's searches found no company news; the HUT headlines are older coverage of the Dec 1 lease. It stays open. The 14:20 price decides: if HUT is under $56.35 then, close it.
+- The other three are far from their lines, with no news reversing their stories: SMMT 24.33 (line $14.00), ARGX 1,153.34 (line $1,073) and AVAV 136.25 (line $
+- No new picks, no closes.
