@@ -1,13 +1,12 @@
-# Scorecard 2026-12-11
+# Scorecard 2026-12-12
 
 ## Bot vs S&P 500 ($75 since 2026-10-13 12:40 ET)
-**Bot $67.89 (-9.48%) vs S&P 500 $67.74 (-9.67%): the bot is ahead by $0.15.**
-Same money in the Nasdaq 100 (QQQ): $63.82 (-14.91%).
-Core rule on paper (TQQQ/SPY rule at official closes from the go-live day's close, no picks): $54.61 (-27.19%). The gap between this and the account is the picks plus execution slippage.
+**Bot $67.21 (-10.39%) vs S&P 500 $68.07 (-9.24%): the bot is behind by $0.86.**
+Same money in the Nasdaq 100 (QQQ): $64.70 (-13.73%).
+Core rule on paper (TQQQ/SPY rule at official closes from the go-live day's close, no picks): $54.87 (-26.84%). The gap between this and the account is the picks plus execution slippage.
 
 | day | bot $ | $ in S&P 500 (SPY) | $ in QQQ | core rule $ |
 |---|---|---|---|---|
-| 2026-11-30 | 70.82 | 70.68 | 66.38 | 56.98 |
 | 2026-12-01 | 70.59 | 70.69 | 66.38 | 56.98 |
 | 2026-12-02 | 74.10 | 71.35 | 67.24 | 57.52 |
 | 2026-12-03 | 74.21 | 71.24 | 67.82 | 57.42 |
@@ -17,6 +16,7 @@ Core rule on paper (TQQQ/SPY rule at official closes from the go-live day's clos
 | 2026-12-09 | 70.04 | 70.05 | 65.94 | 56.47 |
 | 2026-12-10 | 69.12 | 70.05 | 65.94 | 56.47 |
 | 2026-12-11 | 67.89 | 67.74 | 63.82 | 54.61 |
+| 2026-12-12 | 67.21 | 68.07 | 64.70 | 54.87 |
 (Deposits or withdrawals would distort this; reset benchmark.since in config.json after one.)
 
 ## Scalper, last 5 sessions
@@ -65,8 +65,10 @@ Core rule on paper (TQQQ/SPY rule at official closes from the go-live day's clos
 | 2026-12-02 | 2026-12-02-GTLB | 0.45 | 4.2% | Claude asked to close |
 | 2026-12-07 | 2026-12-03-FIVE | -1.67 | -14.9% | Claude asked to close |
 | 2026-12-08 | 2026-12-01-1420-AMD | -0.66 | -9.2% | Claude asked to close |
+| 2026-12-11 | 2026-12-08-1020-SAIL | -0.5 | -7.2% | Claude asked to close |
+| 2026-12-11 | 2026-12-01-1420-HUT | -1.11 | -15.4% | Claude asked to close |
 
-Picks: 25 closed, 11 winners, $-3.49 total.
+Picks: 27 closed, 11 winners, $-5.10 total.
 
 ## Claude's direction calls (scalp_bias vs QQQ 9:35-15:15)
 | day | bias | QQQ move | right? |
