@@ -1,19 +1,38 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T13:55:52Z",
+  "generated_at": "2026-12-14T15:23:19Z",
   "expires_at": "2026-12-14T20:30:00Z",
-  "picks": [],
+  "picks": [
+    {
+      "id": "2026-12-14-1020-ORKA",
+      "symbol": "ORKA",
+      "action": "buy",
+      "conviction": 1,
+      "max_entry_price": 120.0,
+      "stop_pct": 0.2,
+      "max_hold_days": 28,
+      "earliest_et": "10:00",
+      "confirm_vwap": false,
+      "thesis": "Oruka reported on 2026-12-14 (8-K, before the open) week-52 results from its Phase 2a EVERLAST-A psoriasis trial: 89% of patients who were fully clear at week 28 stayed fully clear at week 52 with no dose after week 4, which supports once-yearly dosing against 8 to 12 weeks for today's IL-23 drugs; Phase 3 starts in Q1 2027. The stock gapped 11% at the open and was +22% at 10:21 ET, above VWAP, a day-0 gap in the 12%+ bucket on primary-source trial data.",
+      "wrong_if": "A close under $93.97 (the pre-news close, the whole gap given back), the data contradicted or the Phase 3 start pushed out of the first half of 2027.",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/907654/000121390026129117/ea0315351-8k_oruka.htm",
+        "https://www.benzinga.com/markets/biotech/26/12/64112210/oruka-therapeutics-highlights-high-skin-clearance-rates-in-week-52-plaque-psoriasis-study",
+        "https://www.investing.com/news/stock-market-news/oruka-therapeutics-shares-jump-16-on-breakthrough-oneyear-psoriasis-data-5085192"
+      ]
+    }
+  ],
   "close": [],
   "watch": [
     "LYEL",
-    "ORKA",
-    "HVT",
     "ORCL",
     "BMY",
-    "RYTM",
-    "GOOGL",
     "VSAT",
+    "GOOGL",
     "NVDA",
-    "IBIT"
+    "IBIT",
+    "AVGO",
+    "SFIX",
+    "MU"
   ]
 }
