@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-14T16:20:54.506977+00:00",
+  "as_of": "2026-12-14T16:51:52.644738+00:00",
   "mode": "live",
-  "equity": "66.76",
+  "equity": "66.19",
   "cash": "0.18",
   "core": {
     "symbol": "SPY",
-    "value": 37.26,
+    "value": 36.95,
     "leverage": true,
     "held": {
-      "SPY": 37.26,
+      "SPY": 36.95,
       "TQQQ": 0.0
     },
     "signals": {
@@ -28,41 +28,41 @@
       "symbol": "ARGX",
       "qty": "0.006404667",
       "avg_entry_price": "1158.53",
-      "current_price": "1140.01",
-      "unrealized_pl": "-0.118615",
-      "unrealized_plpc": "-0.01599"
+      "current_price": "1132.855",
+      "unrealized_pl": "-0.16444",
+      "unrealized_plpc": "-0.02216"
     },
     {
       "symbol": "AVAV",
       "qty": "0.05187153",
       "avg_entry_price": "134.756",
-      "current_price": "132.46",
-      "unrealized_pl": "-0.119097",
-      "unrealized_plpc": "-0.01704"
+      "current_price": "130.52",
+      "unrealized_pl": "-0.219728",
+      "unrealized_plpc": "-0.03143"
     },
     {
       "symbol": "ORKA",
       "qty": "0.057584052",
       "avg_entry_price": "116.178",
-      "current_price": "112.6",
-      "unrealized_pl": "-0.206036",
-      "unrealized_plpc": "-0.0308"
+      "current_price": "110.815",
+      "unrealized_pl": "-0.308823",
+      "unrealized_plpc": "-0.04616"
     },
     {
       "symbol": "SMMT",
       "qty": "0.37198427",
       "avg_entry_price": "18.818",
-      "current_price": "23.3",
-      "unrealized_pl": "1.667233",
-      "unrealized_plpc": "0.23818"
+      "current_price": "23.27",
+      "unrealized_pl": "1.656074",
+      "unrealized_plpc": "0.23658"
     },
     {
       "symbol": "SPY",
       "qty": "0.052561585",
       "avg_entry_price": "724.416207",
-      "current_price": "708.83",
-      "unrealized_pl": "-0.819236",
-      "unrealized_plpc": "-0.02152"
+      "current_price": "702.8917",
+      "unrealized_pl": "-1.131362",
+      "unrealized_plpc": "-0.02971"
     }
   ]
 }
