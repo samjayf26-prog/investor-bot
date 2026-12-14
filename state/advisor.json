@@ -1,9 +1,9 @@
 {
-  "2026-12-09-AVAV": {
-    "at": "2026-12-09T15:23:55.089807+00:00",
+  "2026-12-14-1020-ORKA": {
+    "at": "2026-12-14T15:24:20.762275+00:00",
     "confidence": 0.93,
-    "date": "2026-12-09",
+    "date": "2026-12-14",
     "decision": "confirm",
-    "reason": "The newest headline, 'AeroVironment Reports Q2 Fiscal 2027 Results and Updates Guidance' (fiscal.ai, 2026-12-08), backs the beat-and-raise thesis; nothing reverses it, no wrong-if condition has triggered (price $134.41 is well above $104.64), and there is no halt or regulatory event (the RBC target "
+    "reason": "The 2026-12-14 headline 'Oruka Therapeutics Announces Positive Week 52 Results from EVERLAST-A Trial of ORKA-001' backs the thesis, nothing reverses it, and the stock at $115.52 is well above the $93.97 wrong-if level with no halt, regulatory action or Phase 3 delay reported."
   }
 }
