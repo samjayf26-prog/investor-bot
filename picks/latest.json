@@ -1,27 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T15:24:01Z",
+  "generated_at": "2026-12-15T19:22:58Z",
   "expires_at": "2026-12-15T20:30:00Z",
-  "picks": [
-    {
-      "id": "2026-12-15-1020-NET",
-      "symbol": "NET",
-      "action": "buy",
-      "conviction": 1,
-      "max_entry_price": 340.0,
-      "stop_pct": 0.15,
-      "max_hold_days": 28,
-      "earliest_et": "10:00",
-      "confirm_vwap": false,
-      "thesis": "Cloudflare said after the close on 2026-12-14 (company release) that it signed a seven-year agreement worth more than $8.6B with a leading U.S.-based AI company (over $1.2B a year on average against about $3.0B of revenue this year) and raised its own outlook: Q4 revenue $875M-$876M from $845M-$846M, Q4 adjusted EPS $0.49 from $0.43, full-year EPS $1.41 from $1.35, with only a de minimis benefit from the new agreement in the raise. RBC, Baird, Piper Sandler and BTIG raised targets. It opened about 5.9% above the $311.54 close and was $333.50 at 10:21 ET (+7.05%, above its open and VWAP): a day-0 gap of 6%+ on a company's own guidance raise in a big name (rule 2). Smallest size: unnamed customer, about $2.3B of capital spending, and a gap near the bottom of the 6-12% bucket.",
-      "wrong_if": "A close under $311.54 (the pre-news close, the whole gap given back), Cloudflare cuts the outlook it raised on 2026-12-14, or the $8.6B agreement is cancelled or cut back.",
-      "sources": [
-        "https://cloudflare.net/news/news-details/2026/Cloudflare-Announces-8-6-Billion-Agreement-with-Leading-AI-Company/default.aspx",
-        "https://www.rttnews.com/3723175/cloudflare-announces-8-6-bln-deal-with-leading-ai-company-lifts-revenue-eps-outlook.aspx",
-        "https://ca.investing.com/news/stock-market-news/cloudflare-stock-price-target-raised-to-371-by-rbc-capital-on-ai-deal-93CH-5014410"
-      ]
-    }
-  ],
+  "picks": [],
   "close": [],
   "watch": [
     "ORCL",
@@ -33,6 +14,6 @@
     "LEGN",
     "CRMD",
     "PLAY",
-    "IBIT"
+    "GTLB"
   ]
 }
