@@ -1,153 +1,153 @@
 {
-  "as_of": "2026-12-15T18:54:10.352022+00:00",
-  "as_of_et": "2026-12-15 13:54 ET",
+  "as_of": "2026-12-15T19:21:07.624714+00:00",
+  "as_of_et": "2026-12-15 14:21 ET",
   "note": "IEX feed. pct vs previous close and vs today's open; vwap_side = last vs today's VWAP.",
   "symbols": {
     "SPY": {
-      "last": 691.61,
-      "pct_vs_prev_close": -0.83,
-      "pct_vs_open": -1.38,
-      "vwap": 695.930555,
+      "last": 694.13,
+      "pct_vs_prev_close": -0.47,
+      "pct_vs_open": -1.02,
+      "vwap": 695.623203,
       "vwap_side": "below"
     },
     "QQQ": {
-      "last": 630.38,
-      "pct_vs_prev_close": -0.22,
-      "pct_vs_open": -1.19,
-      "vwap": 633.825856,
+      "last": 633.265,
+      "pct_vs_prev_close": 0.24,
+      "pct_vs_open": -0.74,
+      "vwap": 633.674288,
       "vwap_side": "below"
     },
     "IWM": {
-      "last": 258.315,
-      "pct_vs_prev_close": -0.99,
-      "pct_vs_open": -1.07,
-      "vwap": 259.383382,
+      "last": 258.83,
+      "pct_vs_prev_close": -0.8,
+      "pct_vs_open": -0.88,
+      "vwap": 259.337363,
       "vwap_side": "below"
     },
     "SMH": {
-      "last": 414.29,
-      "pct_vs_prev_close": -0.13,
-      "pct_vs_open": -0.68,
-      "vwap": 416.563671,
-      "vwap_side": "below"
+      "last": 416.725,
+      "pct_vs_prev_close": 0.46,
+      "pct_vs_open": -0.1,
+      "vwap": 416.533338,
+      "vwap_side": "above"
     },
     "TLT": {
-      "last": 82.34,
-      "pct_vs_prev_close": -0.01,
-      "pct_vs_open": 0.3,
-      "vwap": 82.116581,
+      "last": 82.255,
+      "pct_vs_prev_close": -0.12,
+      "pct_vs_open": 0.19,
+      "vwap": 82.124385,
       "vwap_side": "above"
     },
     "VIXY": {
-      "last": 22.02,
-      "pct_vs_prev_close": 0.69,
-      "pct_vs_open": 3.23,
-      "vwap": 21.786401,
-      "vwap_side": "above"
+      "last": 21.7,
+      "pct_vs_prev_close": -0.78,
+      "pct_vs_open": 1.73,
+      "vwap": 21.789861,
+      "vwap_side": "below"
     },
     "SMMT": {
-      "last": 22.7,
-      "pct_vs_prev_close": -1.26,
-      "pct_vs_open": -0.72,
-      "vwap": 22.891428,
+      "last": 22.76,
+      "pct_vs_prev_close": -1.0,
+      "pct_vs_open": -0.46,
+      "vwap": 22.88414,
       "vwap_side": "below"
     },
     "ARGX": {
-      "last": 1135.16,
-      "pct_vs_prev_close": 0.83,
-      "pct_vs_open": 0.33,
-      "vwap": 1127.292416,
+      "last": 1137.01,
+      "pct_vs_prev_close": 0.99,
+      "pct_vs_open": 0.49,
+      "vwap": 1127.575001,
       "vwap_side": "above"
     },
     "AVAV": {
-      "last": 130.17,
-      "pct_vs_prev_close": 0.02,
-      "pct_vs_open": -0.33,
-      "vwap": 132.529059,
+      "last": 128.895,
+      "pct_vs_prev_close": -0.96,
+      "pct_vs_open": -1.31,
+      "vwap": 132.273268,
       "vwap_side": "below"
     },
     "ORKA": {
-      "last": 105.91,
-      "pct_vs_prev_close": -3.02,
-      "pct_vs_open": -3.78,
-      "vwap": 109.616619,
+      "last": 107.32,
+      "pct_vs_prev_close": -1.73,
+      "pct_vs_open": -2.5,
+      "vwap": 109.314583,
       "vwap_side": "below"
     },
     "NET": {
-      "last": 343.91,
-      "pct_vs_prev_close": 10.39,
-      "pct_vs_open": 4.21,
-      "vwap": 333.057612,
+      "last": 348.22,
+      "pct_vs_prev_close": 11.77,
+      "pct_vs_open": 5.51,
+      "vwap": 333.985226,
       "vwap_side": "above"
     },
     "ORCL": {
-      "last": 109.36,
-      "pct_vs_prev_close": 10.96,
-      "pct_vs_open": 6.31,
-      "vwap": 107.996635,
+      "last": 109.42,
+      "pct_vs_prev_close": 11.02,
+      "pct_vs_open": 6.37,
+      "vwap": 108.039659,
       "vwap_side": "above"
     },
     "PFE": {
-      "last": 26.77,
-      "pct_vs_prev_close": -4.19,
-      "pct_vs_open": -2.05,
-      "vwap": 26.860949,
+      "last": 26.67,
+      "pct_vs_prev_close": -4.55,
+      "pct_vs_open": -2.41,
+      "vwap": 26.859137,
       "vwap_side": "below"
     },
     "LYEL": {
-      "last": 13.84,
-      "pct_vs_prev_close": 5.69,
-      "pct_vs_open": 0.22,
-      "vwap": 13.939741,
+      "last": 13.75,
+      "pct_vs_prev_close": 5.0,
+      "pct_vs_open": -0.43,
+      "vwap": 13.933494,
       "vwap_side": "below"
     },
     "BMY": {
-      "last": 53.38,
-      "pct_vs_prev_close": -2.7,
-      "pct_vs_open": -1.55,
-      "vwap": 53.616302,
+      "last": 53.43,
+      "pct_vs_prev_close": -2.61,
+      "pct_vs_open": -1.46,
+      "vwap": 53.609756,
       "vwap_side": "below"
     },
     "MU": {
-      "last": 762.995,
-      "pct_vs_prev_close": 3.14,
-      "pct_vs_open": 0.66,
-      "vwap": 766.721704,
+      "last": 765.59,
+      "pct_vs_prev_close": 3.49,
+      "pct_vs_open": 1.0,
+      "vwap": 766.551925,
       "vwap_side": "below"
     },
     "NVDA": {
-      "last": 120.375,
-      "pct_vs_prev_close": -2.56,
-      "pct_vs_open": -2.21,
-      "vwap": 121.726847,
+      "last": 121.09,
+      "pct_vs_prev_close": -1.98,
+      "pct_vs_open": -1.63,
+      "vwap": 121.629067,
       "vwap_side": "below"
     },
     "LEGN": {
-      "last": 15.775,
-      "pct_vs_prev_close": -1.59,
-      "pct_vs_open": -1.9,
-      "vwap": 15.80955,
-      "vwap_side": "below"
+      "last": 15.89,
+      "pct_vs_prev_close": -0.87,
+      "pct_vs_open": -1.18,
+      "vwap": 15.81225,
+      "vwap_side": "above"
     },
     "CRMD": {
-      "last": 5.72,
-      "pct_vs_prev_close": 1.06,
-      "pct_vs_open": 1.42,
-      "vwap": 5.5959,
+      "last": 5.82,
+      "pct_vs_prev_close": 2.83,
+      "pct_vs_open": 3.19,
+      "vwap": 5.616283,
       "vwap_side": "above"
     },
     "PLAY": {
-      "last": 6.155,
-      "pct_vs_prev_close": 20.21,
-      "pct_vs_open": 8.17,
-      "vwap": 6.008931,
+      "last": 6.16,
+      "pct_vs_prev_close": 20.31,
+      "pct_vs_open": 8.26,
+      "vwap": 6.012607,
       "vwap_side": "above"
     },
     "IBIT": {
-      "last": 25.62,
-      "pct_vs_prev_close": -2.55,
-      "pct_vs_open": 0.16,
-      "vwap": 25.46255,
+      "last": 25.75,
+      "pct_vs_prev_close": -2.05,
+      "pct_vs_open": 0.66,
+      "vwap": 25.471187,
       "vwap_side": "above"
     }
   }
