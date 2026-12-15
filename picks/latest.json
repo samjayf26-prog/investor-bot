@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T19:23:53Z",
-  "expires_at": "2026-12-14T20:30:00Z",
+  "generated_at": "2026-12-15T13:55:22Z",
+  "expires_at": "2026-12-15T20:30:00Z",
   "picks": [],
   "close": [],
   "watch": [
+    "NET",
+    "PFE",
     "ORCL",
+    "PLAY",
     "LYEL",
     "BMY",
-    "LEGN",
-    "CRMD",
     "MU",
     "NVDA",
-    "AVGO",
-    "SFIX",
-    "IBIT"
+    "LEGN",
+    "CRMD"
   ]
 }
