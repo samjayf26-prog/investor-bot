@@ -3072,3 +3072,20 @@ Sources: state/account.json and state/market.json (10:21 ET) ; https://cloudflar
 ### 10:51 ET hourly scan (Claude API, bot/scan.py)
 10:51 ET scan. No new pick: STATE.slots.free is 0 (5 of 5 open) and room_for_new_picks_usd is $13.80. No open pick has reversing news that would justify a close and free a slot. Things checked since the 15:24Z research run: no new story on the watch list adds a catalyst. ORCL is +9.9% (above VWAP) but was already looked at and passed over in the research run because guidance was held, not raised, and backlog fell. Even if it qualified, there is no slot for it. PFE is -4.35% on 2027 guidance below consensus, which fits only the experiment lane, and there is no slot. PLAY is +7.5% but -3.3% from its open with no estimate-changing catalyst. Open positions, with today's search showing no new company news that reverses any story: SMMT $22.75 against a $14.00 wrong-if line. The latest items are still the 11-30 HARMONi-3 coverage and reports on the earlier BLA rejection, with nothing new about OS or the filing. ARGX $1,129 against $1,073; only the follow-up EMPASSION coverage from 12-02/03. AVAV $131.49 against $104.64; nothing after the 12-08 raise. ORKA $111.56 against $93.97; today's coverage is still about the week-52 data and the Phase 3 timeline being brought forward. NET $334.90 against $311.54; today's coverage is still about the $8.6B agreement and the raised outlook. Closes: none. Intraday moves are not exits (rule 6).
 - No new picks, no closes.
+
+### 11:51 ET hourly scan (Claude API, bot/scan.py)
+11:51 ET scan: no new pick and no closes. All five slots are full (STATE.slots.free is 0), so I can't add a pick unless I close one, and nothing justifies a close. Room for new picks is $13.77.
+
+New since the last scan: GuruFocus reports today that Oruka (ORKA) launched a $500M common stock offering (https://www.gurufocus.com/news/9255685/oruka-therapeutics-orka-launches-500-million-common-stock-offering). I found only that one outlet, so the story isn't confirmed by two sources yet. Even if it is true, a share sale dilutes holders but doesn't contradict the week-52 data or the Phase 3 start in Q1 2027. ORKA's wrong-if hasn't been hit either: it's at $110.05 against the $93.97 line. No close. The next scan should get a second source and check the closing price.
+
+PLAY is now +24.6%, +12% from its open and above VWAP. My search found no story explaining the move, and the tool's search limit ran out before I could look again. It isn't a pick: there's no confirmed catalyst and no free slot. Keep it on the watch list for the next scan.
+
+Other watch-list names:
+- ORCL: +10.2%, already passed over because guidance was held, not raised.
+- PFE: -4.6%, fits only the experiment lane, no slot.
+- LYEL: +10.0%, no catalyst found and no slot.
+
+Open positions against their wrong-if lines:
+- SMMT: $22.80 vs $14.00. The newest coverage is still the HARMONi-3 data plus older stories on the BLA rejection; nothing new on survival data or a filing.
+- ARGX: $1,128 vs $1,073. Search turned up no new
+- No new picks, no closes.
