@@ -1,13 +1,12 @@
-# Scorecard 2026-12-14
+# Scorecard 2026-12-15
 
 ## Bot vs S&P 500 ($75 since 2026-10-13 12:40 ET)
-**Bot $65.73 (-12.36%) vs S&P 500 $67.50 (-10.00%): the bot is behind by $1.77.**
-Same money in the Nasdaq 100 (QQQ): $64.04 (-14.62%).
-Core rule on paper (TQQQ/SPY rule at official closes from the go-live day's close, no picks): $54.41 (-27.46%). The gap between this and the account is the picks plus execution slippage.
+**Bot $65.74 (-12.35%) vs S&P 500 $67.29 (-10.28%): the bot is behind by $1.55.**
+Same money in the Nasdaq 100 (QQQ): $63.95 (-14.74%).
+Core rule on paper (TQQQ/SPY rule at official closes from the go-live day's close, no picks): $54.26 (-27.66%). The gap between this and the account is the picks plus execution slippage.
 
 | day | bot $ | $ in S&P 500 (SPY) | $ in QQQ | core rule $ |
 |---|---|---|---|---|
-| 2026-12-02 | 74.10 | 71.35 | 67.24 | 57.52 |
 | 2026-12-03 | 74.21 | 71.24 | 67.82 | 57.42 |
 | 2026-12-04 | 72.91 | 71.29 | 67.80 | 57.47 |
 | 2026-12-07 | 70.54 | 69.54 | 64.93 | 56.06 |
@@ -17,6 +16,7 @@ Core rule on paper (TQQQ/SPY rule at official closes from the go-live day's clos
 | 2026-12-11 | 67.89 | 67.74 | 63.82 | 54.61 |
 | 2026-12-12 | 67.21 | 68.07 | 64.70 | 54.87 |
 | 2026-12-14 | 65.73 | 67.50 | 64.04 | 54.41 |
+| 2026-12-15 | 65.74 | 67.29 | 63.95 | 54.26 |
 (Deposits or withdrawals would distort this; reset benchmark.since in config.json after one.)
 
 ## Scalper, last 5 sessions
@@ -73,7 +73,6 @@ Picks: 27 closed, 11 winners, $-5.10 total.
 ## Claude's direction calls (scalp_bias vs QQQ 9:35-15:15)
 | day | bias | QQQ move | right? |
 |---|---|---|---|
-| 2026-11-23 | neutral | +0.53% | - |
 | 2026-11-24 | neutral | -0.36% | - |
 | 2026-11-25 | neutral | +3.26% | - |
 | 2026-11-27 | neutral | +1.57% | - |
@@ -83,6 +82,7 @@ Picks: 27 closed, 11 winners, $-5.10 total.
 | 2026-12-07 | neutral | -0.18% | - |
 | 2026-12-09 | neutral | -0.47% | - |
 | 2026-12-14 | neutral | -1.48% | - |
+| 2026-12-15 | neutral | -0.60% | - |
 
 Bull/bear calls: 8 of 10 right.
 
