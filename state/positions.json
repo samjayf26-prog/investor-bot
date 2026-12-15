@@ -46,5 +46,17 @@
     "target_pct": null,
     "thesis": "Oruka reported on 2026-12-14 (8-K, before the open) week-52 results from its Phase 2a EVERLAST-A psoriasis trial: 89% of patients who were fully clear at week 28 stayed fully clear at week 52 with no dose after week 4, which supports once-yearly dosing against 8 to 12 weeks for today's IL-23 drugs; Phase 3 starts in Q1 2027. The stock gapped 11% at the open and was +22% at 10:21 ET, above VWAP, a day-0 gap in the 12%+ bucket on primary-source trial data.",
     "wrong_if": "A close under $93.97 (the pre-news close, the whole gap given back), the data contradicted or the Phase 3 start pushed out of the first half of 2027."
+  },
+  "2026-12-15-1020-NET": {
+    "action": "buy",
+    "broker_symbol": "NET",
+    "entry_date": "2026-12-15",
+    "expiry": null,
+    "id": "2026-12-15-1020-NET",
+    "max_hold_days": 28,
+    "stop_pct": 0.15,
+    "target_pct": null,
+    "thesis": "Cloudflare said after the close on 2026-12-14 (company release) that it signed a seven-year agreement worth more than $8.6B with a leading U.S.-based AI company (over $1.2B a year on average against about $3.0B of revenue this year) and raised its own outlook: Q4 revenue $875M-$876M from $845M-$846M, Q4 adjusted EPS $0.49 from $0.43, full-year EPS $1.41 from $1.35, with only a de minimis benefit from the new agreement in the raise. RBC, Baird, Piper Sandler and BTIG raised targets. It opened about 5.9% above the $311.54 close and was $333.50 at 10:21 ET (+7.05%, above its open and VWAP): a day-0 gap of 6%+ on a company's own guidance raise in a big name (rule 2). Smallest size: unnamed customer, about $2.3B of capital spending, and a gap near the bottom of the 6-12% bucket.",
+    "wrong_if": "A close under $311.54 (the pre-news close, the whole gap given back), Cloudflare cuts the outlook it raised on 2026-12-14, or the $8.6B agreement is cancelled or cut back."
   }
 }
