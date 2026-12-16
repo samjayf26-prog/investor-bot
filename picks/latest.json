@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T19:22:58Z",
-  "expires_at": "2026-12-15T20:30:00Z",
+  "generated_at": "2026-12-16T13:53:58Z",
+  "expires_at": "2026-12-16T20:30:00Z",
   "picks": [],
   "close": [],
   "watch": [
+    "JBL",
+    "WOR",
     "ORCL",
     "PFE",
-    "LYEL",
-    "BMY",
+    "PLAY",
+    "GTLB",
     "MU",
     "NVDA",
-    "LEGN",
-    "CRMD",
-    "PLAY",
-    "GTLB"
+    "LYEL",
+    "LEN"
   ]
 }
