@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-16T16:51:52.871563+00:00",
+  "as_of": "2026-12-16T17:21:03.852885+00:00",
   "mode": "live",
-  "equity": "65.7",
+  "equity": "65.78",
   "cash": "0.23",
   "core": {
     "symbol": "SPY",
-    "value": 29.84,
+    "value": 29.87,
     "leverage": true,
     "held": {
-      "SPY": 29.84,
+      "SPY": 29.87,
       "TQQQ": 0.0
     },
     "signals": {
@@ -28,33 +28,33 @@
       "symbol": "ARGX",
       "qty": "0.006404667",
       "avg_entry_price": "1158.53",
-      "current_price": "1139.94",
-      "unrealized_pl": "-0.119063",
-      "unrealized_plpc": "-0.01605"
+      "current_price": "1139.87",
+      "unrealized_pl": "-0.119511",
+      "unrealized_plpc": "-0.01611"
     },
     {
       "symbol": "AVAV",
       "qty": "0.05187153",
       "avg_entry_price": "134.756",
-      "current_price": "121.12",
-      "unrealized_pl": "-0.70732",
-      "unrealized_plpc": "-0.10119"
+      "current_price": "120.98",
+      "unrealized_pl": "-0.714582",
+      "unrealized_plpc": "-0.10223"
     },
     {
       "symbol": "NET",
       "qty": "0.01959566",
       "avg_entry_price": "334.768",
-      "current_price": "344.66",
-      "unrealized_pl": "0.19384",
-      "unrealized_plpc": "0.02955"
+      "current_price": "343.41",
+      "unrealized_pl": "0.169346",
+      "unrealized_plpc": "0.02581"
     },
     {
       "symbol": "ORKA",
       "qty": "0.057584052",
       "avg_entry_price": "116.178",
-      "current_price": "120.0472",
-      "unrealized_pl": "0.222804",
-      "unrealized_plpc": "0.0333"
+      "current_price": "121.555",
+      "unrealized_pl": "0.309629",
+      "unrealized_plpc": "0.04628"
     },
     {
       "symbol": "SMMT",
@@ -68,9 +68,9 @@
       "symbol": "SPY",
       "qty": "0.04311147",
       "avg_entry_price": "720.709988",
-      "current_price": "692.16",
-      "unrealized_pl": "-1.230832",
-      "unrealized_plpc": "-0.03961"
+      "current_price": "692.74",
+      "unrealized_pl": "-1.205827",
+      "unrealized_plpc": "-0.03881"
     }
   ]
 }
