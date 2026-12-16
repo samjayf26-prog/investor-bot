@@ -3171,3 +3171,20 @@ Sources: state/market.json and state/account.json (10:21 ET) ; https://finance.y
 ### 11:51 ET hourly scan (Claude API, bot/scan.py)
 11:51 ET scan, about 28 minutes after the 15:23Z (10:23 ET) research run. No new picks: all 5 of 5 slots are in use (slots.free = 0) and I am closing nothing, so no slot or dollars open up (room_for_new_picks_usd is $13.59). JBL (+14.5%) and WOR (+16.9%) were covered in the 10:20 ET journal. JBL would still be conviction 2 if a slot were free. I found no newer qualifying catalyst. All 5 holdings are kept. None has hit its wrong-if price, and today's searches found nothing that reverses any story. SMMT is at 22.59 against its $14.00 line, and the latest HARMONi-3 coverage is unchanged. ARGX is at 1,139.68 against $1,073.00, and the EMPASSION coverage (BioPharma Dive, Clinical Trials Arena) is unchanged. AVAV is at 120.65 (-5.4%, a fourth down session) against $104.64. The newest stories (Fool 12-11, Yahoo 12-10) are still about the Q2 beat and raised guidance, with no cut or restatement, and an intraday dip is not an exit under rule 6. ORKA is at 121.05 (+15%) against $93.97. Its only news today is the $800M share sale at $100 (GuruFocus, Investing.com), and the stock trades well above that price. NET is at 343.37 against $311.54. Today's stories (Yahoo) are still positive about the $8.6B AI deal, with nothing on a cancellation or an outlook cut. These checks rest on search headlines, URLs and page ages, not on full articles. Watch list: JBL, WOR, MU, and LEN after its 16:05 ET report.
 - No new picks, no closes.
+
+### 12:50 ET hourly scan (Claude API, bot/scan.py)
+12:50 ET scan, about 1.5 hours after the 15:23Z (10:23 ET) research run.
+
+No new picks. All 5 of 5 slots are in use (slots.free = 0) and I am closing nothing, so no slot opens up. room_for_new_picks_usd is $13.65. JBL (+13.5%) and WOR (+16.2%) were already covered in the 10:20 ET journal. JBL would still be conviction 2 if a slot were free. I found no newer catalyst that qualifies.
+
+All 5 holdings are kept. None has hit its wrong-if price, and I found no news that reverses any story:
+- SMMT is at 22.49 against its $14.00 line. The newest coverage is Simply Wall St (3 days old) on the positive Phase 3 data. Nothing says HARMONi-3 can't support a filing.
+- ARGX is at 1,139.87 against $1,073.00. EMPASSION coverage (BioPharma Dive, Clinical Trials Arena, BioXconomy) is unchanged, with no restatement or safety problem.
+- AVAV is at 120.94 (-5.2%, below VWAP) against $104.64. The newest stories (Fool 12-11, Investing.com, Yahoo) are still about the Q2 beat and raised guidance, with no cut or restatement. An intraday dip is not an exit under rule 6.
+- ORKA is at 121.50 (+15.4%) against $93.97. Its only news today is the $800M share sale priced at $100 (GuruFocus, Investing.com), and the stock trades well above that price.
+- NET is at 343.21 against $311.54. Today's Investing.com piece lists it among market-cap movers, with nothing on a cancellation or an outlook cut.
+
+These checks rest on search headlines, URLs and page ages, not on full articles.
+
+Watch list: JBL, WOR, MU, and LEN
+- No new picks, no closes.
