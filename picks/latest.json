@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T20:22:31Z",
-  "expires_at": "2026-12-16T20:30:00Z",
+  "generated_at": "2026-12-17T13:57:20Z",
+  "expires_at": "2026-12-17T20:30:00Z",
   "picks": [],
   "close": [],
   "watch": [
+    "MRNA",
+    "KMX",
     "JBL",
     "WOR",
     "ORCL",
     "PFE",
     "PLAY",
-    "GTLB",
     "MU",
-    "NVDA",
-    "LYEL",
-    "LEN"
+    "NTSK",
+    "CRM"
   ]
 }
