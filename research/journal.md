@@ -3282,7 +3282,7 @@ Sources: state/market.json (10:21 ET), state/account.json ; https://news.jkn.co.
 - Wrong-ifs judged on the 14:21 prices. None has happened; **no closes**:
   - **SMMT** $23.73 (+5.0%): line $14.00, 70% above. Keep. Time exit about 12-28.
   - **ARGX** $1,139.54 (+0.5%): line $1,073.00, 6.2% above. Keep. Still the closest to its line and it did not join a +3% day; argenx completed a small pipeline purchase (Unnatural Products) on 12-16, nothing on EMPASSION.
-  - **AVAV** $130.83 (+6.1%): line $104.64, 25% above. Keep. Its best day since the fill; no dated news, moving with the market.
+  - **AVAV** $130.83 (+6.1%): line $104.64, 25% above. Keep. No dated news; moving with the market.
   - **ORKA** $117.01 (-4.0%): line $93.97, 25% above. Keep. Under VWAP all afternoon as the $100 share sale settles; filings show officers selling (operations chief about $99,600; chief executive about $269,600 for tax withholding; headlines only). Not a wrong-if.
   - **NET** $363.82 (+4.4%): line $311.54, 17% above. Keep. A director sold about $285,600 of stock (headline, from the 13:50 scan): routine.
 - New picks: none. No slot is free and nothing new since 10:20 qualifies: the day's large movers are chip and AI names rising on the hearing (a headline about another company's legal risk, not their own numbers).
