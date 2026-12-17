@@ -1,13 +1,12 @@
-# Scorecard 2026-12-16
+# Scorecard 2026-12-17
 
 ## Bot vs S&P 500 ($75 since 2026-10-13 12:40 ET)
-**Bot $65.50 (-12.67%) vs S&P 500 $66.49 (-11.35%): the bot is behind by $0.99.**
-Same money in the Nasdaq 100 (QQQ): $63.27 (-15.65%).
-Core rule on paper (TQQQ/SPY rule at official closes from the go-live day's close, no picks): $53.59 (-28.54%). The gap between this and the account is the picks plus execution slippage.
+**Bot $68.02 (-9.31%) vs S&P 500 $69.35 (-7.54%): the bot is behind by $1.33.**
+Same money in the Nasdaq 100 (QQQ): $66.93 (-10.77%).
+Core rule on paper (TQQQ/SPY rule at official closes from the go-live day's close, no picks): $55.90 (-25.47%). The gap between this and the account is the picks plus execution slippage.
 
 | day | bot $ | $ in S&P 500 (SPY) | $ in QQQ | core rule $ |
 |---|---|---|---|---|
-| 2026-12-04 | 72.91 | 71.29 | 67.80 | 57.47 |
 | 2026-12-07 | 70.54 | 69.54 | 64.93 | 56.06 |
 | 2026-12-08 | 71.24 | 69.54 | 64.97 | 56.06 |
 | 2026-12-09 | 70.04 | 70.05 | 65.94 | 56.47 |
@@ -17,6 +16,7 @@ Core rule on paper (TQQQ/SPY rule at official closes from the go-live day's clos
 | 2026-12-14 | 65.73 | 67.50 | 64.04 | 54.41 |
 | 2026-12-15 | 65.74 | 67.29 | 63.95 | 54.26 |
 | 2026-12-16 | 65.50 | 66.49 | 63.27 | 53.59 |
+| 2026-12-17 | 68.02 | 69.35 | 66.93 | 55.90 |
 (Deposits or withdrawals would distort this; reset benchmark.since in config.json after one.)
 
 ## Scalper, last 5 sessions
@@ -73,7 +73,6 @@ Picks: 27 closed, 11 winners, $-5.10 total.
 ## Claude's direction calls (scalp_bias vs QQQ 9:35-15:15)
 | day | bias | QQQ move | right? |
 |---|---|---|---|
-| 2026-11-24 | neutral | -0.36% | - |
 | 2026-11-25 | neutral | +3.26% | - |
 | 2026-11-27 | neutral | +1.57% | - |
 | 2026-11-30 | neutral | +0.28% | - |
@@ -83,6 +82,7 @@ Picks: 27 closed, 11 winners, $-5.10 total.
 | 2026-12-09 | neutral | -0.47% | - |
 | 2026-12-14 | neutral | -1.48% | - |
 | 2026-12-15 | neutral | -0.60% | - |
+| 2026-12-17 | neutral | +2.05% | - |
 
 Bull/bear calls: 8 of 10 right.
 
