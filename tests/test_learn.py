@@ -1,6 +1,6 @@
 import csv
 import json
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 from bot import learn, scalper, tuning
@@ -123,7 +123,36 @@ def test_run_writes_tuning_log_and_scorecard_once_a_day(tmp_path):
     assert rows and all(r["reason"].startswith("replay of") for r in rows)
     card = (tmp_path / "research" / "scorecard.md").read_text()
     assert "2026-10-09-HUM" in card and "| SPY | 1 | 1 | 0.02 |" in card and "Changed to" in card
-    assert learn.run(FakeData(), CFG, TODAY, tmp_path) == "already-done"
+
+
+def test_a_later_run_refreshes_the_scorecard_but_tunes_only_once(tmp_path):
+    setup_root(tmp_path)
+    cfg = {**CFG, "benchmark": {"since": "2026-10-12T16:40:00Z", "start_equity": 75.0}}
+    assert learn.run(FakeData(), cfg, TODAY, tmp_path) == "done"
+    tuning_before = (tmp_path / "tuning.json").read_text()
+    log_before = (tmp_path / "research" / "tuning_log.csv").read_text()
+
+    class LaterData(FakeData):                       # the same day, after the close
+        def account(self):
+            return {"equity": "81.25"}
+
+    assert learn.run(LaterData(), cfg, TODAY, tmp_path) == "refreshed"
+    rows = list(csv.DictReader(open(tmp_path / "research" / "benchmark.csv")))
+    assert [(r["date"], r["bot"]) for r in rows] == [(TODAY.isoformat(), "81.25")]
+    card = (tmp_path / "research" / "scorecard.md").read_text()
+    assert "Bot $81.25" in card and "setting(s) changed" in card and "only refreshed the scorecard" in card
+    assert (tmp_path / "tuning.json").read_text() == tuning_before
+    assert (tmp_path / "research" / "tuning_log.csv").read_text() == log_before
+
+
+def test_session_date_gives_a_run_before_the_open_to_the_previous_weekday():
+    at = lambda *a: datetime(*a, tzinfo=learn.ET)
+    assert learn.session_date(at(2026, 12, 1, 16, 47)) == date(2026, 12, 1)   # Tuesday evening
+    assert learn.session_date(at(2026, 12, 1, 4, 24)) == date(2026, 11, 30)   # Monday's run, started late
+    assert learn.session_date(at(2026, 12, 1, 9, 30)) == date(2026, 12, 1)
+    assert learn.session_date(at(2026, 11, 30, 3, 0)) == date(2026, 11, 27)   # Monday before the open: Friday
+    assert learn.session_date(at(2026, 12, 5, 1, 0)) == date(2026, 12, 4)     # Saturday: Friday
+    assert learn.session_date(at(2026, 12, 6, 20, 0)) == date(2026, 12, 4)    # Sunday: Friday
 
 
 def test_scorecard_survives_a_row_without_a_pnl(tmp_path):
