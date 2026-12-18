@@ -3333,3 +3333,29 @@ Sources: research/scorecard.md and research/benchmark.csv (learn 2026-12-17) ; l
 - Reference comparisons due today, measured at 10:20: **S** ($32.14), **DOCU** ($88.05), **PD** ($15.88), **ULTA** ($672.17), the four gaps of Fri 12-04 that went unbought with all five slots full.
 - Picks: none. Watch list: S, DOCU, PD, ULTA, MU, DRI, MRNA, KMX, JBL, NVDA.
 Sources: state/, ledger/, learn run 50185140491 ; https://finance.yahoo.com/markets/articles/micron-guidance-underwhelms-bank-japan-093423379.html ; https://invezz.com/news/2026/12/18/wall-street-today-9-trillion-options-expiry-december-18-2026/ ; https://newsletter.marketreader.com/micron-slides-on-soft-outlook-darden-jumps-on-beat-and-raised-sales-view-marketreader-minute/ ; https://blockonomi.com/pre-market-movers-micron-nike-and-nvidia-fall-as-tech-rally-cools-on-friday/ ; https://www.benzinga.com/trading-ideas/movers/26/12/64282829/why-loop-industries-shares-are-trading-higher-by-around-7-here-are-20-stocks-moving-premarket ; https://unusualwhales.com/news/darden-restaurants-stock-fiscal-second-quarter-results-2026-12-18 ; https://finance.yahoo.com/markets/stocks/articles/darden-stock-climbs-annual-sales-124830124.html ; https://www.biospace.com/press-releases/oruka-therapeutics-announces-closing-of-upsized-920-million-underwritten-public-offering-including-full-exercise-of-underwriters-option-to-purchase-additional-shares ; https://www.defenseworld.net/2026/12/18/oruka-therapeutics-nasdaqorka-stock-price-down-4-8-on-insider-selling.html ; https://tickeron.com/blogs/why-is-summit-therapeutics-inc-smmt-stock-up-8-49-today-66906/ ; https://www.benzinga.com/trading-ideas/movers/26/12/64264004/agility-robotics-stock-surges-to-fresh-highs-after-business-update ; https://www.tokenpost.com/news/business/78203
+
+### 14:19 ET hourly scan (Claude API, bot/scan.py)
+14:19 ET scan, Fri 2026-12-18. No new picks: all five slots are in use (free = 0) and $14.35 of room is left. None of the open picks is being closed, so no slot opens up.
+
+Open picks, all kept. Each one is checked against the price its wrong-if names:
+- SMMT $23.67 against a $14.00 line.
+- ARGX $1,133.29 against $1,073.00 (5.6% above it, the closest of the five).
+- AVAV $132.08 against $104.64.
+- ORKA $119.47 against $93.97.
+- NET $376.51 against $311.54.
+
+Searches found no news since the research run that reverses any story:
+- SMMT: the latest pages are the HARMONi-3 data and analyst write-ups.
+- ARGX: nothing new after the EMPASSION release.
+- AVAV: only follow-up pieces after the earnings report.
+- ORKA: the share sale is already in the journal, and pages say the Phase 3 timeline was moved earlier, not pushed out.
+- NET: coverage of the AI deal and the raised outlook, nothing negative.
+
+AVAV, SMMT, ORKA and NET are under their VWAP today. That is an intraday dip and not a reason to exit (rule 6).
+
+Candidates:
+- S (+6.55%), DRI (+6.53%) and KMX (+7.15%) are moving today. DRI is already on the watch list with a mixed quarter. S and KMX were not checked, because no slot can be filled either way.
+- MU (-7.6%) is not a rule 9 setup: it beat estimates and gave a cautious outlook, which is not a miss.
+
+All gaps are logged for reference only.
+- No new picks, no closes.
