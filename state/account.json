@@ -1,25 +1,25 @@
 {
-  "as_of": "2026-12-18T18:03:09.614022+00:00",
+  "as_of": "2026-12-21T14:36:08.082786+00:00",
   "mode": "live",
-  "equity": "68.7",
+  "equity": "69.82",
   "cash": "0.23",
   "core": {
     "symbol": "SPY",
-    "value": 31.29,
+    "value": 31.56,
     "leverage": true,
     "held": {
-      "SPY": 31.29,
+      "SPY": 31.56,
       "TQQQ": 0.0
     },
     "signals": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "trend": 0,
-      "vol": 0.4448,
+      "vol": 0.4431,
       "weight": 0.0,
       "dip_state": 0,
-      "index_close": 665.41,
+      "index_close": 676.72,
       "lev_target": 0.0,
-      "rest_target": 30.93,
+      "rest_target": 31.56,
       "halted": false
     }
   },
@@ -28,49 +28,49 @@
       "symbol": "ARGX",
       "qty": "0.006404667",
       "avg_entry_price": "1158.53",
-      "current_price": "1135.51",
-      "unrealized_pl": "-0.147436",
-      "unrealized_plpc": "-0.01987"
+      "current_price": "1134.88",
+      "unrealized_pl": "-0.151471",
+      "unrealized_plpc": "-0.02041"
     },
     {
       "symbol": "AVAV",
       "qty": "0.05187153",
       "avg_entry_price": "134.756",
-      "current_price": "132.1253",
-      "unrealized_pl": "-0.136459",
-      "unrealized_plpc": "-0.01952"
+      "current_price": "142.385",
+      "unrealized_pl": "0.395728",
+      "unrealized_plpc": "0.05661"
     },
     {
       "symbol": "NET",
       "qty": "0.01959566",
       "avg_entry_price": "334.768",
-      "current_price": "376.02",
-      "unrealized_pl": "0.80836",
-      "unrealized_plpc": "0.12323"
+      "current_price": "384.54",
+      "unrealized_pl": "0.975315",
+      "unrealized_plpc": "0.14868"
     },
     {
       "symbol": "ORKA",
       "qty": "0.057584052",
       "avg_entry_price": "116.178",
-      "current_price": "119.345",
-      "unrealized_pl": "0.182369",
-      "unrealized_plpc": "0.02726"
+      "current_price": "119.39",
+      "unrealized_pl": "0.18496",
+      "unrealized_plpc": "0.02765"
     },
     {
       "symbol": "SMMT",
       "qty": "0.37198427",
       "avg_entry_price": "18.818",
-      "current_price": "23.67",
-      "unrealized_pl": "1.804868",
-      "unrealized_plpc": "0.25784"
+      "current_price": "24.0433",
+      "unrealized_pl": "1.943729",
+      "unrealized_plpc": "0.27768"
     },
     {
       "symbol": "SPY",
       "qty": "0.04311147",
       "avg_entry_price": "720.709988",
-      "current_price": "725.9",
-      "unrealized_pl": "0.223749",
-      "unrealized_plpc": "0.0072"
+      "current_price": "732.13",
+      "unrealized_pl": "0.492334",
+      "unrealized_plpc": "0.01585"
     }
   ]
 }
