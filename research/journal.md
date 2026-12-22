@@ -3481,3 +3481,26 @@ Sources: research/scorecard.md ; research/benchmark.csv ; ledger/trades.csv ; le
 - Core watch: QQQ is set to open about 1% lower. A lower close today would be the first of the three the dip rule needs; the trend stays 0 unless QQQ closes back above its 200-day average.
 - Picks: none. Watch list: UNFI, AMD, NVDA, MU, AMRZ, PEPG, GLSI, MLYS, RBLX, FIVE.
 Sources: state/, ledger/, status run 51074250712 ; https://www.tipranks.com/news/stock-market-today-dec-22-futures-waver-as-house-advances-bill-to-curb-chinas-ai-chip-access ; https://finance.yahoo.com/markets/stocks/articles/stock-futures-mixed-four-day-105303681.html ; https://longbridge.com/en/news/309485701 ; https://en.oninvest.com/article/morning-in-new-york-stock-gains-in-doubt ; https://www.rttnews.com/3724973/morning-market-movers-vbio-dgnx-pepg-jdzg-see-big-swings.aspx ; https://blockonomi.com/pre-market-movers-nvidia-amd-and-broadcom-fall-as-chip-export-bill-passes/ ; https://biztoc.com/x/cd7738e3bc57cdc5 ; https://www.investing.com/news/insider-trading-news/oruka-therapeutics-general-counsel-sells-594152-in-common-stock-93CH-5099595 ; https://www.defenseworld.net/2026/12/22/oruka-therapeutics-nasdaqorka-svp-arjun-agarwal-sells-534-shares-of-stock.html (search-result headlines for the ORKA filings)
+
+### 10:20 ET refresh (buying run)
+- **Monday's official close: $69.42**, from shares times the closes in the 10:21 ET prices plus $0.23 cash: SMMT $22.54, ARGX $1,131.75, AVAV $143.27, ORKA $118.05, NET $397.56, SPY $731.55. That is +0.8% (+$0.54) on Friday's $68.88, and the scorecard row ($69.41) was right to a cent. The S&P figure at SPY's close is $70.64, not the row's $70.59 (an after-hours mark), so the true gap was **$1.22 behind**, 4 cents more than the row and last night's wrap-up said. Too small for a correction; tonight's wrap-up starts from $69.42.
+- **Wrong-ifs on Monday's closes: none.** ARGX closed 5.5% above $1,073.00; ORKA, NET, AVAV and SMMT closed 26% to 61% above their lines.
+- QQQ closed Monday at $677.99, above Friday's dividend-adjusted 676.72, so Monday was a higher close and the dip count stands at zero.
+- Live prices, 10:21 ET (IEX, cycle 51094229647, the first cycle since the open): SPY 728.70 (-0.4%), QQQ 669.18 (-1.3%), IWM -0.4%, SMH -5.1%, TLT -0.1%. Account $69.29, -0.2% on Monday's close. Cash $0.23.
+- The chip bill (S. 6088; Senate 12-20, House 331 to 0 on Monday) would ban export licences to China for the most powerful AI chips and restrict chip-making tools; the White House has not said whether the President will sign. AMD $469.58 (-7.0%), NVDA $135.97 (-3.9%), MU $773.05 (-3.4%); before the open Lam, Applied Materials, Coherent and Lumentum were down 7% to 9%. December consumer confidence was due at 10:00 ET (consensus 101.5); the figure was not on any page read.
+- Open picks, all kept: **SMMT** $22.66 (+0.5%; +$1.43 on the buy), **ARGX** $1,135.48 (+0.3%, 5.8% above its line; -$0.15), **AVAV** $142.80 (-0.3%; +$0.42), **ORKA** $119.67 (+1.4%; +$0.20), **NET** $389.29 (-2.1% with the Nasdaq, 25% above its line; +$1.07). No news that reverses a story.
+- Candidates, none bought (5 of 5 slots) and none that would qualify with a slot free:
+  - **FLO** +11% before the open: Hestia Capital, a 7.2% holder, published a letter asking for new directors. Activism, no change in estimates.
+  - **EOSE** +8.8% before the open: sold federal production tax credits for $150M to $165M. Cash in, not a guidance change.
+  - **MP** +8.9% early: sympathy with rare-earth names on the bill, no company news.
+  - **AMRZ** $45.31 (+4.6%): Elliott's stake; under 6%.
+  - **PEPG** $4.95 (+13%, 6% under its open): no news found.
+  - The chip names are down on legislation, not on an earnings or guidance miss: the experiment lane (rule 9) does not apply.
+- References due today (set Tue 12-08; SPY about +0.6% since on price):
+  - **AMD** $469.58, **+11.4%** on the $421.50 it was sold at, after today's -7.0%; it closed Monday at $504.92, +19.8% in nine sessions. The sale was an exit on price with the story intact (the wrong-if was "the day's whole move given back"), and on this horizon it was wrong. One case. The exits on price so far: FIVE -6% since its sale (right), NVDA about level (neither), AMD +11% (wrong).
+  - **UNFI** $54.05, -3.3% on the 14:21 reference ($55.91) and level with the 10:20 price that day. Passed as an earnings beat with guidance only repeated: the pass has cost nothing.
+  - Second looks 01-07.
+- Other references at 10:21: MU $773.05 (-2.9% on $796.45), RBLX $77.89, FIVE $180.50, MLYS $13.57 (-1.0%, no follow-through on day 1 after the approval).
+- Core watch: QQQ -1.3%. A lower close today would be the first of the three the dip rule needs.
+- Picks file: no picks, no closes. Watch list: UNFI, AMD, NVDA, MU, AMRZ, PEPG, FLO, EOSE, MLYS, RBLX.
+Sources: state/market.json (10:21 ET) ; state/account.json ; state/core.json ; run 51094229647 ; https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026 ; https://unusualwhales.com/news/premarket-brief-stocks-futures-chip-rally-pauses-paychex-2026-12-22 ; https://admiralmarkets.com/analytics/traders-blog/why-is-the-stock-market-down-today-22-december-2026 ; https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html

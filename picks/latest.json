@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T13:53:18Z",
+  "generated_at": "2026-12-22T15:24:17Z",
   "expires_at": "2026-12-22T20:30:00Z",
   "picks": [],
   "close": [],
@@ -11,9 +11,9 @@
     "MU",
     "AMRZ",
     "PEPG",
-    "GLSI",
+    "FLO",
+    "EOSE",
     "MLYS",
-    "RBLX",
-    "FIVE"
+    "RBLX"
   ]
 }
