@@ -1,153 +1,153 @@
 {
-  "as_of": "2026-12-22T17:51:41.220614+00:00",
-  "as_of_et": "2026-12-22 12:51 ET",
+  "as_of": "2026-12-22T19:52:48.451403+00:00",
+  "as_of_et": "2026-12-22 14:52 ET",
   "note": "IEX feed. pct vs previous close and vs today's open; vwap_side = last vs today's VWAP.",
   "symbols": {
     "SPY": {
-      "last": 726.16,
-      "pct_vs_prev_close": -0.74,
-      "pct_vs_open": -0.37,
-      "vwap": 726.856467,
-      "vwap_side": "below"
+      "last": 727.33,
+      "pct_vs_prev_close": -0.58,
+      "pct_vs_open": -0.21,
+      "vwap": 727.012367,
+      "vwap_side": "above"
     },
     "QQQ": {
-      "last": 665.41,
-      "pct_vs_prev_close": -1.85,
-      "pct_vs_open": -0.72,
-      "vwap": 666.842322,
-      "vwap_side": "below"
+      "last": 667.6,
+      "pct_vs_prev_close": -1.53,
+      "pct_vs_open": -0.39,
+      "vwap": 666.932623,
+      "vwap_side": "above"
     },
     "IWM": {
-      "last": 265.245,
-      "pct_vs_prev_close": -0.88,
-      "pct_vs_open": -0.64,
-      "vwap": 265.854417,
+      "last": 265.565,
+      "pct_vs_prev_close": -0.76,
+      "pct_vs_open": -0.52,
+      "vwap": 265.810023,
       "vwap_side": "below"
     },
     "SMH": {
-      "last": 439.71,
-      "pct_vs_prev_close": -5.6,
-      "pct_vs_open": -1.12,
-      "vwap": 440.858369,
-      "vwap_side": "below"
-    },
-    "TLT": {
-      "last": 79.96,
-      "pct_vs_prev_close": -0.03,
-      "pct_vs_open": 0.01,
-      "vwap": 79.92805,
+      "last": 443.41,
+      "pct_vs_prev_close": -4.81,
+      "pct_vs_open": -0.29,
+      "vwap": 441.431116,
       "vwap_side": "above"
     },
+    "TLT": {
+      "last": 79.87,
+      "pct_vs_prev_close": -0.14,
+      "pct_vs_open": -0.11,
+      "vwap": 79.92872,
+      "vwap_side": "below"
+    },
     "VIXY": {
-      "last": 18.435,
-      "pct_vs_prev_close": 1.74,
-      "pct_vs_open": 0.41,
-      "vwap": 18.458394,
+      "last": 18.365,
+      "pct_vs_prev_close": 1.35,
+      "pct_vs_open": 0.03,
+      "vwap": 18.437201,
       "vwap_side": "below"
     },
     "SMMT": {
-      "last": 22.445,
-      "pct_vs_prev_close": -0.42,
-      "pct_vs_open": 0.16,
-      "vwap": 22.488518,
-      "vwap_side": "below"
+      "last": 22.665,
+      "pct_vs_prev_close": 0.55,
+      "pct_vs_open": 1.14,
+      "vwap": 22.524338,
+      "vwap_side": "above"
     },
     "ARGX": {
-      "last": 1137.69,
-      "pct_vs_prev_close": 0.53,
-      "pct_vs_open": 0.34,
-      "vwap": 1136.102553,
+      "last": 1140.91,
+      "pct_vs_prev_close": 0.81,
+      "pct_vs_open": 0.62,
+      "vwap": 1138.42494,
       "vwap_side": "above"
     },
     "AVAV": {
-      "last": 139.55,
-      "pct_vs_prev_close": -2.6,
-      "pct_vs_open": -2.14,
-      "vwap": 140.535576,
-      "vwap_side": "below"
+      "last": 140.425,
+      "pct_vs_prev_close": -1.99,
+      "pct_vs_open": -1.52,
+      "vwap": 140.339818,
+      "vwap_side": "above"
     },
     "ORKA": {
-      "last": 119.14,
-      "pct_vs_prev_close": 0.92,
-      "pct_vs_open": 0.64,
-      "vwap": 118.976213,
+      "last": 120.195,
+      "pct_vs_prev_close": 1.82,
+      "pct_vs_open": 1.53,
+      "vwap": 119.318819,
       "vwap_side": "above"
     },
     "NET": {
-      "last": 385.06,
-      "pct_vs_prev_close": -3.14,
-      "pct_vs_open": -0.89,
-      "vwap": 387.078065,
+      "last": 386.54,
+      "pct_vs_prev_close": -2.77,
+      "pct_vs_open": -0.51,
+      "vwap": 386.93266,
       "vwap_side": "below"
     },
     "UNFI": {
-      "last": 54.05,
-      "pct_vs_prev_close": -3.15,
-      "pct_vs_open": -0.02,
-      "vwap": 53.932544,
-      "vwap_side": "above"
-    },
-    "AMD": {
-      "last": 467.42,
-      "pct_vs_prev_close": -7.43,
-      "pct_vs_open": -2.4,
-      "vwap": 468.711612,
+      "last": 53.435,
+      "pct_vs_prev_close": -4.26,
+      "pct_vs_open": -1.16,
+      "vwap": 53.912112,
       "vwap_side": "below"
     },
+    "AMD": {
+      "last": 471.16,
+      "pct_vs_prev_close": -6.68,
+      "pct_vs_open": -1.62,
+      "vwap": 469.010528,
+      "vwap_side": "above"
+    },
     "NVDA": {
-      "last": 134.64,
-      "pct_vs_prev_close": -4.81,
-      "pct_vs_open": -0.21,
-      "vwap": 135.214835,
+      "last": 135.185,
+      "pct_vs_prev_close": -4.43,
+      "pct_vs_open": 0.19,
+      "vwap": 135.204843,
       "vwap_side": "below"
     },
     "MU": {
-      "last": 769.23,
-      "pct_vs_prev_close": -3.84,
-      "pct_vs_open": 1.45,
-      "vwap": 764.4144,
+      "last": 768.69,
+      "pct_vs_prev_close": -3.91,
+      "pct_vs_open": 1.37,
+      "vwap": 765.347359,
       "vwap_side": "above"
     },
     "AMRZ": {
-      "last": 45.165,
-      "pct_vs_prev_close": 4.23,
-      "pct_vs_open": -0.59,
-      "vwap": 45.192968,
+      "last": 45.125,
+      "pct_vs_prev_close": 4.14,
+      "pct_vs_open": -0.68,
+      "vwap": 45.193422,
       "vwap_side": "below"
     },
     "PEPG": {
-      "last": 5.01,
-      "pct_vs_prev_close": 14.51,
-      "pct_vs_open": -4.93,
-      "vwap": 4.965178,
-      "vwap_side": "above"
+      "last": 4.925,
+      "pct_vs_prev_close": 12.57,
+      "pct_vs_open": -6.55,
+      "vwap": 4.971207,
+      "vwap_side": "below"
     },
     "FLO": {
-      "last": 5.345,
-      "pct_vs_prev_close": 17.21,
-      "pct_vs_open": 7.33,
-      "vwap": 5.263767,
-      "vwap_side": "above"
+      "last": 5.245,
+      "pct_vs_prev_close": 15.02,
+      "pct_vs_open": 5.32,
+      "vwap": 5.274511,
+      "vwap_side": "below"
     },
     "EOSE": {
-      "last": 1.345,
-      "pct_vs_prev_close": -4.27,
-      "pct_vs_open": -9.73,
-      "vwap": 1.407976,
+      "last": 1.34,
+      "pct_vs_prev_close": -4.63,
+      "pct_vs_open": -10.07,
+      "vwap": 1.39601,
       "vwap_side": "below"
     },
     "MLYS": {
-      "last": 12.96,
-      "pct_vs_prev_close": -5.47,
-      "pct_vs_open": -3.5,
-      "vwap": 13.354229,
+      "last": 13.16,
+      "pct_vs_prev_close": -4.01,
+      "pct_vs_open": -2.01,
+      "vwap": 13.290645,
       "vwap_side": "below"
     },
     "RBLX": {
-      "last": 75.06,
-      "pct_vs_prev_close": -3.82,
-      "pct_vs_open": -3.01,
-      "vwap": 76.717485,
+      "last": 75.285,
+      "pct_vs_prev_close": -3.53,
+      "pct_vs_open": -2.72,
+      "vwap": 76.360428,
       "vwap_side": "below"
     }
   }
