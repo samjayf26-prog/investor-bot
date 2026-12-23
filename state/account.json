@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-23T17:51:51.995276+00:00",
+  "as_of": "2026-12-23T18:21:20.715380+00:00",
   "mode": "live",
-  "equity": "69.17",
+  "equity": "69.2",
   "cash": "0.23",
   "core": {
     "symbol": "SPY",
@@ -28,49 +28,49 @@
       "symbol": "ARGX",
       "qty": "0.006404667",
       "avg_entry_price": "1158.53",
-      "current_price": "1155.87",
-      "unrealized_pl": "-0.017037",
-      "unrealized_plpc": "-0.0023"
+      "current_price": "1156.76",
+      "unrealized_pl": "-0.011336",
+      "unrealized_plpc": "-0.00153"
     },
     {
       "symbol": "AVAV",
       "qty": "0.05187153",
       "avg_entry_price": "134.756",
-      "current_price": "138.51",
-      "unrealized_pl": "0.194726",
-      "unrealized_plpc": "0.02786"
+      "current_price": "138.46",
+      "unrealized_pl": "0.192132",
+      "unrealized_plpc": "0.02749"
     },
     {
       "symbol": "NET",
       "qty": "0.01959566",
       "avg_entry_price": "334.768",
-      "current_price": "393.82",
-      "unrealized_pl": "1.157163",
-      "unrealized_plpc": "0.1764"
+      "current_price": "394.47",
+      "unrealized_pl": "1.1699",
+      "unrealized_plpc": "0.17834"
     },
     {
       "symbol": "ORKA",
       "qty": "0.057584052",
       "avg_entry_price": "116.178",
-      "current_price": "118.455",
-      "unrealized_pl": "0.131119",
-      "unrealized_plpc": "0.0196"
+      "current_price": "118.67",
+      "unrealized_pl": "0.143499",
+      "unrealized_plpc": "0.02145"
     },
     {
       "symbol": "SMMT",
       "qty": "0.37198427",
       "avg_entry_price": "18.818",
-      "current_price": "22.22",
-      "unrealized_pl": "1.26549",
-      "unrealized_plpc": "0.18078"
+      "current_price": "22.21",
+      "unrealized_pl": "1.261771",
+      "unrealized_plpc": "0.18025"
     },
     {
       "symbol": "SPY",
       "qty": "0.04311147",
       "avg_entry_price": "720.709988",
-      "current_price": "731.71",
-      "unrealized_pl": "0.474227",
-      "unrealized_plpc": "0.01526"
+      "current_price": "731.92",
+      "unrealized_pl": "0.48328",
+      "unrealized_plpc": "0.01555"
     }
   ]
 }
