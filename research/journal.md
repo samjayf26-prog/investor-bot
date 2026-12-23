@@ -3600,3 +3600,25 @@ News searches turned up nothing that reverses any story:
 
 Today's intraday weakness is not a reason to close any of them (rule 6). That covers SMMT -1.8%, ORKA -1.1% and AVAV -1.0%, each below VWAP, with IWM -0.4% and SMH -0.5%. No closes.
 - No new picks, no closes.
+
+### 11:51 ET hourly scan (Claude API, bot/scan.py)
+11:51 ET scan, 27 minutes after the 15:24 UTC (10:24 ET) research run. No new picks and no closes.
+
+No new picks: all 5 of 5 slots are full (slots.free 0, room_for_new_picks_usd $14.40), and nothing is being closed, so rule 7 allows no new pick. MP is now +8.0% ($44.13, above its open and VWAP). The research run called its move a rare-earth industry report, not a company event, and today's Benzinga trending list gives no company catalyst. It would not qualify even if a slot were free. No other name on the watch list is up 6%.
+
+Open positions: no stated wrong-if has been hit on today's price.
+- SMMT: $22.39 vs its $14.00 line.
+- ARGX: $1,148.23 vs $1,073.00.
+- AVAV: $139.07 vs $104.64.
+- ORKA: $119.03 vs $93.97.
+- NET: $392.94 vs $311.54.
+
+The news searches found nothing that reverses any of the five stories:
+- SMMT: the latest item is still the 11-30 HARMONi-3 result (STAT, BioSpace).
+- ARGX: only the NeurologyLive 2026 year-in-review of Phase 3 readouts.
+- AVAV: no new company release.
+- ORKA: the latest items are the 12-14 week-52 EVERLAST-A data and the closing of the upsized $920M offering on 12-17. The offering adds shares, but it does not reverse the trial story.
+- NET: today's sixth annual impact report (Business Wire) and a Yahoo item on attention to the stock, both routine.
+
+Today's small intraday dips below VWAP in SMMT, ORKA, AVAV and ARGX are not reasons to close (rule 6).
+- No new picks, no closes.
