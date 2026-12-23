@@ -3580,3 +3580,23 @@ Sources: state/, ledger/, status run 51348376637 ; https://www.tipranks.com/news
 - Core: dip count one. QQQ is 669.85 against Tuesday's $669.19, level with it; the 15:40 run reads the window.
 - Picks file: no picks, no closes. Watch list: SFIX, AVGO (references due Thursday), NAVN, CHWY, SNPS, MU, AMD, NVDA, MP, DKS.
 Sources: state/market.json (10:20 ET) ; https://www.investing.com/news/stock-market-news/wall-st-opens-subdued-after-inflation-data-ai-worries-linger-5102520 ; https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html ; https://finance.yahoo.com/video/core-pce-inflation-rises-34-in-november-biggest-increase-since-2023-141743696.html ; https://qz.com/treasury-yields-pce-inflation-hotter-expected-122326 ; https://stocknews.ai/market-movers ; https://hdfcsky.com/news/sifco-surges-46-84percent-on-230m-takeover-sable-jumps-38-39percent-on-financing-widepoint-gains-23-43percent-dec-23-2026
+
+### 10:50 ET hourly scan (Claude API, bot/scan.py)
+10:50 ET scan, 26 minutes after the 10:24 ET research run. New picks: none. All 5 of 5 slots are full (slots.free 0), so rule 7 allows no new pick unless an open position closes. Room for new picks is $14.41. I closed nothing, so no slot opened up. The watch-list names in STATE are not candidates either. MP is +4.2%, below 6%, and has slipped under its open and VWAP. AVGO is +1.7%. Nothing else is up 6%.
+
+Open positions: no stated wrong-if has been hit on today's price.
+- SMMT: $22.37 vs its $14.00 line.
+- ARGX: $1,146.76 vs $1,073.00.
+- AVAV: $138.16 vs $104.64.
+- ORKA: $119.18 vs $93.97.
+- NET: $388.52 vs $311.54.
+
+News searches turned up nothing that reverses any story:
+- SMMT: the latest item is still the 11-30 HARMONi-3 result (STAT).
+- ARGX: only a year-in-review article listing Phase 3 readouts (NeurologyLive).
+- AVAV: no new company release.
+- ORKA: the latest items are the 12-14 week-52 data and the $800M offering priced at $100 on about 12-17. That offering does not reverse the trial story.
+- NET: only routine items, a sixth annual impact report and a threat-research post on AI-powered attacks against staging and test sites.
+
+Today's intraday weakness is not a reason to close any of them (rule 6). That covers SMMT -1.8%, ORKA -1.1% and AVAV -1.0%, each below VWAP, with IWM -0.4% and SMH -0.5%. No closes.
+- No new picks, no closes.
