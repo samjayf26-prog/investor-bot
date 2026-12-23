@@ -3670,3 +3670,23 @@ Sources: https://www.statnews.com/2026/11/30/summit-therapeutics-drug-l
 - Core: QQQ 674.32 is 0.8% above Tuesday's $669.19. A higher close today ends the dip count at one; the 15:40 run reads the window.
 - Picks file: no picks, close list empty. Watch list: SFIX, AVGO, NAVN, CHWY, SNPS, MU, NVDA, MP, MDXG, SA.
 Sources: state/market.json (14:20 ET) ; https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026 ; https://247wallst.com/investing/2026/12/23/trump-says-the-china-chip-bill-could-send-chip-stocks-down-very-substantially/ ; https://rapunzl.com/blog/market-briefing-2026-12-23
+
+### 14:50 ET hourly scan (Claude API, bot/scan.py)
+14:50 ET scan, about 27 minutes after the 19:23Z research run. I'm proposing no new picks because all 5 of 5 slots are full (free = 0). There is $14.47 of room, but no slot to use it, and nothing qualifies for a close that would free one. MDXG (+24.9%), SA (+11.6%) and MP (+11.0%) all broke before the last research run and were already logged there. MP's move is sector news about rare earths, not company news. MDXG and SA still have only one source each, so none of them is a new, confirmed catalyst for this scan.
+
+Open positions checked against their wrong-ifs at the current price; none has been hit:
+- SMMT 22.44 (line $14.00)
+- ARGX 1158.85 (line $1073.00)
+- AVAV 137.84 (line $104.64)
+- ORKA 120.44 (line $93.97)
+- NET 393.91 (line $311.54)
+
+No news reverses any story:
+- SMMT: the latest items are still the 11-30 HARMONi-3 coverage (STAT) and the company's press-release page.
+- ARGX: only a positive item, a Chardan Buy initiation with a $1,285 target (Investing.com, 2 days ago).
+- AVAV: no new company release found.
+- ORKA: nothing newer than the 12-14 EVERLAST-A coverage and the routine CEO sale to cover taxes.
+- NET: only today's sixth annual impact report (Business Wire), an autonomous WAF beta story (TheNextWeb) and a Yahoo item on attention to the stock, all routine.
+
+AVAV and SFIX trading below VWAP are intraday moves and are not exits (rule 6). No closes.
+- No new picks, no closes.
