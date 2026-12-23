@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-23T19:23:36.937237+00:00",
+  "as_of": "2026-12-23T19:23:56.148924+00:00",
   "as_of_et": "2026-12-23 14:23 ET",
   "note": "IEX feed. pct vs previous close and vs today's open; vwap_side = last vs today's VWAP.",
   "symbols": {
     "SPY": {
-      "last": 732.43,
+      "last": 732.42,
       "pct_vs_prev_close": 0.52,
       "pct_vs_open": 0.54,
       "vwap": 730.389137,
@@ -18,8 +18,8 @@
       "vwap_side": "above"
     },
     "IWM": {
-      "last": 266.375,
-      "pct_vs_prev_close": 0.3,
+      "last": 266.365,
+      "pct_vs_prev_close": 0.29,
       "pct_vs_open": 0.2,
       "vwap": 265.636808,
       "vwap_side": "above"
@@ -88,9 +88,9 @@
       "vwap_side": "below"
     },
     "AVGO": {
-      "last": 395.73,
-      "pct_vs_prev_close": 1.72,
-      "pct_vs_open": 2.88,
+      "last": 395.64,
+      "pct_vs_prev_close": 1.7,
+      "pct_vs_open": 2.86,
       "vwap": 394.984308,
       "vwap_side": "above"
     },
@@ -102,44 +102,44 @@
       "vwap_side": "above"
     },
     "CHWY": {
-      "last": 26.885,
-      "pct_vs_prev_close": -1.09,
-      "pct_vs_open": -1.48,
+      "last": 26.875,
+      "pct_vs_prev_close": -1.12,
+      "pct_vs_open": -1.52,
       "vwap": 27.150333,
       "vwap_side": "below"
     },
     "SNPS": {
-      "last": 417.28,
-      "pct_vs_prev_close": -1.14,
-      "pct_vs_open": -0.64,
+      "last": 417.16,
+      "pct_vs_prev_close": -1.17,
+      "pct_vs_open": -0.67,
       "vwap": 419.795189,
       "vwap_side": "below"
     },
     "MU": {
-      "last": 768.72,
-      "pct_vs_prev_close": -0.67,
-      "pct_vs_open": 0.99,
+      "last": 768.54,
+      "pct_vs_prev_close": -0.69,
+      "pct_vs_open": 0.97,
       "vwap": 764.970898,
       "vwap_side": "above"
     },
     "NVDA": {
-      "last": 138.585,
-      "pct_vs_prev_close": 2.72,
-      "pct_vs_open": 3.49,
+      "last": 138.605,
+      "pct_vs_prev_close": 2.74,
+      "pct_vs_open": 3.51,
       "vwap": 136.637017,
       "vwap_side": "above"
     },
     "MP": {
-      "last": 45.05,
-      "pct_vs_prev_close": 10.31,
-      "pct_vs_open": 4.79,
+      "last": 45.1,
+      "pct_vs_prev_close": 10.43,
+      "pct_vs_open": 4.91,
       "vwap": 44.05231,
       "vwap_side": "above"
     },
     "MDXG": {
-      "last": 3.625,
-      "pct_vs_prev_close": 23.72,
-      "pct_vs_open": 11.03,
+      "last": 3.635,
+      "pct_vs_prev_close": 24.06,
+      "pct_vs_open": 11.33,
       "vwap": 3.583146,
       "vwap_side": "above"
     },
