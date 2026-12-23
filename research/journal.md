@@ -3650,3 +3650,23 @@ Today's small dips below VWAP in SMMT (-2.5%), ORKA (-1.4%) and AVAV (-0.7%) are
 
 Sources: https://www.statnews.com/2026/11/30/summit-therapeutics-drug-l
 - No new picks, no closes.
+
+### 14:20 ET refresh (closes and carries)
+- Live prices, 14:20 ET (IEX, cycle 51417506115): SPY 732.44 (+0.52%), QQQ 674.32 (+0.77%), IWM +0.29%, SMH +0.53%; all above VWAP. Account $69.41 (+0.2% on Tuesday's $69.24). Cash $0.23. The morning's dip turned after midday: SPY and QQQ passed their morning highs at 12:43 ET, led by Nvidia (+2.8%), as traders wait to see whether the President vetoes the chip bill (not signed, not vetoed, no date set; one outlet's count puts the ten-day limit at 01-02).
+- The 8:30 data in full (one live page, citing CNBC): PCE 3.8% on the year against 3.7% expected; core 3.4% against 3.3%, +0.2% on the month; third-quarter GDP unrevised at 4.3%; durable goods -1.6%; new home sales 562,000 against about 650,000 expected. Hot inflation and soft orders and housing, and the market rose anyway.
+- Open picks against their wrong-ifs at the 14:20 price, none hit, no closes:
+  - **SMMT** 22.56 (-1.0% today; +19.9% from the fill, +$1.39; line $14.00). Time exit about 12-28.
+  - **ARGX** 1,159.08 (+1.3%; level with the fill; line $1,073.00, 8.0% below).
+  - **AVAV** 137.91 (-1.1%; +2.3%, +$0.16; line $104.64).
+  - **ORKA** 120.10 (-0.3%; +3.4%, +$0.23; line $93.97).
+  - **NET** 394.29 (+1.4%; +17.8%, +$1.17; line $311.54).
+  - No company news on any of the five in this run's reads or in the four scans since 10:20 (10:50, 11:51, 12:51, 13:51: all "no new picks, no closes"; nothing sold).
+- Room: picks $37.61, 54% of the account; room about $14.45; 5 of 5 slots.
+- New picks: none. A 14:20 pick has to be one to hold for weeks and there is no slot for it.
+  - Two regulator's decisions today, logged for the paper list, not bought for lack of a slot: **MDXG** +16.8% at 13:01 ET (the FTC ended the waiting period on its purchase of Sanara MedTech, the last condition; the release is dated 12-22) and **SA** +12.4% (British Columbia again found the KSM mine substantially started, which keeps its environmental certificate). One live page for each, no second outlet read and no price saved yet; both go on the watch list so the 15:40 run saves a reference price. MDXG is the buyer in its deal, and a buyer jumping 17% on a clearance is unusual; it would have needed a second read before any buy.
+  - Rare earths: **MP** 45.08 (+10.4%), CRML +39%, USAR +23% on the reported Chinese export limits (Reuters says China has not decided). Sector news, no company event.
+  - **ANT** +10% with no reason given. **HUBG** -17% (its auditor declined reappointment). Neither is a trade.
+- Watch list a few hours on: NVDA 138.62 (+2.8%), AVGO 395.78 (+1.7%; reference $331.00 due Thursday), SFIX 3.68 (-2.8%; reference $3.11 due Thursday), MU 768.68, NAVN 32.43, CHWY 26.92, SNPS 417.48, DKS 126.90.
+- Core: QQQ 674.32 is 0.8% above Tuesday's $669.19. A higher close today ends the dip count at one; the 15:40 run reads the window.
+- Picks file: no picks, close list empty. Watch list: SFIX, AVGO, NAVN, CHWY, SNPS, MU, NVDA, MP, MDXG, SA.
+Sources: state/market.json (14:20 ET) ; https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026 ; https://247wallst.com/investing/2026/12/23/trump-says-the-china-chip-bill-could-send-chip-stocks-down-very-substantially/ ; https://rapunzl.com/blog/market-briefing-2026-12-23
