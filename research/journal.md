@@ -3626,3 +3626,27 @@ Today's small intraday dips below VWAP in SMMT, ORKA, AVAV and ARGX are not reas
 ### 12:51 ET hourly scan (Claude API, bot/scan.py)
 12:51 ET scan, 3h27m after the 15:24 UTC (10:24 ET) research run. No new picks and no closes. No new picks: all 5 of 5 slots are full (slots.free 0, room_for_new_picks_usd $14.46) and nothing is being closed, so rule 7 allows no new pick. MP is now +9.4% ($44.67, above its open and VWAP), but earlier runs traced the move to a rare-earth industry report, not a company event, and today's search found no company release. It would not qualify even with a free slot. No other watch-list name is up 6% (AVGO +1.6%, NVDA +0.8%, the rest flat or down). Open positions: no stated wrong-if has been hit on today's price. SMMT is $22.15 vs its $14.00 line, ARGX $1,152.42 vs $1,073.00, AVAV $137.08 vs $104.64, ORKA $119.44 vs $93.97 and NET $392.75 vs $311.54. The news searches found nothing that reverses any of the five stories. SMMT: the latest items are still the 11-30 HARMONi-3 result (STAT) and the company press-release page. ARGX: only the 12-02 EMPASSION coverage (STAT, BioPharma Dive). AVAV: no new company release. ORKA: nothing newer than the 12-14 data and the offering. NET: only today's sixth annual impact report (Business Wire, company IR) and a Yahoo item on attention to the stock, both routine. Today's small dips below VWAP in SMMT (-2.8%), AVAV (-1.7%) and ORKA (-0.8%) are not reasons to close (rule 6). Sources: https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/ ; https://www.biopharmadive.com/news/argenx-empasiprubart-multifocal-motor-n
 - No new picks, no closes.
+
+### 13:51 ET hourly scan (Claude API, bot/scan.py)
+13:51 ET hourly scan, 3h27m after the 15:24 UTC (10:24 ET) research run. No new picks and no closes.
+
+No new picks: all 5 of 5 slots are full (slots.free 0, room_for_new_picks_usd $14.48) and nothing is being closed, so rule 7 allows no new pick. MP is now +10.6% ($45.16, above its open and VWAP). Earlier runs traced the move to a rare-earth industry report, not a company event, and today's search found no company release or confirmed estimate change. It would not qualify even with a free slot. No other watch-list name is up 6% (NVDA +2.8%, AVGO +1.7%, the rest smaller or down).
+
+Open positions: no stated wrong-if has been hit on today's price.
+- SMMT: $22.22 vs its $14.00 line.
+- ARGX: $1,155.61 vs $1,073.00.
+- AVAV: $138.52 vs $104.64.
+- ORKA: $118.79 vs $93.97.
+- NET: $394.32 vs $311.54.
+
+The news searches found nothing that reverses any of the five stories:
+- SMMT: the latest items are still the 11-30 HARMONi-3 result (STAT) and the company press-release page.
+- ARGX: no new company release.
+- AVAV: no new company release.
+- ORKA: nothing newer than the 12-14 EVERLAST-A coverage (BioPharma Dive) and a routine CEO sale of shares to cover taxes (Investing.com, 6 days ago).
+- NET: only today's sixth annual impact report (Business Wire) and a Yahoo item on attention to the stock, both routine.
+
+Today's small dips below VWAP in SMMT (-2.5%), ORKA (-1.4%) and AVAV (-0.7%) are not reasons to close (rule 6).
+
+Sources: https://www.statnews.com/2026/11/30/summit-therapeutics-drug-l
+- No new picks, no closes.

@@ -228,3 +228,6 @@ Open picks, all kept. Each one is checked against the price its wrong-if names:
 
 No new picks: all 5 of 5 slots are full (slots.free 0, room_for_new_picks_usd $14.40), and nothing is being closed, so rule 7 allows no new pick. MP is now +8.0% ($44.13, above its open and VWAP). The",req_011CiK18pghzf7EHdJHjEXim
 2026-12-23T17:51:08.106081+00:00,scan,,,claude-opus-5-5,43709,0,0,1299,0.270816,"0 picks, 0 closes",,7,"12:51 ET scan, 3h27m after the 15:24 UTC (10:24 ET) research run. No new picks and no closes. No new picks: all 5 of 5 slots are full (slots.free 0, room_for_new_picks_usd $14.46) and nothing is being closed, so rule 7 allows no new pick. MP is now +9.4% ($44.67, above its open and VWAP), but earlie",req_011CiK5hdbqnZsetfy2sLAzX
+2026-12-23T18:51:11.152941+00:00,scan,,,claude-opus-5-5,43560,0,0,1218,0.268600,"0 picks, 0 closes",,7,"13:51 ET hourly scan, 3h27m after the 15:24 UTC (10:24 ET) research run. No new picks and no closes.
+
+No new picks: all 5 of 5 slots are full (slots.free 0, room_for_new_picks_usd $14.48) and nothing is being closed, so rule 7 allows no new pick. MP is now +10.6% ($45.16, above its open and VWAP). E",req_011CiKAHDzCESUX8oycMRKBW
