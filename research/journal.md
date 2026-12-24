@@ -3767,3 +3767,7 @@ Company news since entry: none that reverses any story.
 
 No closes. Prices will be checked against the wrong-if lines again at the 12:40 ET run before the close.
 - No new picks, no closes.
+
+### 11:51 ET hourly scan (Claude API, bot/scan.py)
+11:51 ET scan on 2026-12-24, a half-day session that closes at 13:00 ET. New picks: none. All 5 slots are full (slots.free = 0) and only $14.67 of room is left, so the rulebook bars a new pick unless an open one is closed, and none qualifies. The searches found no new rule-2 catalyst since the 15:22 UTC research run anyway: today's results are holiday market wraps and lists of gainers with no fresh estimate change. Open picks checked against current prices, and no wrong-if line has been hit or is close: SMMT 22.79 (line $14.00), ARGX 1,160.96 ($1,073.00), AVAV 134.82 ($104.64; down 2.0% today with no news, an intraday move and not a reason to close), ORKA 121.34 ($93.97), NET 396.44 ($311.54). Company news since entry: nothing reverses any story. SMMT's latest items are still the 11-30 HARMONi-3 result (STAT, BioSpace). ORKA's are the 12-14 week-52 data, the closing of its upsized $920M offering on 12-17 (raising money after good data, not a reversal) and a routine sale of 534 shares by an SVP. Nothing new turned up for ARGX, AVAV or NET today. No closes. The 12:40 ET run checks the wrong-if lines against the last prices before the close.
+- No new picks, no closes.
