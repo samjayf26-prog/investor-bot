@@ -3744,7 +3744,7 @@ Sources: state/, ledger/, status run 51598462695 ; https://finance.yahoo.com/mar
 - References set 12-10 and 12-11, nine trading days on (SPY about +5% to +6% over the same days):
   - **SFIX** 3.68 against $3.11 (12-11, 10:21 ET): **+18.3%**. Passed because the year's outlook was "reaffirmed", not raised, and the price had already run.
   - **AVGO** 399.26 against $331.00 (12-10) and $350.80 (its close on the gap day, 12-11): **+20.6%** and +13.8%.
-  - Both were passes on judgment, not for lack of room, and both are 8 to 15 points ahead of SPY. Two cases. With FIVE and RBLX that makes four judgment passes this month that ran on; the common thread is that I asked for a raised full-year guide when the quarter's numbers and the next quarter's guide were already well above consensus. An observation for the 01-11 second look, not a rule.
+  - Both were passes on judgment, not for lack of room, and both are 8 to 15 points ahead of SPY. The reasons differed: SFIX had no raised outlook, and AVGO was only +3.3% at the 10:20 run after a beat and a raised outlook the night before, under the 6% line, and went on to close +8.7%. Two cases, with RBLX (passed as an opinion upgrade) a third this month. An observation for the 01-11 second look, not a rule.
 - Wednesday's two passed names a day on: **MDXG** 3.33 (-6.3% from $3.55), **SA** 24.73 (level with $24.74). MP 39.37 (-1.8%; it has given back all of Wednesday's jump).
 - Core: QQQ 682.11, above Wednesday's $677.23 and still under the 200-day average on the bot's last read (trend 0). Dip count zero.
 - Picks file: no picks, no closes. Watch list unchanged: SFIX, AVGO, NAVN, CHWY, SNPS, MU, NVDA, MP, MDXG, SA. The file expires at 13:00 ET.
