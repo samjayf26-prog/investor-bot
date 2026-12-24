@@ -3749,3 +3749,21 @@ Sources: state/, ledger/, status run 51598462695 ; https://finance.yahoo.com/mar
 - Core: QQQ 682.11, above Wednesday's $677.23 and still under the 200-day average on the bot's last read (trend 0). Dip count zero.
 - Picks file: no picks, no closes. Watch list unchanged: SFIX, AVGO, NAVN, CHWY, SNPS, MU, NVDA, MP, MDXG, SA. The file expires at 13:00 ET.
 Sources: state/market.json (10:20 ET) ; https://news.jkn.co.kr/editions/english/post/1194177 ; https://investinglive.com/technical-analysis/na-morning-kickstart-stocks-rise-and-the-usd-slips-as-traders-head-into-christmas/
+
+### 10:51 ET hourly scan (Claude API, bot/scan.py)
+10:51 ET scan on 2026-12-24, a half-day session that closes at 13:00 ET. New picks: none. All 5 slots are in use (slots.free = 0), so the rulebook bars any new pick unless an open one is closed, and none qualifies for closing. The searches turned up no new rule-2 catalyst anyway: today's news is holiday-session market wraps and Cloudflare's report of a jump in requests to respond to cyberattacks, which does not change any estimate. Room left for new picks is $14.64.
+
+Open picks checked against today's prices. No wrong-if line has been hit and none is close:
+- SMMT: 22.80 against its $14.00 line.
+- ARGX: 1,158.07 against $1,073.00.
+- AVAV: 135.46 against $104.64. It is down 1.6% today, an intraday move with no news behind it, so it is not a reason to close.
+- ORKA: 122.14 against $93.97.
+- NET: 398.84 against $311.54.
+
+Company news since entry: none that reverses any story.
+- SMMT: the only recent items are the 11-30 HARMONi-3 result and the older 11-15 BLA update.
+- ORKA: the only recent item is a small routine sale of 534 shares by an SVP (GuruFocus), not a reversal.
+- ARGX and AVAV: nothing new.
+
+No closes. Prices will be checked against the wrong-if lines again at the 12:40 ET run before the close.
+- No new picks, no closes.
