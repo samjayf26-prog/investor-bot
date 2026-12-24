@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-24T15:23:42.150028+00:00",
+  "as_of": "2026-12-24T15:51:49.228385+00:00",
   "mode": "live",
   "equity": "69.9",
   "cash": "0.23",
   "core": {
     "symbol": "SPY",
-    "value": 31.88,
+    "value": 31.9,
     "leverage": true,
     "held": {
-      "SPY": 31.88,
+      "SPY": 31.9,
       "TQQQ": 0.0
     },
     "signals": {
@@ -28,49 +28,49 @@
       "symbol": "ARGX",
       "qty": "0.006404667",
       "avg_entry_price": "1158.53",
-      "current_price": "1159.89",
-      "unrealized_pl": "0.00871",
-      "unrealized_plpc": "0.00117"
+      "current_price": "1161.22",
+      "unrealized_pl": "0.017228",
+      "unrealized_plpc": "0.00232"
     },
     {
       "symbol": "AVAV",
       "qty": "0.05187153",
       "avg_entry_price": "134.756",
-      "current_price": "135.7",
-      "unrealized_pl": "0.048967",
-      "unrealized_plpc": "0.00701"
+      "current_price": "135.52",
+      "unrealized_pl": "0.03963",
+      "unrealized_plpc": "0.00567"
     },
     {
       "symbol": "NET",
       "qty": "0.01959566",
       "avg_entry_price": "334.768",
-      "current_price": "398.3",
-      "unrealized_pl": "1.244951",
-      "unrealized_plpc": "0.18978"
+      "current_price": "398.24",
+      "unrealized_pl": "1.243776",
+      "unrealized_plpc": "0.1896"
     },
     {
       "symbol": "ORKA",
       "qty": "0.057584052",
       "avg_entry_price": "116.178",
-      "current_price": "122.21",
-      "unrealized_pl": "0.347347",
-      "unrealized_plpc": "0.05192"
+      "current_price": "122.43",
+      "unrealized_pl": "0.360015",
+      "unrealized_plpc": "0.05381"
     },
     {
       "symbol": "SMMT",
       "qty": "0.37198427",
       "avg_entry_price": "18.818",
-      "current_price": "22.785",
-      "unrealized_pl": "1.475662",
-      "unrealized_plpc": "0.21081"
+      "current_price": "22.73",
+      "unrealized_pl": "1.455202",
+      "unrealized_plpc": "0.20789"
     },
     {
       "symbol": "SPY",
       "qty": "0.04311147",
       "avg_entry_price": "720.709988",
-      "current_price": "739.53",
-      "unrealized_pl": "0.811358",
-      "unrealized_plpc": "0.02611"
+      "current_price": "739.92",
+      "unrealized_pl": "0.828172",
+      "unrealized_plpc": "0.02665"
     }
   ]
 }
