@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T13:53:38Z",
+  "generated_at": "2026-12-28T15:25:26Z",
   "expires_at": "2026-12-28T20:30:00Z",
   "picks": [],
   "close": [],
@@ -8,12 +8,12 @@
     "NVDA",
     "MU",
     "ORCL",
-    "CRWV",
     "MP",
     "USAR",
-    "RCAT",
     "LYEL",
     "BMY",
-    "BE"
+    "BE",
+    "MRNA",
+    "DLTR"
   ]
 }
