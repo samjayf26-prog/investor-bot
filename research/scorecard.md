@@ -1,13 +1,12 @@
-# Scorecard 2026-12-28
+# Scorecard 2026-12-29
 
 ## Bot vs S&P 500 ($75 since 2026-10-13 12:40 ET)
-**Bot $69.08 (-7.89%) vs S&P 500 $71.24 (-5.01%): the bot is behind by $2.16.**
-Same money in the Nasdaq 100 (QQQ): $68.50 (-8.66%).
-Core rule on paper (TQQQ/SPY rule at official closes from the go-live day's close, no picks): $57.61 (-23.18%). The gap between this and the account is the picks plus execution slippage.
+**Bot $68.73 (-8.36%) vs S&P 500 $70.99 (-5.34%): the bot is behind by $2.26.**
+Same money in the Nasdaq 100 (QQQ): $68.02 (-9.30%).
+Core rule on paper (TQQQ/SPY rule at official closes from the go-live day's close, no picks): $57.41 (-23.46%). The gap between this and the account is the picks plus execution slippage.
 
 | day | bot $ | $ in S&P 500 (SPY) | $ in QQQ | core rule $ |
 |---|---|---|---|---|
-| 2026-12-15 | 65.74 | 67.29 | 63.95 | 54.26 |
 | 2026-12-16 | 65.50 | 66.49 | 63.27 | 53.59 |
 | 2026-12-17 | 68.02 | 69.35 | 66.93 | 55.90 |
 | 2026-12-18 | 69.02 | 70.13 | 68.36 | 56.71 |
@@ -17,6 +16,7 @@ Core rule on paper (TQQQ/SPY rule at official closes from the go-live day's clos
 | 2026-12-24 | 69.71 | 71.37 | 68.59 | 57.72 |
 | 2026-12-25 | 69.69 | 71.37 | 68.59 | 57.72 |
 | 2026-12-28 | 69.08 | 71.24 | 68.50 | 57.61 |
+| 2026-12-29 | 68.73 | 70.99 | 68.02 | 57.41 |
 (Deposits or withdrawals would distort this; reset benchmark.since in config.json after one.)
 
 ## Scalper, last 5 sessions
@@ -74,7 +74,6 @@ Picks: 28 closed, 12 winners, $-3.84 total.
 ## Claude's direction calls (scalp_bias vs QQQ 9:35-15:15)
 | day | bias | QQQ move | right? |
 |---|---|---|---|
-| 2026-12-09 | neutral | -0.47% | - |
 | 2026-12-14 | neutral | -1.48% | - |
 | 2026-12-15 | neutral | -0.60% | - |
 | 2026-12-17 | neutral | +2.05% | - |
@@ -84,6 +83,7 @@ Picks: 28 closed, 12 winners, $-3.84 total.
 | 2026-12-23 | neutral | +1.16% | - |
 | 2026-12-24 | neutral | -0.10% | - |
 | 2026-12-28 | neutral | +0.42% | - |
+| 2026-12-29 | neutral | -0.57% | - |
 
 Bull/bear calls: 8 of 10 right.
 
