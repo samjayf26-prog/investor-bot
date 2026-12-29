@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T19:23:40Z",
-  "expires_at": "2026-12-28T20:30:00Z",
+  "generated_at": "2026-12-29T13:58:09Z",
+  "expires_at": "2026-12-29T20:30:00Z",
   "picks": [],
   "close": [],
   "watch": [
-    "NVDA",
-    "MU",
-    "ORCL",
-    "MP",
-    "USAR",
-    "CRML",
     "LYEL",
     "BMY",
     "BE",
-    "MRNA"
+    "ORCL",
+    "PFE",
+    "PLAY",
+    "GTLB",
+    "MU",
+    "MRNA",
+    "IONQ"
   ]
 }
