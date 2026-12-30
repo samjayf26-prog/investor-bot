@@ -29,3 +29,5 @@ time,side,symbol,notional,price,reason,mode
 2026-12-15T20:41:01.833400+00:00,buy,SPY,1.51,692.1,rebalance trend=0 vol=0.4111 w=0.00 dip=0,paper
 2026-12-17T20:40:58.740492+00:00,sell,SPY,2.75,,rebalance trend=0 vol=0.4447 w=0.00 dip=0,paper
 2026-12-21T14:35:52.434774+00:00,sell,SPY,1.53,,rebalance trend=0 vol=0.4431 w=0.00 dip=0 catch-up,paper
+2026-12-30T20:40:56.142890+00:00,sell,SPY,74.75,,rebalance trend=0 vol=0.2747 w=1.00 dip=1,paper
+2026-12-30T20:40:56.142890+00:00,buy,TQQQ,75.00,51.81,rebalance trend=0 vol=0.2747 w=1.00 dip=1,paper
