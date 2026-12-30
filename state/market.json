@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-30T19:26:15.059383+00:00",
+  "as_of": "2026-12-30T19:26:37.376777+00:00",
   "as_of_et": "2026-12-30 14:26 ET",
   "note": "IEX feed. pct vs previous close and vs today's open; vwap_side = last vs today's VWAP.",
   "symbols": {
     "SPY": {
-      "last": 727.57,
-      "pct_vs_prev_close": -1.17,
-      "pct_vs_open": -1.2,
+      "last": 727.48,
+      "pct_vs_prev_close": -1.19,
+      "pct_vs_open": -1.21,
       "vwap": 732.229859,
       "vwap_side": "below"
     },
@@ -18,9 +18,9 @@
       "vwap_side": "below"
     },
     "IWM": {
-      "last": 262.05,
-      "pct_vs_prev_close": -1.69,
-      "pct_vs_open": -1.75,
+      "last": 262.01,
+      "pct_vs_prev_close": -1.71,
+      "pct_vs_open": -1.76,
       "vwap": 263.737542,
       "vwap_side": "below"
     },
@@ -60,9 +60,9 @@
       "vwap_side": "above"
     },
     "NET": {
-      "last": 415.56,
-      "pct_vs_prev_close": 4.56,
-      "pct_vs_open": 1.91,
+      "last": 415.8,
+      "pct_vs_prev_close": 4.62,
+      "pct_vs_open": 1.97,
       "vwap": 421.594496,
       "vwap_side": "below"
     },
@@ -123,16 +123,16 @@
       "vwap_side": "below"
     },
     "NTSK": {
-      "last": 44.65,
-      "pct_vs_prev_close": 7.63,
-      "pct_vs_open": 5.26,
+      "last": 44.665,
+      "pct_vs_prev_close": 7.67,
+      "pct_vs_open": 5.29,
       "vwap": 44.215874,
       "vwap_side": "above"
     },
     "CRM": {
-      "last": 153.36,
-      "pct_vs_prev_close": -1.84,
-      "pct_vs_open": -1.99,
+      "last": 153.395,
+      "pct_vs_prev_close": -1.81,
+      "pct_vs_open": -1.97,
       "vwap": 156.35432,
       "vwap_side": "below"
     }
