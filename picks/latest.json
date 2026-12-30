@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T13:57:24Z",
+  "generated_at": "2026-12-30T15:25:08Z",
   "expires_at": "2026-12-30T20:30:00Z",
   "picks": [],
   "close": [],
   "watch": [
     "SHAZ",
-    "ROIV",
-    "ORCL",
-    "PFE",
-    "PLAY",
-    "GTLB",
     "MRNA",
     "NGL",
-    "IONQ",
-    "CRML"
+    "PLAY",
+    "ORCL",
+    "GTLB",
+    "JBL",
+    "WOR",
+    "NTSK",
+    "CRM"
   ]
 }
