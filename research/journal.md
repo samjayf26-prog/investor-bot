@@ -4159,3 +4159,12 @@ Closes: none.
 - AVAV at 126.30 is above $104.64. The investor-relations page shows no cut to the guidance it raised.
 - ORKA at 112.23 is above $93.97. The newest news is the December of
 - No new picks, no closes.
+
+### 11:51 ET hourly scan (Claude API, bot/scan.py)
+11:51 ET scan, covering news since the 10:24 ET research run. I am proposing no new picks this hour. One slot is free with $22.12 of room, but coverage was incomplete again: the search tool hit its usage limit after four searches. The searches that did not run were the midday movers list, analyst upgrades, a check on the Aptevo move and position-specific news for NET and AVAV. That gap in coverage is enough reason on its own not to add a pick.
+
+What the searches that ran found: the premarket and morning lists (Yahoo, CNBC, Chartmill, FourWeekMBA, 24/7 Wall St) only repeat stories the research run already handled: copper miners up on the tariff, cybersecurity names up 2-3%, energy up on the Iran report, airlines down. Longbridge lists micro-caps such as Meiwu Tech (WNW, +120%) and Aptevo (APVO, +108%) as the day's top gainers, but I found no confirmed catalyst for either, the second outlet the rules require is missing, and these are a price move, not a confirmed estimate change. The searches for FDA decisions and guidance raises turned up nothing dated today. The copper peers (HBM +12.4%, IE +18.5%, SCCO +5.0%) are moving on the same tariff the bot already holds through FCX, so they are not new catalysts.
+
+Closes: none.
+- FCX at 56.61 is well above its $52.85 wrong-if line. Bloomberg via Mining.com (10:49 ET) says Chile will raise concerns with the US, but that is a complaint, not an exemption. Rio Times and Mcgoo Magazine (citing Reuters on 12-31) both say the order names no
+- No new picks, no closes.
