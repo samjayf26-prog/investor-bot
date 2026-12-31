@@ -4168,3 +4168,12 @@ What the searches that ran found: the premarket and morning lists (Yahoo, CNBC, 
 Closes: none.
 - FCX at 56.61 is well above its $52.85 wrong-if line. Bloomberg via Mining.com (10:49 ET) says Chile will raise concerns with the US, but that is a complaint, not an exemption. Rio Times and Mcgoo Magazine (citing Reuters on 12-31) both say the order names no
 - No new picks, no closes.
+
+### 12:50 ET hourly scan (Claude API, bot/scan.py)
+12:50 ET scan, covering news since the 10:24 ET research run (15:24 UTC). No new picks and no closes this hour.
+
+Why no new pick: one slot is free with $21.98 of room, but my search coverage was incomplete again. The search tool hit its usage limit before the midday-movers search and the news checks for NET, AVAV and ORKA could run. Only four searches got through: copper tariff exemption or delay, today's movers, guidance raises and FDA decisions. None of them turned up a new 6%+ gap on a confirmed change to estimates that broke after the research run. The movers pages (StockTitan live blog, Yahoo premarket movers, 24/7 Wall St) only repeat stories the research run already handled: copper and oil up, cybersecurity names up 2-3% (Palo Alto on its earlier guidance raise, not new news), and the indexes down. The FDA results are December roundups with nothing dated today. JBL, CBRL and MCK being added to the Zacks Rank #1 list is a screen, not a catalyst, and JBL is down 2.5%. The copper peers HBM (+12.9%), IE (+19.6%) and SCCO (+5.5%) are moving on the same tariff the bot already holds through FCX, so they are not new catalysts.
+
+Closes: none.
+- FCX at 56.49 (+12.95%) is above its $52.85 wrong-if line. Rio Times (today) still reports that 'the order names no exemption for Chile'. The only route to relief it mentions is a trade deal by 01-01-2028. Kalkine says Chile 'is expected to seek an exemption', which is not the same as getting one. I found no report of a pause, delay, exem
+- No new picks, no closes.
