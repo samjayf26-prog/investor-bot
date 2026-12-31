@@ -1,13 +1,12 @@
-# Scorecard 2026-12-30
+# Scorecard 2026-12-31
 
 ## Bot vs S&P 500 ($75 since 2026-10-13 12:40 ET)
-**Bot $68.54 (-8.61%) vs S&P 500 $70.37 (-6.17%): the bot is behind by $1.83.**
-Same money in the Nasdaq 100 (QQQ): $67.56 (-9.92%).
-Core rule on paper (TQQQ/SPY rule at official closes from the go-live day's close, no picks): $56.90 (-24.13%). The gap between this and the account is the picks plus execution slippage.
+**Bot $66.78 (-10.96%) vs S&P 500 $69.66 (-7.12%): the bot is behind by $2.88.**
+Same money in the Nasdaq 100 (QQQ): $66.79 (-10.95%).
+Core rule on paper (TQQQ/SPY rule at official closes from the go-live day's close, no picks): $54.82 (-26.90%). The gap between this and the account is the picks plus execution slippage.
 
 | day | bot $ | $ in S&P 500 (SPY) | $ in QQQ | core rule $ |
 |---|---|---|---|---|
-| 2026-12-17 | 68.02 | 69.35 | 66.93 | 55.90 |
 | 2026-12-18 | 69.02 | 70.13 | 68.36 | 56.71 |
 | 2026-12-21 | 69.41 | 70.59 | 68.38 | 57.08 |
 | 2026-12-22 | 69.25 | 70.27 | 67.62 | 56.83 |
@@ -17,6 +16,7 @@ Core rule on paper (TQQQ/SPY rule at official closes from the go-live day's clos
 | 2026-12-28 | 69.08 | 71.24 | 68.50 | 57.61 |
 | 2026-12-29 | 68.73 | 70.99 | 68.02 | 57.41 |
 | 2026-12-30 | 68.54 | 70.37 | 67.56 | 56.90 |
+| 2026-12-31 | 66.78 | 69.66 | 66.79 | 54.82 |
 (Deposits or withdrawals would distort this; reset benchmark.since in config.json after one.)
 
 ## Scalper, last 5 sessions
@@ -75,7 +75,6 @@ Picks: 29 closed, 12 winners, $-3.86 total.
 ## Claude's direction calls (scalp_bias vs QQQ 9:35-15:15)
 | day | bias | QQQ move | right? |
 |---|---|---|---|
-| 2026-12-15 | neutral | -0.60% | - |
 | 2026-12-17 | neutral | +2.05% | - |
 | 2026-12-18 | neutral | +1.66% | - |
 | 2026-12-21 | neutral | -0.41% | - |
@@ -85,6 +84,7 @@ Picks: 29 closed, 12 winners, $-3.86 total.
 | 2026-12-28 | neutral | +0.42% | - |
 | 2026-12-29 | neutral | -0.57% | - |
 | 2026-12-30 | neutral | -1.23% | - |
+| 2026-12-31 | neutral | -0.55% | - |
 
 Bull/bear calls: 8 of 10 right.
 
