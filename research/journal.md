@@ -4177,3 +4177,12 @@ Why no new pick: one slot is free with $21.98 of room, but my search coverage wa
 Closes: none.
 - FCX at 56.49 (+12.95%) is above its $52.85 wrong-if line. Rio Times (today) still reports that 'the order names no exemption for Chile'. The only route to relief it mentions is a trade deal by 01-01-2028. Kalkine says Chile 'is expected to seek an exemption', which is not the same as getting one. I found no report of a pause, delay, exem
 - No new picks, no closes.
+
+### 13:51 ET hourly scan (Claude API, bot/scan.py)
+13:51 ET hourly scan, covering news since the 10:24 ET research run (15:24 UTC). No new picks and no closes this hour. One slot is free with $21.93 of room, but coverage was incomplete again. The search tool hit its usage limit after five searches. These checks did not run: the StockTitan afternoon movers detail, analyst upgrades, and news on AVAV and ORKA. That gap is enough reason on its own not to add a pick.
+
+What the searches that ran found: nothing new that qualifies. The gainers lists (StockAnalysis, Chartmill) are led again by micro-caps with no confirmed catalyst: WNW +436%, APVO +127%, VIVK and NAMI under $2, and COPR at $1.14 is also under $2. The Motley Fool midday piece, Business Upturn (12:25 ET), Investrade and Everhint only repeat stories the research run already handled: copper miners up on the 15% refined-copper tariff, oil up on the Iran strike report, airlines and cruise lines down, and cybersecurity names up early. StockTitan's early-afternoon list shows a Taseko-type copper name (TGB +25%), which moves on the same tariff the bot already holds through FCX. HBM (+12.6%), IE (+16.9%) and SCCO (+5.1%) are the same story. None is a separate catalyst.
+
+Closes: none. No wrong-if line has been hit, and I found no news that reverses any story:
+- FCX at 56.44 (+12.8%) is above its $52.85 line. Rio Times (today) still says the order names no exemption for Chile; relief is possible only through a trade deal by 01-01-2028. I saw no report of a pause, delay or exempti
+- No new picks, no closes.
