@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T13:54:54Z",
+  "generated_at": "2026-12-31T15:24:32Z",
   "expires_at": "2026-12-31T20:30:00Z",
   "picks": [
     {
@@ -8,17 +8,18 @@
       "symbol": "FCX",
       "action": "buy",
       "conviction": 1,
-      "max_entry_price": 57.5,
+      "max_entry_price": 58.0,
       "stop_pct": 0.15,
       "max_hold_days": 28,
       "earliest_et": "10:30",
-      "thesis": "A Section 232 proclamation signed on 12-30 puts a 15% tariff on refined copper imports from 01-01-2027 and 30% from 01-01-2028, with no country exempt. Freeport produces about 70% of US refined copper and sells its US output at COMEX prices. COMEX copper rose 15% or more overnight and its premium over London went from under $100 a ton to about $900 (about 7%), which is a direct change to the price Freeport gets for its US copper. FCX closed at $50.03 on Wednesday and is up 11% to 14% before the open: a day-0 gap of 6% or more on a government decision in a large, well-known name.",
-      "wrong_if": "A close under $52.00 (more than half of the gap from Wednesday's $50.03 close given back), or the tariff is paused, delayed or struck down, or Chile is exempted from it, or the COMEX premium over London copper falls back under 3%.",
+      "thesis": "A Section 232 proclamation signed on 12-30 puts a 15% tariff on refined copper imports from 01-01-2027 and 30% from 01-01-2028, with no country exempt. Freeport produces about 70% of US refined copper and sells its US output (44% of the copper it sold last quarter) at COMEX prices. COMEX copper is up about 10% this morning while London is up under 3%, which is a direct change to the price Freeport gets for its US copper. FCX closed at $50.01 on Wednesday, opened near $55.69 and was $57.03 at 10:20 ET (+14.0%, above VWAP): a day-0 gap of 12% or more on a government decision in a large, well-known name.",
+      "wrong_if": "A close under $52.85 (half of the opening gap from Wednesday's $50.01 close given back), or the tariff is paused, delayed or struck down, or Chile is exempted from it, or COMEX copper's premium over London falls back under 3%.",
       "sources": [
         "https://www.benzinga.com/markets/commodities/26/12/64524958/freeport-mcmoran-soars-what-makes-it-a-potential-winner-from-trumps-tariffs",
         "https://www.gurufocus.com/news/9276689/why-is-freeportmcmoran-fcx-stock-up-in-premarket-trading-today-trumps-copper-tariff",
         "https://finance.yahoo.com/markets/commodities/articles/trump-tariff-flipped-copper-whole-123728989.html",
-        "https://trendandticker.com/news/markets/materials/2026-12-31/refined-copper-tariff-15-percent-freeport-fcx"
+        "https://theinference.org/article/trump-signs-15-refined-copper-tariff-freeport-jumps-14-overnight",
+        "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
       ]
     }
   ],
