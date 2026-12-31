@@ -1,24 +1,24 @@
 {
-  "as_of": "2026-12-31T20:29:16.244886+00:00",
+  "as_of": "2026-12-31T20:40:55.713597+00:00",
   "mode": "live",
-  "equity": "66.87",
+  "equity": "66.75",
   "cash": "0.18",
   "core": {
     "symbol": "SPY",
-    "value": 38.97,
+    "value": 38.89,
     "leverage": true,
     "held": {
       "SPY": 0.0,
-      "TQQQ": 38.97
+      "TQQQ": 38.89
     },
     "signals": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "trend": 0,
-      "vol": 0.2748,
+      "vol": 0.2767,
       "weight": 0.0,
-      "dip_state": 1,
-      "index_close": 669.47,
-      "lev_target": 45.24,
+      "dip_state": 2,
+      "index_close": 662.505,
+      "lev_target": 38.89,
       "rest_target": 0.0,
       "halted": false
     }
@@ -28,41 +28,41 @@
       "symbol": "AVAV",
       "qty": "0.05187153",
       "avg_entry_price": "134.756",
-      "current_price": "126.48",
-      "unrealized_pl": "-0.429289",
-      "unrealized_plpc": "-0.06141"
+      "current_price": "126.22",
+      "unrealized_pl": "-0.442775",
+      "unrealized_plpc": "-0.06334"
     },
     {
       "symbol": "FCX",
       "qty": "0.117806102",
       "avg_entry_price": "56.958",
-      "current_price": "56.74",
-      "unrealized_pl": "-0.025682",
-      "unrealized_plpc": "-0.00383"
+      "current_price": "56.65",
+      "unrealized_pl": "-0.036284",
+      "unrealized_plpc": "-0.00541"
     },
     {
       "symbol": "NET",
       "qty": "0.01959566",
       "avg_entry_price": "334.768",
-      "current_price": "411.08",
-      "unrealized_pl": "1.495384",
-      "unrealized_plpc": "0.22795"
+      "current_price": "410.34",
+      "unrealized_pl": "1.480883",
+      "unrealized_plpc": "0.22574"
     },
     {
       "symbol": "ORKA",
       "qty": "0.057584052",
       "avg_entry_price": "116.178",
-      "current_price": "111.51",
-      "unrealized_pl": "-0.268802",
-      "unrealized_plpc": "-0.04018"
+      "current_price": "111.31",
+      "unrealized_pl": "-0.280319",
+      "unrealized_plpc": "-0.0419"
     },
     {
       "symbol": "TQQQ",
       "qty": "0.776878144",
       "avg_entry_price": "51.738",
-      "current_price": "50.1599",
-      "unrealized_pl": "-1.225991",
-      "unrealized_plpc": "-0.0305"
+      "current_price": "50.065",
+      "unrealized_pl": "-1.299717",
+      "unrealized_plpc": "-0.03234"
     }
   ]
 }
