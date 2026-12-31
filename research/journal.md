@@ -4206,3 +4206,15 @@ Closes: none. No wrong-if line has been hit, and I found no news that reverses a
 - **Carry to Monday 01-04** (Friday 01-01 is closed): compute today's official close from the first regular-hours prices; looks at MRNA ($266.27) and KMX ($56.09); the copper tariff and the chip export law both take effect 01-01, so read what changed over the weekend before the 8:50 picks; AVAV's time exit is 01-06.
 - **Picks file:** no picks (FCX is now a held position, so it is not carried as a pick), no closes; watch list TQQQ, HBM, SCCO, IE, JBL, WOR, NTSK, CRM, PBT, SHAZ.
 - Sources: https://www.northernminer.com/news/copper-soars-in-new-york-as-trump-imposes-tariff-on-refined-metal/1003903958/ ; https://www.ctol.digital/news/trump-refined-copper-tariffs-comex-lme-premium-us-stockpiles/ ; https://boereport.com/2026/12/31/what-do-trumps-new-copper-tariffs-cover-and-who-supplies-the-us/ ; https://www.cp24.com/news/money/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/ ; https://kalkine.com/news/general-news/us-stocks-sp-500-falls-for-fourth-day-as-oil-jumps-6-on-iran-report-leaving-2026-gain-above-6 ; https://www.fool.com/investing/2026/12/30/why-oruka-therapeutics-stock-wilted-on-wednesday/ ; https://www.tokenpost.com/news/investing/84850 ; https://www.rttnews.com/3726347/thursday-s-healthcare-stock-movers-apvo-99-poas-33-opth-19-inbs-14-gnlx-8.aspx
+
+### 14:51 ET hourly scan (Claude API, bot/scan.py)
+14:51 ET scan, covering the 27 minutes since the 14:24 ET research run. No new picks and no closes. I hit the search limit partway through, so this was a narrow check.
+
+New picks: nothing that broke after 14:24 qualifies. Today's lists (CNBC biggest movers, Motley Fool/Yahoo midday) show the same names the research run already covered: the copper tariff group, Moderna and the oil-on-Iran story. HBM (+12.4%), IE (+16.7%) and SCCO (+5.2%, under the 6% bar anyway) all move on the same copper proclamation FCX is held for. They stay passes, as in the 14:20 journal, because a second copper name would double one story. One slot and $22.14 of room are free, but no fresh catalyst confirmed by two sources showed up to use them.
+
+Open positions: every stated price line is intact on the current price, and I found no headline that reverses any of the stories.
+- AVAV $124.13, line $104.64. No company news; the latest item on the investor-relations press page is about 51 days old. Time exit 01-06.
+- ORKA $111.26, line $93.97. No new news on the drug or the trial. The only recent item is the planned COO share sale already noted.
+- NET $408.62, line $311.54. Today's news items are about the $8.6B deal (Investing.com, Simply Wall St). Nothing on a cut to the outlook or the agreement.
+- FCX $56.21, line $52.85, about 6% above the line. Benzinga and ACHR News confirm the 15% tariff (30% from 2028) and do not mention a pause or delay. The tariff-delay result in my search was a 171-day-old article
+- No new picks, no closes.
