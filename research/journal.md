@@ -4148,3 +4148,14 @@ Sources: status run 52976323410 ; https://finance.yahoo.com/markets/live/stock-m
 - **Picks: FCX** (conviction 1, cap $58.00, from 10:30). **Closes: none.**
 - Watch: TQQQ, JBL, WOR, NTSK, CRM, HBM, SCCO, IE, PBT, SHAZ.
 Sources: state/market.json (10:20 ET) ; https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026 ; https://www.cp24.com/news/money/2026/12/31/the-sp-500-is-on-track-for-its-longest-losing-streak-since-2011/ ; https://theinference.org/article/trump-signs-15-refined-copper-tariff-freeport-jumps-14-overnight ; https://invezz.com/news/2026/12/31/trump-just-sent-freeport-mcmoran-stock-up-10/
+
+### 10:51 ET hourly scan (Claude API, bot/scan.py)
+10:51 ET scan. The last research run was at 10:24 ET, so this covers about 27 minutes. I could not finish the search: the search tool hit its usage limit before my last three searches, which were for FDA decisions, guidance raises and any copper-tariff exemption or delay. That gap in coverage is a second reason, on top of the one-slot limit, why I am proposing no pick this hour.
+
+New picks: none. One slot is free and $22.50 of room is left. The searches I did finish found no new 6%+ gap on a confirmed estimate change that broke after the research run. The premarket and morning lists (Chartmill, StockTitan, Investrade, Zacks Company News) only repeat stories the research run already handled: the copper tariff, energy up on the Iran report, airlines down, and cybersecurity names up 2-3%. The copper peers in the watch list are moving on the same tariff, not on news of their own: HBM +12.6%, IE +18.8%, SCCO +6.1% and below VWAP. The bot already holds that story through FCX, so they are not separate catalysts.
+
+Closes: none.
+- FCX at 56.95 is above its $52.85 wrong-if line and above VWAP. Quartz, Benzinga and Unusual Whales still report the 15% refined-copper tariff as signed and starting 01-01-2027. I saw no report of a pause, a delay or a Chile exemption, but the search aimed at those was one that did not run.
+- AVAV at 126.30 is above $104.64. The investor-relations page shows no cut to the guidance it raised.
+- ORKA at 112.23 is above $93.97. The newest news is the December of
+- No new picks, no closes.
