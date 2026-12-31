@@ -1,15 +1,15 @@
 {
-  "as_of": "2026-12-31T19:51:57.299435+00:00",
+  "as_of": "2026-12-31T20:29:16.244886+00:00",
   "mode": "live",
-  "equity": "66.17",
+  "equity": "66.87",
   "cash": "0.18",
   "core": {
     "symbol": "SPY",
-    "value": 38.53,
+    "value": 38.97,
     "leverage": true,
     "held": {
       "SPY": 0.0,
-      "TQQQ": 38.53
+      "TQQQ": 38.97
     },
     "signals": {
       "date": "2026-12-30",
@@ -28,41 +28,41 @@
       "symbol": "AVAV",
       "qty": "0.05187153",
       "avg_entry_price": "134.756",
-      "current_price": "123.95",
-      "unrealized_pl": "-0.560524",
-      "unrealized_plpc": "-0.08019"
+      "current_price": "126.48",
+      "unrealized_pl": "-0.429289",
+      "unrealized_plpc": "-0.06141"
     },
     {
       "symbol": "FCX",
       "qty": "0.117806102",
       "avg_entry_price": "56.958",
-      "current_price": "56.2676",
-      "unrealized_pl": "-0.081333",
-      "unrealized_plpc": "-0.01212"
+      "current_price": "56.74",
+      "unrealized_pl": "-0.025682",
+      "unrealized_plpc": "-0.00383"
     },
     {
       "symbol": "NET",
       "qty": "0.01959566",
       "avg_entry_price": "334.768",
-      "current_price": "409.01",
-      "unrealized_pl": "1.454821",
-      "unrealized_plpc": "0.22177"
+      "current_price": "411.08",
+      "unrealized_pl": "1.495384",
+      "unrealized_plpc": "0.22795"
     },
     {
       "symbol": "ORKA",
       "qty": "0.057584052",
       "avg_entry_price": "116.178",
-      "current_price": "110.965",
-      "unrealized_pl": "-0.300186",
-      "unrealized_plpc": "-0.04487"
+      "current_price": "111.51",
+      "unrealized_pl": "-0.268802",
+      "unrealized_plpc": "-0.04018"
     },
     {
       "symbol": "TQQQ",
       "qty": "0.776878144",
       "avg_entry_price": "51.738",
-      "current_price": "49.5921",
-      "unrealized_pl": "-1.667102",
-      "unrealized_plpc": "-0.04148"
+      "current_price": "50.1599",
+      "unrealized_pl": "-1.225991",
+      "unrealized_plpc": "-0.0305"
     }
   ]
 }
