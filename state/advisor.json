@@ -1,9 +1,9 @@
 {
-  "2026-12-15-1020-NET": {
-    "at": "2026-12-15T15:24:40.309136+00:00",
-    "confidence": 0.95,
-    "date": "2026-12-15",
+  "2026-12-31-FCX": {
+    "at": "2026-12-31T15:30:40.162430+00:00",
+    "confidence": 0.88,
+    "date": "2026-12-31",
     "decision": "confirm",
-    "reason": "The 2026-12-14 headline 'Cloudflare Signs $8.6 Billion Compute Infrastructure Deal and Updates 2026 Outlook' and the 10:32 ET 'RBC Capital Markets Raises Cloudflare Price Target to $371' both support the thesis, and none of the wrong-if conditions has occurred: price is $334.36, well above $311.54, "
+    "reason": "The newest headline (fiscal.ai/MarketScreener, 'President Trump Announces 15% Tariff on Refined Copper Imports') supports the thesis. Nothing shows the tariff paused, delayed, struck down or exempting Chile. Price is $56.93, above the $52.85 wrong-if level and above VWAP, and there is no halt, regul"
   }
 }

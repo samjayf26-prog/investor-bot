@@ -39,3 +39,4 @@ time,side,symbol,notional,price,reason,mode
 2026-12-28T20:41:04.824668+00:00,buy,SPY,6.47,738.71,rebalance trend=0 vol=0.2808 w=0.00 dip=0,live
 2026-12-30T20:41:01.509707+00:00,sell,SPY,37.85,,rebalance trend=0 vol=0.2748 w=1.00 dip=1,live
 2026-12-30T20:41:01.509707+00:00,buy,TQQQ,45.24,51.74,rebalance trend=0 vol=0.2748 w=1.00 dip=1,live
+2026-12-31T15:30:43.456253+00:00,sell,TQQQ,4.90,,fund pick,live
