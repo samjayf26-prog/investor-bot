@@ -23,6 +23,7 @@ from .trader import ET, ROOT, load_config, log, make_client
 LOOKBACK = 10        # trading sessions replayed
 COST = 0.0003        # assumed spread + slippage per round trip, as a fraction
 MARGIN = 0.002       # a new setting must beat the current one by 0.2% of notional per half
+OPEN_ET = dtime(9, 30)
 GRID = {
     "take_profit_pct": [0.001, 0.0015, 0.002, 0.003, 0.005],
     "stop_pct": [0.001, 0.0015, 0.002, 0.003, 0.005],
@@ -333,15 +334,21 @@ def run(api, cfg, today, root=ROOT):
     current = tuning.scalper_config(cfg, root / "tuning.json")
     current_syms = current.get("enabled_symbols") or sc["symbols"]
     tuned = tuning.load(root / "tuning.json")
-    if tuned.get("updated") == today.isoformat():
-        log("Already learned today.")
-        return "already-done"
+    # The tuner runs once a day. The scorecard and the benchmark row are rewritten on every
+    # run, so a later run replaces an early row with closing prices (an early run used to
+    # lock the day: the evening run stopped here and the row kept its pre-close values).
+    already = tuned.get("updated") == today.isoformat()
     lines = [*scorecard(today.isoformat(), root)[:1], *benchmark(api, cfg, today, root),
              *scorecard(today.isoformat(), root)[1:]]
     lines += score_direction(api, today, root)
     lines += ["", "## Tuner"]
     if not cfg.get("learning", True):
         lines.append("Learning is off in config.json; nothing changed.")
+    elif already:
+        changed = [r for r in read_csv(root / "research" / "tuning_log.csv") if r.get("date") == today.isoformat()]
+        lines.append((f"Tuned earlier today: {len(changed)} setting(s) changed, listed in research/tuning_log.csv."
+                      if changed else "Tuned earlier today: nothing changed.")
+                     + " This run only refreshed the scorecard.")
     else:
         start_et = datetime.strptime(sc["start_et"], "%H:%M").time()
         sessions = load_sessions(api, sc["symbols"], start_et, today)
@@ -363,18 +370,31 @@ def run(api, cfg, today, root=ROOT):
                 lines.append(f"Changed to {json.dumps(new)} because {reason}.")
             else:
                 lines.append("No setting beat the current one in both halves by enough; kept it.")
-    tuned["updated"] = today.isoformat()
-    (root / "tuning.json").write_text(json.dumps(tuned, indent=2) + "\n")
+    if not already:
+        tuned["updated"] = today.isoformat()
+        (root / "tuning.json").write_text(json.dumps(tuned, indent=2) + "\n")
     (root / "research" / "scorecard.md").write_text("\n".join(lines) + "\n")
     for line in lines[-3:]:
         log(line)
-    return "done"
+    return "refreshed" if already else "done"
+
+
+def session_date(now_et):
+    """The trading day a run scores. GitHub sometimes starts the evening schedule hours late;
+    a run that starts before 9:30 ET belongs to the previous weekday (dating it by the clock
+    wrote a row for a day that had not traded yet). Weekend runs score Friday."""
+    day = now_et.date()
+    if now_et.time() < OPEN_ET:
+        day -= timedelta(days=1)
+    while day.weekday() >= 5:
+        day -= timedelta(days=1)
+    return day
 
 
 def main():
     cfg = load_config()
     api = make_client(cfg)
-    log(f"Result: {run(api, cfg, datetime.now(ET).date())}")
+    log(f"Result: {run(api, cfg, session_date(datetime.now(ET)))}")
 
 
 if __name__ == "__main__":
